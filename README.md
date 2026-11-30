@@ -202,13 +202,78 @@ El cálculo de incertidumbre usa medias por sorteo y t/Welch. Los seis objetivos
 
 **Detector mejorado:** N04/N05 incorporan desempates certificables y cotas de terceros pendientes usando J1/J2 conocidas. Conservan una sobreaproximación prudente de resultados futuros. Véase [comparación y limitaciones](docs/mejora_detector_y_60.md) y [cambios para el resumen N04](docs/cambios_resumen_N04.md).
 
-Los scripts y resultados de especificaciones anteriores se conservan en el historial de Git. La versión actual evita mezclarlos con los nuevos resultados. Sigue pendiente trasladar las conclusiones y limitaciones al manuscrito y revisarlas con los directores.
+Los resultados **vigentes** están exclusivamente en `Resultados/actuales/`. La muestra histórica `Resultados/base_15_detector_puntos/` se conserva **únicamente como testigo de regresión**: `scripts/run_refined_analysis.py` la necesita para verificar el cambio de detector. No utilizar sus porcentajes como resultados actuales. Los informes `docs/validacion_base_15.md` y `Resultados/auditoria_*/` documentan etapas o comprobaciones técnicas; véanse [estado de validación](docs/validacion_actual.md) y [guía de archivos](Resultados/README.md).
+
+El manuscrito completo se edita fuera de este repositorio (Overleaf) e incorpora los resultados de la muestra vigente, incluidos los Elo efectivos de N06. La carpeta `manuscrito/` contiene **fragmentos de integración**, no una copia íntegra o necesariamente sincronizada de la tesis. La revisión científica del manuscrito con los directores es una etapa separada de las pruebas de código.
 
 
 ### Auditoría específica N04–N05 (29/10/2026)
 
 Se conserva el diseño 2.000 / 300×60 y los resultados canónicos. [Informe de precisión, testigos y prueba del cero robusto en 64](docs/auditoria_precision_N04_N05.md); [cambios para los resúmenes](docs/cambios_resumen_N05_auditoria.md). El 50,97% mide posible dependencia según el detector conservador: la auditoría de casos no certifica exactitud global. Reproducir con `python -m scripts.audit_n05_precision` y `python -m scripts.document_n05_audit`.
 
+## Control de versiones y validación
+
+La rama `main` presenta la versión pública vigente. La misma versión está disponible en `analysis/precision-300-draws`.
+
+- [Plan de validación y estado verificable](docs/validacion_actual.md).
+- [Qué archivos son canónicos, históricos o auditorías](Resultados/README.md).
+- [Plantilla de validación N01–N06](docs/github-actions/final_analysis.yml). Comprobar estado y SHA del commit; una prueba local aprobada no equivale a una ejecución remota aprobada.
+
+El último commit de N06 conserva como métricas principales `cba1_elo_efectivo` y `media_gap_elo_efectivo`; `media_gap_elo_base` permanece como indicador secundario. Esta actualización no cambió las simulaciones de N04/N05 ni requirió nuevos sorteos.
+
 ### Auditoría específica N06
 
 Validación de 900 sorteos y 79.200 enfrentamientos, precisión por prefijos y explicación de las diferencias entre CB1A y gap Elo: [informe](docs/auditoria_N06.md), [resumen para lectura](docs/resumen_N06.md). Los resultados canónicos se conservan. Reproducir con `python -m scripts.audit_n06` y `python -m scripts.document_n06_audit`.
+
+### Validación final de los resultados cerrados
+
+Desde la raíz del repositorio, con Python 3.12 y las
+dependencias fijadas en `requirements.txt`:
+
+```bash
+python -m pip install -r requirements.txt
+python -m pytest -q tests
+python -m scripts.execute_notebooks
+python -m scripts.verify_current_results
+```
+
+La plantilla de GitHub Actions define esta validación sobre los resultados guardados: mantiene
+los controles estrictos de hashes, diseño, semillas, métricas, intervalos y
+testigos; no vuelve a generar los 900 sorteos ni los 56.000 torneos. La ejecución
+anterior 41547499020 ya reprodujo ambos experimentos y sus corridas y resúmenes
+N04–N06 coinciden byte por byte con los versionados.
+
+Los notebooks se ejecutan en una copia temporal. Sus salidas reales se guardan
+en `Resultados/ejecuciones_notebooks/`; los originales sellados y las figuras
+canónicas se conservan. Cualquier error de celda o cambio en código, datos,
+notebooks originales o tablas numéricas aborta la validación. No se actualiza
+`actualizacion_n06.json` ni se recalculan sus hashes para aceptar diferencias.
+`verify_current_results` comprueba primero la integridad y después escribe el
+informe de esa ejecución y su inventario; estos son evidencia de validación,
+no una nueva versión de los resultados científicos.
+
+La reproducción completa sigue disponible mediante los scripts de la sección
+anterior y las auditorías N05/N06; debe hacerse en otra copia del repositorio
+para comparar sus salidas con los resultados cerrados. Las semillas y diseños
+están en `Datos/diseno/`; los datos congelados, en `Datos/processed/`.
+
+**Trazabilidad:** `4c831726e84ca4d677d0f1e47102153cce534f39` identifica la
+versión numérica definitiva. El SHA que muestre la ejecución final aprobada
+identifica además la corrección técnica. `source_sha256_simulacion` en
+`manifest.json` conserva la procedencia de N04/N05; `source_sha256` identifica
+las fuentes posteriores a la actualización N06. El informe histórico
+`verificacion_final.json` no sustituye esa distinción.
+
+
+### Trazabilidad de la publicación
+
+- Resultados de referencia. El commit privado `4c831726e84ca4d677d0f1e47102153cce534f39` corresponde a la [primera instantánea pública](https://github.com/EmiiGit/tesis-mundial-48-64/commit/17308b44539d8d58fc15f15cd77f57cd7e4eba14).
+- Validación automatizada. La ejecución 45629490997 finalizó correctamente sobre el commit privado `2a76508d5e9f33a5aa01f0b5bdf7265514affde5` el 25 de noviembre de 2026. La versión pública vigente conserva su código científico, sus datos, sus semillas y sus resultados guardados.
+- Los hashes de origen y el registro de ejecución pertenecen al archivo privado. La definición del workflow está guardada como [plantilla](docs/github-actions/final_analysis.yml).
+- El registro `Resultados/actuales/sha256.json` conserva los hashes históricos. La publicación sustituyó rutas de usuario por rutas relativas en salidas de texto de N01, N02 y N03. Las celdas de código y el resto de las salidas se conservaron.
+
+| Notebook | SHA-256 público |
+|---|---|
+| `notebooks/01_modelo_probabilistico_partido.ipynb` | `ebf076bdbdf8c1d23494bb631feefe1db87c2b48fe55c82424eb76bbc177bd49` |
+| `notebooks/02_simulacion_fase_grupos.ipynb` | `602f015d8558017d33233a096c06b606ce628b0d1cd1213e6e886f3787efdf27` |
+| `notebooks/03_simulacion_torneo_completo.ipynb` | `56449134bbe10ce3614eb282d6dda4ee3105f311b1426c6e3c05022b98875c74` |
