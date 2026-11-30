@@ -1,0 +1,49 @@
+pot,order_in_pot,team_name,confederation,host,draw_entry_2026,constraint_confederations
+1,1,Argentina,CONMEBOL,False,Argentina,CONMEBOL
+1,2,Belgium,UEFA,False,Belgium,UEFA
+1,3,Brazil,CONMEBOL,False,Brazil,CONMEBOL
+1,4,Canada,CONCACAF,True,Canada,CONCACAF
+1,5,England,UEFA,False,England,UEFA
+1,6,France,UEFA,False,France,UEFA
+1,7,Germany,UEFA,False,Germany,UEFA
+1,8,Mexico,CONCACAF,True,Mexico,CONCACAF
+1,9,Netherlands,UEFA,False,Netherlands,UEFA
+1,10,Portugal,UEFA,False,Portugal,UEFA
+1,11,Spain,UEFA,False,Spain,UEFA
+1,12,USA,CONCACAF,True,USA,CONCACAF
+2,1,Australia,AFC,False,Australia,AFC
+2,2,Austria,UEFA,False,Austria,UEFA
+2,3,Colombia,CONMEBOL,False,Colombia,CONMEBOL
+2,4,Croatia,UEFA,False,Croatia,UEFA
+2,5,Ecuador,CONMEBOL,False,Ecuador,CONMEBOL
+2,6,IR Iran,AFC,False,IR Iran,AFC
+2,7,Japan,AFC,False,Japan,AFC
+2,8,Korea Republic,AFC,False,Korea Republic,AFC
+2,9,Morocco,CAF,False,Morocco,CAF
+2,10,Senegal,CAF,False,Senegal,CAF
+2,11,Switzerland,UEFA,False,Switzerland,UEFA
+2,12,Uruguay,CONMEBOL,False,Uruguay,CONMEBOL
+3,1,Algeria,CAF,False,Algeria,CAF
+3,2,Côte d'Ivoire,CAF,False,Côte d'Ivoire,CAF
+3,3,Egypt,CAF,False,Egypt,CAF
+3,4,Norway,UEFA,False,Norway,UEFA
+3,5,Panama,CONCACAF,False,Panama,CONCACAF
+3,6,Paraguay,CONMEBOL,False,Paraguay,CONMEBOL
+3,7,Qatar,AFC,False,Qatar,AFC
+3,8,Saudi Arabia,AFC,False,Saudi Arabia,AFC
+3,9,Scotland,UEFA,False,Scotland,UEFA
+3,10,South Africa,CAF,False,South Africa,CAF
+3,11,Tunisia,CAF,False,Tunisia,CAF
+3,12,Uzbekistan,AFC,False,Uzbekistan,AFC
+4,1,Bosnia and Herzegovina,UEFA,False,UEFA Play-Off A,UEFA
+4,2,Cabo Verde,CAF,False,Cabo Verde,CAF
+4,3,Congo DR,CAF,False,FIFA Play-Off 1,CAF|CONCACAF|OFC
+4,4,Curaçao,CONCACAF,False,Curaçao,CONCACAF
+4,5,Czechia,UEFA,False,UEFA Play-Off D,UEFA
+4,6,Ghana,CAF,False,Ghana,CAF
+4,7,Haiti,CONCACAF,False,Haiti,CONCACAF
+4,8,Iraq,AFC,False,FIFA Play-Off 2,AFC|CONCACAF|CONMEBOL
+4,9,Jordan,AFC,False,Jordan,AFC
+4,10,New Zealand,OFC,False,New Zealand,OFC
+4,11,Sweden,UEFA,False,UEFA Play-Off B,UEFA
+4,12,Türkiye,UEFA,False,UEFA Play-Off C,UEFA

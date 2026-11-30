@@ -1,0 +1,57 @@
+generated_at: '2026-08-31'
+checks:
+  teams_48:
+    observed: 48
+    expected: 48
+    ok: true
+  all_48_have_elo:
+    ok: true
+  all_48_have_fifa_rank:
+    ok: true
+  groups_12:
+    observed: 12
+    expected: 12
+    ok: true
+  group_stage_matches_72:
+    observed: 72
+    expected: 72
+    ok: true
+  match_numbers_1_72:
+    ok: true
+  last_matchday_simultaneous_within_each_group:
+    ok: true
+  elo_rows:
+    observed: 242
+    expected: 242
+    ok: true
+  fifa_ranking_rows:
+    observed: 211
+    expected: 211
+    ok: true
+  fifa_ranks_unique_1_211:
+    ok: true
+  annex_c_rows:
+    observed: 495
+    expected: 495
+    ok: true
+  annex_c_unique_qualifying_sets:
+    observed: 495
+    expected: 495
+    ok: true
+  draw_pots_12_each:
+    observed:
+      1: 12
+      2: 12
+      3: 12
+      4: 12
+    ok: true
+  nonqualified_source_rows:
+    observed: 158
+    official_page_warning: internal count/list inconsistency preserved
+    ok_for_top16_sensitivity: true
+  top16_elo_candidates:
+    observed: 16
+    expected: 16
+    ok: true
+  cards_not_in_active_tiebreak:
+    ok: true

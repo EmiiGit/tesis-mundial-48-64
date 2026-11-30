@@ -1,0 +1,82 @@
+{
+  "run_id": 40825660839,
+  "commit": "96b88c34aea4b4482917b47c92e8339755e854d7",
+  "url": "https://github.com/EmiiGit/tesis-mundial-48-64/actions/runs/40825660839",
+  "conclusion": "success",
+  "jobs": [
+    {
+      "id": 123287998697,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-29T05:50:12Z",
+      "completed_at": "2026-10-29T05:54:29Z",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Install reproducible runtime",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Validate model and conservative scenario enumeration",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Regenerate and validate all 900 draws",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run final simulations and independent replication pilot",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Execute N01-N06 with Jupyter",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Verify completed outputs and precision",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Preserve results and checkpoints even on failure",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+metadata:
+  name: Formato contrafactual de 64 equipos - configuración estructural de tesis
+  official_fifa_format: false
+  warning: Las decisiones que FIFA nunca tomó para un Mundial de 64 son supuestos metodológicos y deben documentarse como
+    tales.
+group_stage:
+  teams: 64
+  groups: 16
+  teams_per_group: 4
+  matches_per_team: 3
+  matches_per_group: 6
+  matches_total: 96
+  points:
+    win: 3
+    draw: 1
+    loss: 0
+qualification:
+  top_per_group: 2
+  best_thirds: 0
+  round_of_32_total: 32
+  intergroup_dependency_for_group_qualification: false
+last_matchday:
+  same_group_matches_simultaneous: true
+disciplinary_conduct:
+  modeled_in_thesis: false
+team_composition:
+  base_48: processed/equipos_mundial_2026.csv
+  sensitivity_top16_elo: processed/top16_no_clasificados_por_elo_2026-06-10.csv
+  base_confederation_expansion: PENDIENTE_DECISION_METODOLOGICA_CON_DIRECTORES
+draw:
+  proposed_structure: 4 pots of 16; one team from each pot per group
+  exact_64_team_pot_construction: PENDIENTE_DECISION_METODOLOGICA
+  confederation_constraints: PENDIENTE_ADAPTACION_METODOLOGICA_FROM_REAL_2026_DRAW

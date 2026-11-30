@@ -1,0 +1,7 @@
+estimando,metrica,objetivo,semiancho,cumple
+48_grupos_reales,tasa_partidos_stakeless,0.005,0.0025472354079378,True
+48_grupos_reales,weighted_stakeless_equipo,0.003,0.0014503451687601,True
+64_confederaciones - 48_redraw_estructural,tasa_partidos_stakeless,0.005,0.0035698221217021,True
+64_elo_puro - 48_redraw_estructural,tasa_partidos_stakeless,0.005,0.0036267065304337,True
+64_confederaciones - 48_redraw_estructural,weighted_stakeless_equipo,0.003,0.0015805075595238,True
+64_elo_puro - 48_redraw_estructural,weighted_stakeless_equipo,0.003,0.0015579059982007,True

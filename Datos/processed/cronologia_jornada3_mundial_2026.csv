@@ -1,0 +1,13 @@
+group,kickoff_datetime_utc,bloque_temporal,cantidad_grupos_finalizados_antes,grupos_mismo_bloque,source_schedule_pdf_url
+B,2026-06-24 19:00:00+00:00,1,0,B,https://digitalhub.fifa.com/asset/4b5d4417-3343-4732-9cdf-14b6662af407/FWC26-Match-Schedule_English.pdf
+C,2026-06-24 22:00:00+00:00,2,1,C,https://digitalhub.fifa.com/asset/4b5d4417-3343-4732-9cdf-14b6662af407/FWC26-Match-Schedule_English.pdf
+A,2026-06-25 01:00:00+00:00,3,2,A,https://digitalhub.fifa.com/asset/4b5d4417-3343-4732-9cdf-14b6662af407/FWC26-Match-Schedule_English.pdf
+E,2026-06-25 20:00:00+00:00,4,3,E,https://digitalhub.fifa.com/asset/4b5d4417-3343-4732-9cdf-14b6662af407/FWC26-Match-Schedule_English.pdf
+F,2026-06-25 23:00:00+00:00,5,4,F,https://digitalhub.fifa.com/asset/4b5d4417-3343-4732-9cdf-14b6662af407/FWC26-Match-Schedule_English.pdf
+D,2026-06-26 02:00:00+00:00,6,5,D,https://digitalhub.fifa.com/asset/4b5d4417-3343-4732-9cdf-14b6662af407/FWC26-Match-Schedule_English.pdf
+I,2026-06-26 19:00:00+00:00,7,6,I,https://digitalhub.fifa.com/asset/4b5d4417-3343-4732-9cdf-14b6662af407/FWC26-Match-Schedule_English.pdf
+H,2026-06-27 00:00:00+00:00,8,7,H,https://digitalhub.fifa.com/asset/4b5d4417-3343-4732-9cdf-14b6662af407/FWC26-Match-Schedule_English.pdf
+G,2026-06-27 03:00:00+00:00,9,8,G,https://digitalhub.fifa.com/asset/4b5d4417-3343-4732-9cdf-14b6662af407/FWC26-Match-Schedule_English.pdf
+L,2026-06-27 21:00:00+00:00,10,9,L,https://digitalhub.fifa.com/asset/4b5d4417-3343-4732-9cdf-14b6662af407/FWC26-Match-Schedule_English.pdf
+K,2026-06-27 23:30:00+00:00,11,10,K,https://digitalhub.fifa.com/asset/4b5d4417-3343-4732-9cdf-14b6662af407/FWC26-Match-Schedule_English.pdf
+J,2026-06-28 02:00:00+00:00,12,11,J,https://digitalhub.fifa.com/asset/4b5d4417-3343-4732-9cdf-14b6662af407/FWC26-Match-Schedule_English.pdf

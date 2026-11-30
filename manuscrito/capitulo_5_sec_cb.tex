@@ -1,0 +1,27 @@
+\section{Paridad competitiva de los enfrentamientos}
+\label{sec:cb}
+
+N06 evalúa la paridad previa al juego en todos los partidos de la fase de grupos, sin simular marcadores. Sus dos métricas principales utilizan los Elo efectivos del modelo, de modo que describen los enfrentamientos bajo las mismas condiciones de localía.
+
+La primera es la \textbf{brecha absoluta de Elo efectivo} entre las selecciones $i$ y $j$:
+\begin{equation}
+\label{eq:gap-partido}
+\Delta E_{ij}=|\widetilde E_{i\mid j}-\widetilde E_{j\mid i}|.
+\end{equation}
+Aquí, $\widetilde E_{i\mid j}$ es el Elo de $i$ para ese enfrentamiento: incorpora 100 puntos adicionales si $i$ es Canadá, México o Estados Unidos y su rival no es anfitrión. Entre anfitriones no se aplica el ajuste. La brecha media del sorteo es:
+\begin{equation}
+\label{eq:gap}
+\overline{\Delta E}=\frac{1}{N_{\mathrm{partidos}}}
+\sum_{(i,j)\,\mathrm{partido\ del\ sorteo}}\Delta E_{ij}.
+\end{equation}
+Se expresa en puntos Elo. La brecha calculada con los ratings originales, $|E_i-E_j|$, se conserva como indicador secundario de la fortaleza original de las selecciones.
+
+La segunda métrica es una \textbf{adaptación del índice CB1A} de Csató y Petróczy \cite{csatopetroczy2025}. Para cada grupo se calcula:
+\begin{equation}
+\label{eq:cb1a}
+\mathrm{CB1A}_g=\frac{1}{6}\sum_{m\in M(g)}\bigl(2W_{\mathrm{fav},m}-1\bigr).
+\end{equation}
+$M(g)$ contiene sus seis partidos y $W_{\mathrm{fav},m}=1/(1+10^{-\Delta E_m/400})$ es la expectativa Elo del favorito, calculada con los mismos ratings efectivos. El índice del sorteo es el promedio de los valores de sus grupos. Toma valores desde cero, para enfrentamientos equilibrados, y se aproxima a uno al aumentar el favoritismo. La expectativa Elo no equivale a la probabilidad directa de ganar el partido.
+
+En ambas métricas, valores menores indican mayor paridad. Aunque comparten los ratings, pueden dar comparaciones distintas: CB1A transforma cada brecha de manera no lineal y acotada, mientras que la brecha media conserva su escala en puntos Elo.
+

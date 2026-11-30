@@ -1,0 +1,49 @@
+name: Validate thesis N01-N06
+on:
+  workflow_dispatch:
+  push:
+    branches: ["analysis/precision-300-draws"]
+    paths: ["src/**", "scripts/**", "tests/**", "notebooks/**", "Datos/**", "requirements.txt", ".github/workflows/final_analysis.yml"]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install reproducible runtime
+        run: python -m pip install -r requirements.txt
+      - name: Validate old and refined detectors, chronology and certificates
+        run: python -m pytest -q tests
+      - name: Regenerate and validate all 900 draws
+        run: python -m scripts.validate_draws
+      - name: Run paired detector comparison and 60 replications
+        run: python -m scripts.run_refined_analysis --workers 2
+      - name: Audit N04-N05 precision and external-dependence witnesses
+        run: |
+          python -m scripts.audit_n05_precision
+          python -m scripts.document_n05_audit
+      - name: Audit all N06 draws and document precision
+        run: |
+          python -m scripts.audit_n06
+          python -m scripts.document_n06_audit
+      - name: Execute N01-N06 with Jupyter
+        run: python -m scripts.execute_notebooks
+      - name: Verify completed outputs and precision
+        run: python -m scripts.verify_current_results
+      - name: Preserve results and checkpoints even on failure
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: thesis-validation-${{ github.run_id }}
+          path: |
+            Resultados/actuales/
+            Resultados/auditoria_n05/
+            Resultados/auditoria_n06/
+            notebooks/
+          retention-days: 30

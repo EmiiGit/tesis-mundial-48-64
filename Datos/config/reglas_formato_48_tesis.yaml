@@ -1,0 +1,47 @@
+metadata:
+  name: Formato real FIFA World Cup 2026 - configuración para la tesis
+  official_base: true
+  source_regulations: https://digitalhub.fifa.com/m/636f5c9c6f29771f/original/FWC2026_regulations_EN.pdf
+  important_simplification: El criterio de conducta/tarjetas de FIFA NO se modela, por decisión de la tesis.
+group_stage:
+  teams: 48
+  groups: 12
+  teams_per_group: 4
+  matches_per_team: 3
+  points:
+    win: 3
+    draw: 1
+    loss: 0
+qualification:
+  first_per_group: 12
+  second_per_group: 12
+  best_thirds: 8
+  round_of_32_total: 32
+last_matchday:
+  same_group_matches_simultaneous: true
+  temporal_reference: kickoff_datetime_et/utc from fixture dataset
+group_tiebreak_implemented_order:
+- head_to_head_points
+- head_to_head_goal_difference
+- head_to_head_goals_scored
+- REAPPLY_HEAD_TO_HEAD_TO_REMAINING_TIED_SUBSET
+- overall_goal_difference
+- overall_goals_scored
+- fifa_rank_2026-06-11
+best_thirds_tiebreak_implemented_order:
+- points
+- goal_difference
+- goals_scored
+- fifa_rank_2026-06-11
+disciplinary_conduct:
+  official_fifa_rule_exists: true
+  modeled_in_thesis: false
+  implementation: skip team-conduct criterion and proceed directly to FIFA ranking
+  reason: confirmed methodological simplification; no card simulation/data collection
+fifa_ranking_fallback:
+  dataset: processed/fifa_ranking_desempate_2026-06-11.csv
+  ranking_positions_unique: true
+  previous_editions_required_in_current_dataset: false
+annex_c:
+  dataset: processed/combinaciones_495_mejores_terceros_fifa_2026.csv
+  rows: 495

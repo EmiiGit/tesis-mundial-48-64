@@ -1,0 +1,32 @@
+{
+  "torneos": 56000,
+  "semillas_torneo_unicas": 56000,
+  "sorteos": 900,
+  "replicas_por_sorteo": 60,
+  "modelo": 100,
+  "detector": "informativo_v2",
+  "objetivos_precision_cumplidos": 6,
+  "objetivos_precision_evaluados": 6,
+  "notebooks_ejecutados": 6,
+  "metodo_ejecucion": "IPython",
+  "calendario": {
+    "ultima_j2": "2026-06-24 02:00:00+00:00",
+    "primera_j3": "2026-06-24 19:00:00+00:00",
+    "separacion_horas": 17.0,
+    "criterio": "J1/J2 conocidas para todos; sólo J3 de bloques anteriores finalizadas"
+  },
+  "primeros_15_preservados": true,
+  "n06_sin_cambios": false,
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "source_sha256": "abd438714ba0124d0c4d0e501dab06fb792b5b7b9ef050bd7b324cdba5ee3e93",
+  "actualizacion_n06": {
+    "metricas_principales": [
+      "cba1_elo_efectivo",
+      "media_gap_elo_efectivo"
+    ],
+    "validacion": "actualizacion_n06.json",
+    "n04_n05_preservados": true
+  }
+}

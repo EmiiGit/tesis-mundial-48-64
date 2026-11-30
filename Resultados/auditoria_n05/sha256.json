@@ -1,0 +1,19 @@
+{
+  "Resultados/auditoria_n05/diferencias_prefijos.csv": "f2cf440c549de3b764bcde3cf1ef02e086df7e0ad0c412eec0226e743ccef63a",
+  "Resultados/auditoria_n05/medias_prefijos.csv": "8f3ac63a166ad7e9a1da91b8f5b49a39480286fce3f2e20f971f04b4f28a14a6",
+  "Resultados/auditoria_n05/dependencia_grupos.csv": "1b3f3aff1570e95b2259afdced85afb4ddb05ff73dfacccd890b4e27b57a00bc",
+  "Resultados/auditoria_n05/manifest.json": "b093a7ff32f6d334ffa082f3038cbf73f6531ad34b2ffea9160160c043b2dff6",
+  "Resultados/auditoria_n05/ceros_limite_muestral.csv": "07494bcfaf57604d4805df3dc95ceb7a430774c344ff7e08d75ade743cd3b2e4",
+  "Resultados/auditoria_n05/dependencia_casos.csv": "3c17e747f18ace25e5e1938c0228fba8b2ba4e0016282ab87e3ed4d9f1ad906d",
+  "Resultados/auditoria_n05/precision_prefijos.svg": "807ebeab7ebb9c760d9af5738292b55fac8b0e396b699c4f3fa108a1939cfe53",
+  "Resultados/auditoria_n05/cambios_emparejados.csv": "465b7d0acca02fe3f403369f88dcc35d6a6c8ed98742308db6e7ca01597ed2b8",
+  "Resultados/auditoria_n05/dependencia_testigos.json": "aed0eca3f7591291b18023396430c323770ca7601fda25ea12d01234ce47e475",
+  "Resultados/auditoria_n05/validacion_local.json": "d676dcd2ff2b26b24f0840daef2c0696ab15c7559412fa869703089d88805300",
+  "Resultados/auditoria_n05/componentes_varianza.csv": "a6208e7618cc9b8dbede82675b14eb679f74735c1b0985155aac2e13d482376e",
+  "Resultados/auditoria_n05/precision_final.csv": "ca6af4586d39a34abfe4cf706f62b762b166c8056c9677c18b1846120c49c425",
+  "scripts/audit_n05_precision.py": "0c9d04a145441399532f5b877269b67ad0c57c0e25ecbee88f9232f8a9703ce8",
+  "scripts/document_n05_audit.py": "a5362864527d8ce8775a8e343fbcdc30c9daa873530ffb775cede524db742484",
+  "tests/test_auditoria_n05.py": "0c3a737f2d7b3ba2d443d174906454ad37e6706a77dbd7a73c08d595d9ffbcab",
+  "docs/auditoria_precision_N04_N05.md": "06a177f2a5c72aeaf5f70ffe41ff84b7bd07a2b9c25caa207d34aa532aec36fa",
+  "docs/cambios_resumen_N05_auditoria.md": "c70cd0327995778cc1b76dec9040a1abdf5a13ab4f3c7a4bb0dcedab59f93c73"
+}

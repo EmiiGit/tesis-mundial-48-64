@@ -1,0 +1,21 @@
+{
+  "decision": "60 torneos por sorteo, fijados antes de ejecutar",
+  "base_commit": "1912e1ca66018a5388de6cb3b2725b5c10bdf6af",
+  "draws_per_scenario": 300,
+  "replicates": 60,
+  "fixed_tournaments": 2000,
+  "seed_root_extension": 2026102907,
+  "preserve_first_replicates": 15,
+  "checkpoints": [
+    15,
+    30,
+    60
+  ],
+  "precision_targets": {
+    "tasa_partidos_stakeless": 0.005,
+    "weighted_stakeless_equipo": 0.003
+  },
+  "comparison": "detector nuevo vs anterior emparejado con mismos 15500 torneos; luego 15/30/60 con mismo detector nuevo",
+  "stop": "No ampliar según signo/significancia; informar los márgenes a 60",
+  "scope": "H2H y comparaciones certificables sin fijar marcadores futuros; cotas de puntos de terceros pendientes; no se afirma solucionador exacto de todo marcador entero"
+}

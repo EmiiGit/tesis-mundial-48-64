@@ -1,0 +1,38 @@
+{
+  "n04": {
+    "n_equipos_j3": 48,
+    "n_partidos_j3": 24,
+    "n_equipos_stakeless": 16,
+    "n_equipos_ya_clasificados": 11,
+    "n_equipos_ya_eliminados": 5,
+    "n_equipos_competitivos": 32,
+    "tasa_equipos_stakeless": 0.3333333333333333,
+    "tasa_equipos_ya_clasificados": 0.22916666666666666,
+    "tasa_equipos_ya_eliminados": 0.10416666666666667,
+    "weighted_stakeless_equipo": 0.14733736028374253,
+    "suma_weighted_stakeless_equipo": 7.072193293619641,
+    "media_W_entre_equipos_stakeless": 0.44201208085122756,
+    "n_partidos_competitivos": 13,
+    "n_partidos_debilmente_stakeless": 6,
+    "n_partidos_fuertemente_stakeless": 5,
+    "tasa_partidos_stakeless": 0.4583333333333333,
+    "tasa_partidos_debilmente_stakeless": 0.25,
+    "tasa_partidos_fuertemente_stakeless": 0.20833333333333334,
+    "tasa_clasificados_con_posicion_en_juego_sobre_total": 0.14583333333333334,
+    "tasa_clasificados_con_posicion_en_juego_condicional": 0.6363636363636364
+  },
+  "n05": {
+    "n_equipos_j3": 48,
+    "n_partidos_j3": 24,
+    "n_equipos_dependencia_intergrupal": 28,
+    "tasa_equipos_dependencia_intergrupal": 0.5833333333333334,
+    "media_fraccion_escenarios_dependencia_intergrupal": 0.17592592592592593,
+    "n_partidos_con_dependencia_intergrupal": 18,
+    "tasa_partidos_con_dependencia_intergrupal": 0.75,
+    "n_partidos_colusion_condicional_estricta": 2,
+    "tasa_partidos_colusion_condicional_estricta": 0.08333333333333333,
+    "n_partidos_colusion_robusta_ex_ante": 2,
+    "tasa_partidos_colusion_robusta_ex_ante": 0.08333333333333333,
+    "media_fraccion_contextos_otro_partido_con_colusion": 0.08333333333333333
+  }
+}

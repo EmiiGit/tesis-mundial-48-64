@@ -1,0 +1,577 @@
+sorteo,rep,grupo,equipo,detectado,n_escenarios,testigo_en_grilla
+1,1,A,Mexico,False,0,False
+1,1,A,Saudi Arabia,False,0,False
+1,1,A,Switzerland,False,0,False
+1,1,A,Ghana,True,3,True
+1,1,B,Canada,False,0,False
+1,1,B,Bosnia and Herzegovina,True,3,True
+1,1,B,Algeria,True,6,True
+1,1,B,Croatia,True,1,True
+1,1,C,Argentina,True,1,True
+1,1,C,Japan,True,3,True
+1,1,C,Czechia,True,6,True
+1,1,C,Scotland,False,0,False
+1,1,D,USA,False,0,False
+1,1,D,South Africa,True,2,True
+1,1,D,IR Iran,False,0,False
+1,1,D,Türkiye,True,1,True
+1,1,E,England,False,0,False
+1,1,E,Iraq,True,1,True
+1,1,E,Egypt,True,3,True
+1,1,E,Austria,True,6,True
+1,1,F,Germany,True,3,True
+1,1,F,Uruguay,False,0,False
+1,1,F,Congo DR,False,0,False
+1,1,F,Qatar,True,3,True
+1,1,G,Portugal,True,2,True
+1,1,G,Paraguay,True,1,True
+1,1,G,Morocco,False,0,False
+1,1,G,Jordan,False,0,False
+1,1,H,Brazil,False,0,False
+1,1,H,Sweden,False,0,False
+1,1,H,Norway,False,0,False
+1,1,H,Australia,True,3,True
+1,1,I,Spain,False,0,False
+1,1,I,Korea Republic,False,0,False
+1,1,I,Haiti,True,3,True
+1,1,I,Côte d'Ivoire,False,0,False
+1,1,J,Belgium,False,0,False
+1,1,J,Panama,False,0,False
+1,1,J,Colombia,False,0,False
+1,1,J,Cabo Verde,False,0,False
+1,1,K,France,False,0,False
+1,1,K,New Zealand,True,3,True
+1,1,K,Tunisia,True,3,True
+1,1,K,Ecuador,False,0,False
+1,1,L,Netherlands,False,0,False
+1,1,L,Senegal,True,3,True
+1,1,L,Curaçao,True,3,True
+1,1,L,Uzbekistan,False,0,False
+1,15,A,Mexico,True,2,True
+1,15,A,Saudi Arabia,True,5,True
+1,15,A,Switzerland,False,0,False
+1,15,A,Ghana,True,3,True
+1,15,B,Canada,False,0,False
+1,15,B,Bosnia and Herzegovina,True,3,True
+1,15,B,Algeria,True,3,True
+1,15,B,Croatia,False,0,False
+1,15,C,Argentina,True,5,True
+1,15,C,Japan,True,3,True
+1,15,C,Czechia,True,2,True
+1,15,C,Scotland,False,0,False
+1,15,D,USA,False,0,False
+1,15,D,South Africa,True,3,True
+1,15,D,IR Iran,False,0,False
+1,15,D,Türkiye,False,0,False
+1,15,E,England,True,2,True
+1,15,E,Iraq,True,2,True
+1,15,E,Egypt,True,2,True
+1,15,E,Austria,True,4,True
+1,15,F,Germany,False,0,False
+1,15,F,Uruguay,True,3,True
+1,15,F,Congo DR,False,0,False
+1,15,F,Qatar,False,0,False
+1,15,G,Portugal,True,1,False
+1,15,G,Paraguay,True,3,True
+1,15,G,Morocco,False,0,False
+1,15,G,Jordan,True,3,True
+1,15,H,Brazil,True,3,True
+1,15,H,Sweden,True,3,True
+1,15,H,Norway,True,1,False
+1,15,H,Australia,False,0,False
+1,15,I,Spain,True,3,True
+1,15,I,Korea Republic,False,0,False
+1,15,I,Haiti,False,0,False
+1,15,I,Côte d'Ivoire,True,3,True
+1,15,J,Belgium,False,0,False
+1,15,J,Panama,False,0,False
+1,15,J,Colombia,False,0,False
+1,15,J,Cabo Verde,False,0,False
+1,15,K,France,False,0,False
+1,15,K,New Zealand,False,0,False
+1,15,K,Tunisia,False,0,False
+1,15,K,Ecuador,False,0,False
+1,15,L,Netherlands,False,0,False
+1,15,L,Senegal,False,0,False
+1,15,L,Curaçao,False,0,False
+1,15,L,Uzbekistan,False,0,False
+1,30,A,Mexico,False,0,False
+1,30,A,Saudi Arabia,True,6,True
+1,30,A,Switzerland,True,3,True
+1,30,A,Ghana,False,0,False
+1,30,B,Canada,False,0,False
+1,30,B,Bosnia and Herzegovina,True,4,True
+1,30,B,Algeria,True,2,True
+1,30,B,Croatia,True,5,True
+1,30,C,Argentina,False,0,False
+1,30,C,Japan,True,6,True
+1,30,C,Czechia,True,3,True
+1,30,C,Scotland,False,0,False
+1,30,D,USA,False,0,False
+1,30,D,South Africa,True,3,True
+1,30,D,IR Iran,True,1,True
+1,30,D,Türkiye,True,3,True
+1,30,E,England,False,0,False
+1,30,E,Iraq,True,3,True
+1,30,E,Egypt,True,6,True
+1,30,E,Austria,False,0,False
+1,30,F,Germany,False,0,False
+1,30,F,Uruguay,True,3,True
+1,30,F,Congo DR,True,6,True
+1,30,F,Qatar,False,0,False
+1,30,G,Portugal,True,2,True
+1,30,G,Paraguay,False,0,False
+1,30,G,Morocco,False,0,False
+1,30,G,Jordan,False,0,False
+1,30,H,Brazil,False,0,False
+1,30,H,Sweden,False,0,False
+1,30,H,Norway,False,0,False
+1,30,H,Australia,True,3,True
+1,30,I,Spain,False,0,False
+1,30,I,Korea Republic,False,0,False
+1,30,I,Haiti,True,2,True
+1,30,I,Côte d'Ivoire,False,0,False
+1,30,J,Belgium,False,0,False
+1,30,J,Panama,False,0,False
+1,30,J,Colombia,False,0,False
+1,30,J,Cabo Verde,False,0,False
+1,30,K,France,False,0,False
+1,30,K,New Zealand,True,1,False
+1,30,K,Tunisia,True,3,True
+1,30,K,Ecuador,True,3,True
+1,30,L,Netherlands,False,0,False
+1,30,L,Senegal,False,0,False
+1,30,L,Curaçao,False,0,False
+1,30,L,Uzbekistan,False,0,False
+1,60,A,Mexico,False,0,False
+1,60,A,Saudi Arabia,True,3,True
+1,60,A,Switzerland,True,3,True
+1,60,A,Ghana,False,0,False
+1,60,B,Canada,True,6,True
+1,60,B,Bosnia and Herzegovina,False,0,False
+1,60,B,Algeria,True,1,True
+1,60,B,Croatia,True,3,True
+1,60,C,Argentina,True,3,True
+1,60,C,Japan,False,0,False
+1,60,C,Czechia,False,0,False
+1,60,C,Scotland,True,3,True
+1,60,D,USA,False,0,False
+1,60,D,South Africa,True,3,True
+1,60,D,IR Iran,True,3,True
+1,60,D,Türkiye,False,0,False
+1,60,E,England,True,2,True
+1,60,E,Iraq,False,0,False
+1,60,E,Egypt,True,1,True
+1,60,E,Austria,False,0,False
+1,60,F,Germany,True,1,True
+1,60,F,Uruguay,False,0,False
+1,60,F,Congo DR,True,3,True
+1,60,F,Qatar,True,3,True
+1,60,G,Portugal,False,0,False
+1,60,G,Paraguay,False,0,False
+1,60,G,Morocco,False,0,False
+1,60,G,Jordan,True,3,True
+1,60,H,Brazil,True,3,True
+1,60,H,Sweden,False,0,False
+1,60,H,Norway,False,0,False
+1,60,H,Australia,True,3,True
+1,60,I,Spain,False,0,False
+1,60,I,Korea Republic,True,3,True
+1,60,I,Haiti,True,3,True
+1,60,I,Côte d'Ivoire,False,0,False
+1,60,J,Belgium,False,0,False
+1,60,J,Panama,False,0,False
+1,60,J,Colombia,False,0,False
+1,60,J,Cabo Verde,False,0,False
+1,60,K,France,False,0,False
+1,60,K,New Zealand,True,3,True
+1,60,K,Tunisia,True,3,True
+1,60,K,Ecuador,False,0,False
+1,60,L,Netherlands,False,0,False
+1,60,L,Senegal,False,0,False
+1,60,L,Curaçao,False,0,False
+1,60,L,Uzbekistan,True,3,True
+2,1,A,Mexico,True,1,True
+2,1,A,South Africa,True,6,True
+2,1,A,IR Iran,True,3,True
+2,1,A,Sweden,False,0,False
+2,1,B,Canada,False,0,False
+2,1,B,Bosnia and Herzegovina,True,3,True
+2,1,B,Algeria,True,3,True
+2,1,B,Japan,False,0,False
+2,1,C,Netherlands,True,3,True
+2,1,C,Senegal,False,0,False
+2,1,C,New Zealand,False,0,False
+2,1,C,Saudi Arabia,True,6,True
+2,1,D,USA,False,0,False
+2,1,D,Paraguay,True,3,True
+2,1,D,Croatia,True,3,True
+2,1,D,Ghana,False,0,False
+2,1,E,Argentina,True,4,True
+2,1,E,Türkiye,True,2,True
+2,1,E,Panama,True,2,True
+2,1,E,Morocco,True,2,True
+2,1,F,Brazil,False,0,False
+2,1,F,Switzerland,True,2,True
+2,1,F,Congo DR,True,1,True
+2,1,F,Uzbekistan,True,3,True
+2,1,G,England,False,0,False
+2,1,G,Egypt,True,3,True
+2,1,G,Ecuador,True,1,True
+2,1,G,Jordan,True,3,True
+2,1,H,Germany,False,0,False
+2,1,H,Curaçao,False,0,False
+2,1,H,Norway,False,0,False
+2,1,H,Korea Republic,True,3,True
+2,1,I,Belgium,True,1,True
+2,1,I,Uruguay,False,0,False
+2,1,I,Haiti,True,3,True
+2,1,I,Qatar,True,3,True
+2,1,J,France,False,0,False
+2,1,J,Côte d'Ivoire,False,0,False
+2,1,J,Colombia,False,0,False
+2,1,J,Czechia,False,0,False
+2,1,K,Portugal,False,0,False
+2,1,K,Iraq,False,0,False
+2,1,K,Tunisia,False,0,False
+2,1,K,Austria,False,0,False
+2,1,L,Spain,False,0,False
+2,1,L,Australia,False,0,False
+2,1,L,Cabo Verde,True,3,True
+2,1,L,Scotland,False,0,False
+2,15,A,Mexico,False,0,False
+2,15,A,South Africa,True,6,True
+2,15,A,IR Iran,True,3,True
+2,15,A,Sweden,False,0,False
+2,15,B,Canada,False,0,False
+2,15,B,Bosnia and Herzegovina,True,3,True
+2,15,B,Algeria,True,2,True
+2,15,B,Japan,True,5,True
+2,15,C,Netherlands,False,0,False
+2,15,C,Senegal,True,2,True
+2,15,C,New Zealand,True,1,True
+2,15,C,Saudi Arabia,True,3,True
+2,15,D,USA,False,0,False
+2,15,D,Paraguay,True,3,True
+2,15,D,Croatia,False,0,False
+2,15,D,Ghana,False,0,False
+2,15,E,Argentina,False,0,False
+2,15,E,Türkiye,True,3,True
+2,15,E,Panama,True,1,True
+2,15,E,Morocco,True,5,True
+2,15,F,Brazil,False,0,False
+2,15,F,Switzerland,False,0,False
+2,15,F,Congo DR,True,3,True
+2,15,F,Uzbekistan,False,0,False
+2,15,G,England,False,0,False
+2,15,G,Egypt,True,3,True
+2,15,G,Ecuador,False,0,False
+2,15,G,Jordan,False,0,False
+2,15,H,Germany,False,0,False
+2,15,H,Curaçao,True,1,True
+2,15,H,Norway,False,0,False
+2,15,H,Korea Republic,True,2,True
+2,15,I,Belgium,False,0,False
+2,15,I,Uruguay,False,0,False
+2,15,I,Haiti,True,3,True
+2,15,I,Qatar,False,0,False
+2,15,J,France,False,0,False
+2,15,J,Côte d'Ivoire,False,0,False
+2,15,J,Colombia,False,0,False
+2,15,J,Czechia,False,0,False
+2,15,K,Portugal,False,0,False
+2,15,K,Iraq,True,3,True
+2,15,K,Tunisia,True,3,True
+2,15,K,Austria,False,0,False
+2,15,L,Spain,False,0,False
+2,15,L,Australia,False,0,False
+2,15,L,Cabo Verde,True,3,True
+2,15,L,Scotland,False,0,False
+2,30,A,Mexico,False,0,False
+2,30,A,South Africa,True,2,True
+2,30,A,IR Iran,True,3,True
+2,30,A,Sweden,True,5,True
+2,30,B,Canada,True,4,True
+2,30,B,Bosnia and Herzegovina,True,2,True
+2,30,B,Algeria,True,2,True
+2,30,B,Japan,True,2,True
+2,30,C,Netherlands,False,0,False
+2,30,C,Senegal,True,2,True
+2,30,C,New Zealand,True,3,True
+2,30,C,Saudi Arabia,True,5,True
+2,30,D,USA,False,0,False
+2,30,D,Paraguay,False,0,False
+2,30,D,Croatia,False,0,False
+2,30,D,Ghana,True,3,True
+2,30,E,Argentina,True,3,True
+2,30,E,Türkiye,False,0,False
+2,30,E,Panama,False,0,False
+2,30,E,Morocco,True,3,True
+2,30,F,Brazil,False,0,False
+2,30,F,Switzerland,True,2,True
+2,30,F,Congo DR,True,2,True
+2,30,F,Uzbekistan,True,2,True
+2,30,G,England,True,3,True
+2,30,G,Egypt,False,0,False
+2,30,G,Ecuador,False,0,False
+2,30,G,Jordan,True,3,True
+2,30,H,Germany,True,3,True
+2,30,H,Curaçao,False,0,False
+2,30,H,Norway,False,0,False
+2,30,H,Korea Republic,True,3,True
+2,30,I,Belgium,False,0,False
+2,30,I,Uruguay,False,0,False
+2,30,I,Haiti,True,3,True
+2,30,I,Qatar,False,0,False
+2,30,J,France,False,0,False
+2,30,J,Côte d'Ivoire,False,0,False
+2,30,J,Colombia,False,0,False
+2,30,J,Czechia,False,0,False
+2,30,K,Portugal,False,0,False
+2,30,K,Iraq,True,3,True
+2,30,K,Tunisia,True,3,True
+2,30,K,Austria,False,0,False
+2,30,L,Spain,True,2,True
+2,30,L,Australia,False,0,False
+2,30,L,Cabo Verde,False,0,False
+2,30,L,Scotland,False,0,False
+2,60,A,Mexico,False,0,False
+2,60,A,South Africa,True,3,True
+2,60,A,IR Iran,True,2,True
+2,60,A,Sweden,True,5,True
+2,60,B,Canada,False,0,False
+2,60,B,Bosnia and Herzegovina,True,3,True
+2,60,B,Algeria,True,6,True
+2,60,B,Japan,True,1,True
+2,60,C,Netherlands,True,2,True
+2,60,C,Senegal,False,0,False
+2,60,C,New Zealand,True,5,True
+2,60,C,Saudi Arabia,True,2,True
+2,60,D,USA,True,3,True
+2,60,D,Paraguay,True,5,True
+2,60,D,Croatia,False,0,False
+2,60,D,Ghana,False,0,False
+2,60,E,Argentina,False,0,False
+2,60,E,Türkiye,True,2,True
+2,60,E,Panama,True,3,True
+2,60,E,Morocco,True,5,True
+2,60,F,Brazil,True,3,True
+2,60,F,Switzerland,False,0,False
+2,60,F,Congo DR,False,0,False
+2,60,F,Uzbekistan,True,3,True
+2,60,G,England,False,0,False
+2,60,G,Egypt,True,2,True
+2,60,G,Ecuador,True,2,True
+2,60,G,Jordan,False,0,False
+2,60,H,Germany,False,0,False
+2,60,H,Curaçao,True,3,True
+2,60,H,Norway,True,1,False
+2,60,H,Korea Republic,True,3,True
+2,60,I,Belgium,True,2,True
+2,60,I,Uruguay,False,0,False
+2,60,I,Haiti,False,0,False
+2,60,I,Qatar,True,2,True
+2,60,J,France,False,0,False
+2,60,J,Côte d'Ivoire,False,0,False
+2,60,J,Colombia,False,0,False
+2,60,J,Czechia,False,0,False
+2,60,K,Portugal,False,0,False
+2,60,K,Iraq,True,3,True
+2,60,K,Tunisia,False,0,False
+2,60,K,Austria,False,0,False
+2,60,L,Spain,True,2,True
+2,60,L,Australia,False,0,False
+2,60,L,Cabo Verde,True,1,True
+2,60,L,Scotland,False,0,False
+3,1,A,Mexico,True,2,False
+3,1,A,Norway,False,0,False
+3,1,A,Colombia,True,5,True
+3,1,A,Jordan,True,3,True
+3,1,B,Canada,True,2,True
+3,1,B,Czechia,True,5,True
+3,1,B,Uzbekistan,False,0,False
+3,1,B,Uruguay,True,4,True
+3,1,C,France,True,6,True
+3,1,C,Japan,True,1,True
+3,1,C,Sweden,False,0,False
+3,1,C,Tunisia,True,3,True
+3,1,D,USA,True,2,True
+3,1,D,Qatar,True,3,True
+3,1,D,Croatia,False,0,False
+3,1,D,Ghana,True,3,True
+3,1,E,England,False,0,False
+3,1,E,Iraq,True,6,True
+3,1,E,Egypt,True,3,True
+3,1,E,Austria,True,1,True
+3,1,F,Argentina,False,0,False
+3,1,F,Senegal,True,3,True
+3,1,F,Türkiye,True,3,True
+3,1,F,Panama,False,0,False
+3,1,G,Netherlands,True,3,True
+3,1,G,Paraguay,False,0,False
+3,1,G,Korea Republic,False,0,False
+3,1,G,Cabo Verde,True,3,True
+3,1,H,Belgium,False,0,False
+3,1,H,Curaçao,True,3,True
+3,1,H,South Africa,True,6,True
+3,1,H,Switzerland,False,0,False
+3,1,I,Germany,False,0,False
+3,1,I,Ecuador,True,3,True
+3,1,I,Congo DR,True,3,True
+3,1,I,Saudi Arabia,False,0,False
+3,1,J,Spain,False,0,False
+3,1,J,Côte d'Ivoire,False,0,False
+3,1,J,IR Iran,False,0,False
+3,1,J,New Zealand,False,0,False
+3,1,K,Portugal,False,0,False
+3,1,K,Haiti,False,0,False
+3,1,K,Algeria,False,0,False
+3,1,K,Australia,False,0,False
+3,1,L,Brazil,False,0,False
+3,1,L,Morocco,True,3,True
+3,1,L,Bosnia and Herzegovina,True,3,True
+3,1,L,Scotland,False,0,False
+3,15,A,Mexico,True,6,True
+3,15,A,Norway,True,1,True
+3,15,A,Colombia,False,0,False
+3,15,A,Jordan,True,3,True
+3,15,B,Canada,False,0,False
+3,15,B,Czechia,True,3,True
+3,15,B,Uzbekistan,True,3,True
+3,15,B,Uruguay,False,0,False
+3,15,C,France,True,6,True
+3,15,C,Japan,True,1,True
+3,15,C,Sweden,False,0,False
+3,15,C,Tunisia,True,3,True
+3,15,D,USA,False,0,False
+3,15,D,Qatar,True,3,True
+3,15,D,Croatia,True,1,True
+3,15,D,Ghana,True,3,True
+3,15,E,England,False,0,False
+3,15,E,Iraq,True,3,True
+3,15,E,Egypt,True,3,True
+3,15,E,Austria,False,0,False
+3,15,F,Argentina,True,3,True
+3,15,F,Senegal,False,0,False
+3,15,F,Türkiye,False,0,False
+3,15,F,Panama,True,3,True
+3,15,G,Netherlands,True,1,False
+3,15,G,Paraguay,False,0,False
+3,15,G,Korea Republic,True,3,True
+3,15,G,Cabo Verde,True,3,True
+3,15,H,Belgium,False,0,False
+3,15,H,Curaçao,False,0,False
+3,15,H,South Africa,True,3,True
+3,15,H,Switzerland,False,0,False
+3,15,I,Germany,False,0,False
+3,15,I,Ecuador,True,2,True
+3,15,I,Congo DR,False,0,False
+3,15,I,Saudi Arabia,False,0,False
+3,15,J,Spain,False,0,False
+3,15,J,Côte d'Ivoire,False,0,False
+3,15,J,IR Iran,False,0,False
+3,15,J,New Zealand,False,0,False
+3,15,K,Portugal,False,0,False
+3,15,K,Haiti,True,3,True
+3,15,K,Algeria,False,0,False
+3,15,K,Australia,False,0,False
+3,15,L,Brazil,False,0,False
+3,15,L,Morocco,True,3,True
+3,15,L,Bosnia and Herzegovina,True,1,True
+3,15,L,Scotland,True,3,True
+3,30,A,Mexico,True,2,True
+3,30,A,Norway,True,5,True
+3,30,A,Colombia,False,0,False
+3,30,A,Jordan,True,3,True
+3,30,B,Canada,True,2,True
+3,30,B,Czechia,True,2,True
+3,30,B,Uzbekistan,True,2,True
+3,30,B,Uruguay,True,4,True
+3,30,C,France,False,0,False
+3,30,C,Japan,True,6,True
+3,30,C,Sweden,True,3,True
+3,30,C,Tunisia,False,0,False
+3,30,D,USA,True,1,True
+3,30,D,Qatar,True,3,True
+3,30,D,Croatia,False,0,False
+3,30,D,Ghana,True,3,True
+3,30,E,England,False,0,False
+3,30,E,Iraq,True,3,True
+3,30,E,Egypt,True,2,True
+3,30,E,Austria,True,3,True
+3,30,F,Argentina,False,0,False
+3,30,F,Senegal,False,0,False
+3,30,F,Türkiye,True,2,True
+3,30,F,Panama,False,0,False
+3,30,G,Netherlands,False,0,False
+3,30,G,Paraguay,True,1,False
+3,30,G,Korea Republic,True,3,True
+3,30,G,Cabo Verde,True,3,True
+3,30,H,Belgium,False,0,False
+3,30,H,Curaçao,True,3,True
+3,30,H,South Africa,True,3,True
+3,30,H,Switzerland,False,0,False
+3,30,I,Germany,True,1,True
+3,30,I,Ecuador,False,0,False
+3,30,I,Congo DR,True,3,True
+3,30,I,Saudi Arabia,False,0,False
+3,30,J,Spain,False,0,False
+3,30,J,Côte d'Ivoire,False,0,False
+3,30,J,IR Iran,False,0,False
+3,30,J,New Zealand,False,0,False
+3,30,K,Portugal,False,0,False
+3,30,K,Haiti,False,0,False
+3,30,K,Algeria,False,0,False
+3,30,K,Australia,False,0,False
+3,30,L,Brazil,False,0,False
+3,30,L,Morocco,False,0,False
+3,30,L,Bosnia and Herzegovina,False,0,False
+3,30,L,Scotland,False,0,False
+3,60,A,Mexico,True,3,True
+3,60,A,Norway,True,1,True
+3,60,A,Colombia,True,1,True
+3,60,A,Jordan,True,6,True
+3,60,B,Canada,True,2,True
+3,60,B,Czechia,True,2,True
+3,60,B,Uzbekistan,True,2,True
+3,60,B,Uruguay,True,4,True
+3,60,C,France,True,6,True
+3,60,C,Japan,True,2,True
+3,60,C,Sweden,True,3,True
+3,60,C,Tunisia,True,1,True
+3,60,D,USA,False,0,False
+3,60,D,Qatar,True,3,True
+3,60,D,Croatia,True,1,True
+3,60,D,Ghana,True,5,True
+3,60,E,England,False,0,False
+3,60,E,Iraq,True,3,True
+3,60,E,Egypt,True,2,True
+3,60,E,Austria,True,5,True
+3,60,F,Argentina,False,0,False
+3,60,F,Senegal,False,0,False
+3,60,F,Türkiye,True,1,True
+3,60,F,Panama,True,3,True
+3,60,G,Netherlands,False,0,False
+3,60,G,Paraguay,False,0,False
+3,60,G,Korea Republic,False,0,False
+3,60,G,Cabo Verde,True,3,True
+3,60,H,Belgium,False,0,False
+3,60,H,Curaçao,True,3,True
+3,60,H,South Africa,True,3,True
+3,60,H,Switzerland,False,0,False
+3,60,I,Germany,False,0,False
+3,60,I,Ecuador,True,3,True
+3,60,I,Congo DR,True,3,True
+3,60,I,Saudi Arabia,False,0,False
+3,60,J,Spain,False,0,False
+3,60,J,Côte d'Ivoire,False,0,False
+3,60,J,IR Iran,False,0,False
+3,60,J,New Zealand,False,0,False
+3,60,K,Portugal,False,0,False
+3,60,K,Haiti,True,3,True
+3,60,K,Algeria,True,3,False
+3,60,K,Australia,False,0,False
+3,60,L,Brazil,False,0,False
+3,60,L,Morocco,True,1,True
+3,60,L,Bosnia and Herzegovina,True,3,True
+3,60,L,Scotland,True,3,True

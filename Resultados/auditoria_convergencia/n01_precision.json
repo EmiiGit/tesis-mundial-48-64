@@ -1,0 +1,8 @@
+{
+  "lambda_value": 2.7,
+  "n": 100000,
+  "mean_halfwidth_normal95": 0.010184271606685545,
+  "variance_halfwidth_normal95": 0.025764395669527065,
+  "n_mean_halfwidth_005": 4149,
+  "note": "Approximate 95% pointwise moment precision; not a test of the whole model."
+}

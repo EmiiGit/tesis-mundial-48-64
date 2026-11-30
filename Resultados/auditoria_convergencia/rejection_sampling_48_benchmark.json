@@ -1,0 +1,25 @@
+{
+  "benchmark": "48-team full rejection sampling acceptance diagnostic",
+  "proposals": 20000000,
+  "seed": 20261028,
+  "batch_size": 1000000,
+  "valid_draws": 2,
+  "acceptance_rate": 1e-07,
+  "acceptance_percent": 1e-05,
+  "proposals_per_valid_point_estimate": 10000000.0,
+  "stage_counts": {
+    "after_pathways": 6348817,
+    "after_pot2": 3462094,
+    "after_pot3": 135717,
+    "valid_complete": 2
+  },
+  "elapsed_seconds_vectorized_diagnostic": 17.80184531211853,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "notes": [
+    "Elapsed time belongs to the vectorized diagnostic implementation and must not be used as the runtime of the original Python rejection sampler.",
+    "The acceptance-rate estimate is noisy because valid draws are extremely rare; its purpose is to document computational impracticality, not to estimate the rate with high precision.",
+    "The sampler conditions only on fixed host positions and pot membership before rejection; all remaining restrictions are checked by rejection.",
+    "This reproducible run replaces the earlier unlogged conversational diagnostic of 6 valid draws in 20,000,000 proposals for formal reporting."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "source_sha256": "06c08cd0f0374e04dfe779c4771a0a396b933855e86373c9f6132686cb29cd46",
+  "host_advantage_elo": 100,
+  "fixed": 2000,
+  "draws_per_scenario": 300,
+  "replicates": 60,
+  "detector": "informativo_v2",
+  "torneos": 56000,
+  "calendario": {
+    "ultima_j2": "2026-06-24 02:00:00+00:00",
+    "primera_j3": "2026-06-24 19:00:00+00:00",
+    "separacion_horas": 17.0,
+    "criterio": "J1/J2 conocidas para todos; sólo J3 de bloques anteriores finalizadas"
+  },
+  "base_commit": "1912e1ca66018a5388de6cb3b2725b5c10bdf6af",
+  "seconds": 22.60271406173706,
+  "source_sha256_simulacion": "abd438714ba0124d0c4d0e501dab06fb792b5b7b9ef050bd7b324cdba5ee3e93",
+  "actualizacion_n06": "Elo efectivo en ambas métricas principales; sin nuevos torneos"
+}

@@ -1,0 +1,2701 @@
+escenario,sorteo_id,tramo,n,n_partidos
+48_redraw_estructural,1,0–199,33,72
+48_redraw_estructural,1,200–399,28,72
+48_redraw_estructural,1,400 o más,11,72
+48_redraw_estructural,2,0–199,30,72
+48_redraw_estructural,2,200–399,35,72
+48_redraw_estructural,2,400 o más,7,72
+48_redraw_estructural,3,0–199,34,72
+48_redraw_estructural,3,200–399,28,72
+48_redraw_estructural,3,400 o más,10,72
+48_redraw_estructural,4,0–199,34,72
+48_redraw_estructural,4,200–399,30,72
+48_redraw_estructural,4,400 o más,8,72
+48_redraw_estructural,5,0–199,34,72
+48_redraw_estructural,5,200–399,29,72
+48_redraw_estructural,5,400 o más,9,72
+48_redraw_estructural,6,0–199,33,72
+48_redraw_estructural,6,200–399,29,72
+48_redraw_estructural,6,400 o más,10,72
+48_redraw_estructural,7,0–199,33,72
+48_redraw_estructural,7,200–399,29,72
+48_redraw_estructural,7,400 o más,10,72
+48_redraw_estructural,8,0–199,28,72
+48_redraw_estructural,8,200–399,34,72
+48_redraw_estructural,8,400 o más,10,72
+48_redraw_estructural,9,0–199,31,72
+48_redraw_estructural,9,200–399,29,72
+48_redraw_estructural,9,400 o más,12,72
+48_redraw_estructural,10,0–199,36,72
+48_redraw_estructural,10,200–399,23,72
+48_redraw_estructural,10,400 o más,13,72
+48_redraw_estructural,11,0–199,31,72
+48_redraw_estructural,11,200–399,26,72
+48_redraw_estructural,11,400 o más,15,72
+48_redraw_estructural,12,0–199,30,72
+48_redraw_estructural,12,200–399,33,72
+48_redraw_estructural,12,400 o más,9,72
+48_redraw_estructural,13,0–199,36,72
+48_redraw_estructural,13,200–399,23,72
+48_redraw_estructural,13,400 o más,13,72
+48_redraw_estructural,14,0–199,31,72
+48_redraw_estructural,14,200–399,29,72
+48_redraw_estructural,14,400 o más,12,72
+48_redraw_estructural,15,0–199,27,72
+48_redraw_estructural,15,200–399,35,72
+48_redraw_estructural,15,400 o más,10,72
+48_redraw_estructural,16,0–199,37,72
+48_redraw_estructural,16,200–399,25,72
+48_redraw_estructural,16,400 o más,10,72
+48_redraw_estructural,17,0–199,34,72
+48_redraw_estructural,17,200–399,30,72
+48_redraw_estructural,17,400 o más,8,72
+48_redraw_estructural,18,0–199,34,72
+48_redraw_estructural,18,200–399,28,72
+48_redraw_estructural,18,400 o más,10,72
+48_redraw_estructural,19,0–199,32,72
+48_redraw_estructural,19,200–399,31,72
+48_redraw_estructural,19,400 o más,9,72
+48_redraw_estructural,20,0–199,34,72
+48_redraw_estructural,20,200–399,26,72
+48_redraw_estructural,20,400 o más,12,72
+48_redraw_estructural,21,0–199,31,72
+48_redraw_estructural,21,200–399,32,72
+48_redraw_estructural,21,400 o más,9,72
+48_redraw_estructural,22,0–199,34,72
+48_redraw_estructural,22,200–399,27,72
+48_redraw_estructural,22,400 o más,11,72
+48_redraw_estructural,23,0–199,35,72
+48_redraw_estructural,23,200–399,27,72
+48_redraw_estructural,23,400 o más,10,72
+48_redraw_estructural,24,0–199,33,72
+48_redraw_estructural,24,200–399,28,72
+48_redraw_estructural,24,400 o más,11,72
+48_redraw_estructural,25,0–199,34,72
+48_redraw_estructural,25,200–399,29,72
+48_redraw_estructural,25,400 o más,9,72
+48_redraw_estructural,26,0–199,34,72
+48_redraw_estructural,26,200–399,27,72
+48_redraw_estructural,26,400 o más,11,72
+48_redraw_estructural,27,0–199,31,72
+48_redraw_estructural,27,200–399,30,72
+48_redraw_estructural,27,400 o más,11,72
+48_redraw_estructural,28,0–199,33,72
+48_redraw_estructural,28,200–399,32,72
+48_redraw_estructural,28,400 o más,7,72
+48_redraw_estructural,29,0–199,29,72
+48_redraw_estructural,29,200–399,32,72
+48_redraw_estructural,29,400 o más,11,72
+48_redraw_estructural,30,0–199,32,72
+48_redraw_estructural,30,200–399,31,72
+48_redraw_estructural,30,400 o más,9,72
+48_redraw_estructural,31,0–199,33,72
+48_redraw_estructural,31,200–399,28,72
+48_redraw_estructural,31,400 o más,11,72
+48_redraw_estructural,32,0–199,30,72
+48_redraw_estructural,32,200–399,32,72
+48_redraw_estructural,32,400 o más,10,72
+48_redraw_estructural,33,0–199,35,72
+48_redraw_estructural,33,200–399,30,72
+48_redraw_estructural,33,400 o más,7,72
+48_redraw_estructural,34,0–199,36,72
+48_redraw_estructural,34,200–399,23,72
+48_redraw_estructural,34,400 o más,13,72
+48_redraw_estructural,35,0–199,32,72
+48_redraw_estructural,35,200–399,28,72
+48_redraw_estructural,35,400 o más,12,72
+48_redraw_estructural,36,0–199,36,72
+48_redraw_estructural,36,200–399,24,72
+48_redraw_estructural,36,400 o más,12,72
+48_redraw_estructural,37,0–199,34,72
+48_redraw_estructural,37,200–399,26,72
+48_redraw_estructural,37,400 o más,12,72
+48_redraw_estructural,38,0–199,35,72
+48_redraw_estructural,38,200–399,24,72
+48_redraw_estructural,38,400 o más,13,72
+48_redraw_estructural,39,0–199,37,72
+48_redraw_estructural,39,200–399,22,72
+48_redraw_estructural,39,400 o más,13,72
+48_redraw_estructural,40,0–199,32,72
+48_redraw_estructural,40,200–399,28,72
+48_redraw_estructural,40,400 o más,12,72
+48_redraw_estructural,41,0–199,30,72
+48_redraw_estructural,41,200–399,31,72
+48_redraw_estructural,41,400 o más,11,72
+48_redraw_estructural,42,0–199,31,72
+48_redraw_estructural,42,200–399,32,72
+48_redraw_estructural,42,400 o más,9,72
+48_redraw_estructural,43,0–199,34,72
+48_redraw_estructural,43,200–399,27,72
+48_redraw_estructural,43,400 o más,11,72
+48_redraw_estructural,44,0–199,30,72
+48_redraw_estructural,44,200–399,27,72
+48_redraw_estructural,44,400 o más,15,72
+48_redraw_estructural,45,0–199,32,72
+48_redraw_estructural,45,200–399,31,72
+48_redraw_estructural,45,400 o más,9,72
+48_redraw_estructural,46,0–199,31,72
+48_redraw_estructural,46,200–399,32,72
+48_redraw_estructural,46,400 o más,9,72
+48_redraw_estructural,47,0–199,31,72
+48_redraw_estructural,47,200–399,30,72
+48_redraw_estructural,47,400 o más,11,72
+48_redraw_estructural,48,0–199,29,72
+48_redraw_estructural,48,200–399,33,72
+48_redraw_estructural,48,400 o más,10,72
+48_redraw_estructural,49,0–199,35,72
+48_redraw_estructural,49,200–399,27,72
+48_redraw_estructural,49,400 o más,10,72
+48_redraw_estructural,50,0–199,32,72
+48_redraw_estructural,50,200–399,28,72
+48_redraw_estructural,50,400 o más,12,72
+48_redraw_estructural,51,0–199,36,72
+48_redraw_estructural,51,200–399,25,72
+48_redraw_estructural,51,400 o más,11,72
+48_redraw_estructural,52,0–199,35,72
+48_redraw_estructural,52,200–399,27,72
+48_redraw_estructural,52,400 o más,10,72
+48_redraw_estructural,53,0–199,31,72
+48_redraw_estructural,53,200–399,31,72
+48_redraw_estructural,53,400 o más,10,72
+48_redraw_estructural,54,0–199,35,72
+48_redraw_estructural,54,200–399,26,72
+48_redraw_estructural,54,400 o más,11,72
+48_redraw_estructural,55,0–199,35,72
+48_redraw_estructural,55,200–399,27,72
+48_redraw_estructural,55,400 o más,10,72
+48_redraw_estructural,56,0–199,34,72
+48_redraw_estructural,56,200–399,30,72
+48_redraw_estructural,56,400 o más,8,72
+48_redraw_estructural,57,0–199,36,72
+48_redraw_estructural,57,200–399,25,72
+48_redraw_estructural,57,400 o más,11,72
+48_redraw_estructural,58,0–199,36,72
+48_redraw_estructural,58,200–399,23,72
+48_redraw_estructural,58,400 o más,13,72
+48_redraw_estructural,59,0–199,32,72
+48_redraw_estructural,59,200–399,31,72
+48_redraw_estructural,59,400 o más,9,72
+48_redraw_estructural,60,0–199,35,72
+48_redraw_estructural,60,200–399,26,72
+48_redraw_estructural,60,400 o más,11,72
+48_redraw_estructural,61,0–199,34,72
+48_redraw_estructural,61,200–399,27,72
+48_redraw_estructural,61,400 o más,11,72
+48_redraw_estructural,62,0–199,32,72
+48_redraw_estructural,62,200–399,29,72
+48_redraw_estructural,62,400 o más,11,72
+48_redraw_estructural,63,0–199,31,72
+48_redraw_estructural,63,200–399,32,72
+48_redraw_estructural,63,400 o más,9,72
+48_redraw_estructural,64,0–199,33,72
+48_redraw_estructural,64,200–399,30,72
+48_redraw_estructural,64,400 o más,9,72
+48_redraw_estructural,65,0–199,36,72
+48_redraw_estructural,65,200–399,25,72
+48_redraw_estructural,65,400 o más,11,72
+48_redraw_estructural,66,0–199,33,72
+48_redraw_estructural,66,200–399,28,72
+48_redraw_estructural,66,400 o más,11,72
+48_redraw_estructural,67,0–199,36,72
+48_redraw_estructural,67,200–399,25,72
+48_redraw_estructural,67,400 o más,11,72
+48_redraw_estructural,68,0–199,35,72
+48_redraw_estructural,68,200–399,26,72
+48_redraw_estructural,68,400 o más,11,72
+48_redraw_estructural,69,0–199,37,72
+48_redraw_estructural,69,200–399,24,72
+48_redraw_estructural,69,400 o más,11,72
+48_redraw_estructural,70,0–199,33,72
+48_redraw_estructural,70,200–399,28,72
+48_redraw_estructural,70,400 o más,11,72
+48_redraw_estructural,71,0–199,34,72
+48_redraw_estructural,71,200–399,28,72
+48_redraw_estructural,71,400 o más,10,72
+48_redraw_estructural,72,0–199,31,72
+48_redraw_estructural,72,200–399,29,72
+48_redraw_estructural,72,400 o más,12,72
+48_redraw_estructural,73,0–199,32,72
+48_redraw_estructural,73,200–399,30,72
+48_redraw_estructural,73,400 o más,10,72
+48_redraw_estructural,74,0–199,34,72
+48_redraw_estructural,74,200–399,24,72
+48_redraw_estructural,74,400 o más,14,72
+48_redraw_estructural,75,0–199,33,72
+48_redraw_estructural,75,200–399,30,72
+48_redraw_estructural,75,400 o más,9,72
+48_redraw_estructural,76,0–199,29,72
+48_redraw_estructural,76,200–399,31,72
+48_redraw_estructural,76,400 o más,12,72
+48_redraw_estructural,77,0–199,31,72
+48_redraw_estructural,77,200–399,33,72
+48_redraw_estructural,77,400 o más,8,72
+48_redraw_estructural,78,0–199,31,72
+48_redraw_estructural,78,200–399,33,72
+48_redraw_estructural,78,400 o más,8,72
+48_redraw_estructural,79,0–199,30,72
+48_redraw_estructural,79,200–399,32,72
+48_redraw_estructural,79,400 o más,10,72
+48_redraw_estructural,80,0–199,34,72
+48_redraw_estructural,80,200–399,26,72
+48_redraw_estructural,80,400 o más,12,72
+48_redraw_estructural,81,0–199,34,72
+48_redraw_estructural,81,200–399,28,72
+48_redraw_estructural,81,400 o más,10,72
+48_redraw_estructural,82,0–199,33,72
+48_redraw_estructural,82,200–399,30,72
+48_redraw_estructural,82,400 o más,9,72
+48_redraw_estructural,83,0–199,29,72
+48_redraw_estructural,83,200–399,33,72
+48_redraw_estructural,83,400 o más,10,72
+48_redraw_estructural,84,0–199,32,72
+48_redraw_estructural,84,200–399,29,72
+48_redraw_estructural,84,400 o más,11,72
+48_redraw_estructural,85,0–199,34,72
+48_redraw_estructural,85,200–399,27,72
+48_redraw_estructural,85,400 o más,11,72
+48_redraw_estructural,86,0–199,32,72
+48_redraw_estructural,86,200–399,30,72
+48_redraw_estructural,86,400 o más,10,72
+48_redraw_estructural,87,0–199,33,72
+48_redraw_estructural,87,200–399,28,72
+48_redraw_estructural,87,400 o más,11,72
+48_redraw_estructural,88,0–199,31,72
+48_redraw_estructural,88,200–399,29,72
+48_redraw_estructural,88,400 o más,12,72
+48_redraw_estructural,89,0–199,31,72
+48_redraw_estructural,89,200–399,33,72
+48_redraw_estructural,89,400 o más,8,72
+48_redraw_estructural,90,0–199,35,72
+48_redraw_estructural,90,200–399,26,72
+48_redraw_estructural,90,400 o más,11,72
+48_redraw_estructural,91,0–199,35,72
+48_redraw_estructural,91,200–399,28,72
+48_redraw_estructural,91,400 o más,9,72
+48_redraw_estructural,92,0–199,35,72
+48_redraw_estructural,92,200–399,24,72
+48_redraw_estructural,92,400 o más,13,72
+48_redraw_estructural,93,0–199,31,72
+48_redraw_estructural,93,200–399,33,72
+48_redraw_estructural,93,400 o más,8,72
+48_redraw_estructural,94,0–199,34,72
+48_redraw_estructural,94,200–399,26,72
+48_redraw_estructural,94,400 o más,12,72
+48_redraw_estructural,95,0–199,33,72
+48_redraw_estructural,95,200–399,29,72
+48_redraw_estructural,95,400 o más,10,72
+48_redraw_estructural,96,0–199,33,72
+48_redraw_estructural,96,200–399,28,72
+48_redraw_estructural,96,400 o más,11,72
+48_redraw_estructural,97,0–199,33,72
+48_redraw_estructural,97,200–399,32,72
+48_redraw_estructural,97,400 o más,7,72
+48_redraw_estructural,98,0–199,30,72
+48_redraw_estructural,98,200–399,32,72
+48_redraw_estructural,98,400 o más,10,72
+48_redraw_estructural,99,0–199,32,72
+48_redraw_estructural,99,200–399,29,72
+48_redraw_estructural,99,400 o más,11,72
+48_redraw_estructural,100,0–199,32,72
+48_redraw_estructural,100,200–399,33,72
+48_redraw_estructural,100,400 o más,7,72
+48_redraw_estructural,101,0–199,29,72
+48_redraw_estructural,101,200–399,32,72
+48_redraw_estructural,101,400 o más,11,72
+48_redraw_estructural,102,0–199,31,72
+48_redraw_estructural,102,200–399,31,72
+48_redraw_estructural,102,400 o más,10,72
+48_redraw_estructural,103,0–199,30,72
+48_redraw_estructural,103,200–399,30,72
+48_redraw_estructural,103,400 o más,12,72
+48_redraw_estructural,104,0–199,33,72
+48_redraw_estructural,104,200–399,27,72
+48_redraw_estructural,104,400 o más,12,72
+48_redraw_estructural,105,0–199,37,72
+48_redraw_estructural,105,200–399,24,72
+48_redraw_estructural,105,400 o más,11,72
+48_redraw_estructural,106,0–199,31,72
+48_redraw_estructural,106,200–399,27,72
+48_redraw_estructural,106,400 o más,14,72
+48_redraw_estructural,107,0–199,33,72
+48_redraw_estructural,107,200–399,28,72
+48_redraw_estructural,107,400 o más,11,72
+48_redraw_estructural,108,0–199,32,72
+48_redraw_estructural,108,200–399,30,72
+48_redraw_estructural,108,400 o más,10,72
+48_redraw_estructural,109,0–199,39,72
+48_redraw_estructural,109,200–399,20,72
+48_redraw_estructural,109,400 o más,13,72
+48_redraw_estructural,110,0–199,28,72
+48_redraw_estructural,110,200–399,36,72
+48_redraw_estructural,110,400 o más,8,72
+48_redraw_estructural,111,0–199,34,72
+48_redraw_estructural,111,200–399,26,72
+48_redraw_estructural,111,400 o más,12,72
+48_redraw_estructural,112,0–199,33,72
+48_redraw_estructural,112,200–399,29,72
+48_redraw_estructural,112,400 o más,10,72
+48_redraw_estructural,113,0–199,30,72
+48_redraw_estructural,113,200–399,31,72
+48_redraw_estructural,113,400 o más,11,72
+48_redraw_estructural,114,0–199,31,72
+48_redraw_estructural,114,200–399,28,72
+48_redraw_estructural,114,400 o más,13,72
+48_redraw_estructural,115,0–199,31,72
+48_redraw_estructural,115,200–399,29,72
+48_redraw_estructural,115,400 o más,12,72
+48_redraw_estructural,116,0–199,36,72
+48_redraw_estructural,116,200–399,25,72
+48_redraw_estructural,116,400 o más,11,72
+48_redraw_estructural,117,0–199,35,72
+48_redraw_estructural,117,200–399,24,72
+48_redraw_estructural,117,400 o más,13,72
+48_redraw_estructural,118,0–199,32,72
+48_redraw_estructural,118,200–399,31,72
+48_redraw_estructural,118,400 o más,9,72
+48_redraw_estructural,119,0–199,31,72
+48_redraw_estructural,119,200–399,30,72
+48_redraw_estructural,119,400 o más,11,72
+48_redraw_estructural,120,0–199,30,72
+48_redraw_estructural,120,200–399,31,72
+48_redraw_estructural,120,400 o más,11,72
+48_redraw_estructural,121,0–199,31,72
+48_redraw_estructural,121,200–399,28,72
+48_redraw_estructural,121,400 o más,13,72
+48_redraw_estructural,122,0–199,32,72
+48_redraw_estructural,122,200–399,26,72
+48_redraw_estructural,122,400 o más,14,72
+48_redraw_estructural,123,0–199,36,72
+48_redraw_estructural,123,200–399,24,72
+48_redraw_estructural,123,400 o más,12,72
+48_redraw_estructural,124,0–199,29,72
+48_redraw_estructural,124,200–399,34,72
+48_redraw_estructural,124,400 o más,9,72
+48_redraw_estructural,125,0–199,32,72
+48_redraw_estructural,125,200–399,28,72
+48_redraw_estructural,125,400 o más,12,72
+48_redraw_estructural,126,0–199,28,72
+48_redraw_estructural,126,200–399,36,72
+48_redraw_estructural,126,400 o más,8,72
+48_redraw_estructural,127,0–199,39,72
+48_redraw_estructural,127,200–399,20,72
+48_redraw_estructural,127,400 o más,13,72
+48_redraw_estructural,128,0–199,32,72
+48_redraw_estructural,128,200–399,29,72
+48_redraw_estructural,128,400 o más,11,72
+48_redraw_estructural,129,0–199,33,72
+48_redraw_estructural,129,200–399,27,72
+48_redraw_estructural,129,400 o más,12,72
+48_redraw_estructural,130,0–199,29,72
+48_redraw_estructural,130,200–399,33,72
+48_redraw_estructural,130,400 o más,10,72
+48_redraw_estructural,131,0–199,31,72
+48_redraw_estructural,131,200–399,31,72
+48_redraw_estructural,131,400 o más,10,72
+48_redraw_estructural,132,0–199,34,72
+48_redraw_estructural,132,200–399,25,72
+48_redraw_estructural,132,400 o más,13,72
+48_redraw_estructural,133,0–199,31,72
+48_redraw_estructural,133,200–399,31,72
+48_redraw_estructural,133,400 o más,10,72
+48_redraw_estructural,134,0–199,31,72
+48_redraw_estructural,134,200–399,33,72
+48_redraw_estructural,134,400 o más,8,72
+48_redraw_estructural,135,0–199,32,72
+48_redraw_estructural,135,200–399,29,72
+48_redraw_estructural,135,400 o más,11,72
+48_redraw_estructural,136,0–199,32,72
+48_redraw_estructural,136,200–399,29,72
+48_redraw_estructural,136,400 o más,11,72
+48_redraw_estructural,137,0–199,31,72
+48_redraw_estructural,137,200–399,32,72
+48_redraw_estructural,137,400 o más,9,72
+48_redraw_estructural,138,0–199,40,72
+48_redraw_estructural,138,200–399,16,72
+48_redraw_estructural,138,400 o más,16,72
+48_redraw_estructural,139,0–199,34,72
+48_redraw_estructural,139,200–399,29,72
+48_redraw_estructural,139,400 o más,9,72
+48_redraw_estructural,140,0–199,31,72
+48_redraw_estructural,140,200–399,30,72
+48_redraw_estructural,140,400 o más,11,72
+48_redraw_estructural,141,0–199,32,72
+48_redraw_estructural,141,200–399,29,72
+48_redraw_estructural,141,400 o más,11,72
+48_redraw_estructural,142,0–199,36,72
+48_redraw_estructural,142,200–399,25,72
+48_redraw_estructural,142,400 o más,11,72
+48_redraw_estructural,143,0–199,34,72
+48_redraw_estructural,143,200–399,29,72
+48_redraw_estructural,143,400 o más,9,72
+48_redraw_estructural,144,0–199,32,72
+48_redraw_estructural,144,200–399,29,72
+48_redraw_estructural,144,400 o más,11,72
+48_redraw_estructural,145,0–199,29,72
+48_redraw_estructural,145,200–399,33,72
+48_redraw_estructural,145,400 o más,10,72
+48_redraw_estructural,146,0–199,28,72
+48_redraw_estructural,146,200–399,29,72
+48_redraw_estructural,146,400 o más,15,72
+48_redraw_estructural,147,0–199,31,72
+48_redraw_estructural,147,200–399,31,72
+48_redraw_estructural,147,400 o más,10,72
+48_redraw_estructural,148,0–199,37,72
+48_redraw_estructural,148,200–399,25,72
+48_redraw_estructural,148,400 o más,10,72
+48_redraw_estructural,149,0–199,33,72
+48_redraw_estructural,149,200–399,30,72
+48_redraw_estructural,149,400 o más,9,72
+48_redraw_estructural,150,0–199,30,72
+48_redraw_estructural,150,200–399,32,72
+48_redraw_estructural,150,400 o más,10,72
+48_redraw_estructural,151,0–199,33,72
+48_redraw_estructural,151,200–399,25,72
+48_redraw_estructural,151,400 o más,14,72
+48_redraw_estructural,152,0–199,34,72
+48_redraw_estructural,152,200–399,29,72
+48_redraw_estructural,152,400 o más,9,72
+48_redraw_estructural,153,0–199,34,72
+48_redraw_estructural,153,200–399,26,72
+48_redraw_estructural,153,400 o más,12,72
+48_redraw_estructural,154,0–199,35,72
+48_redraw_estructural,154,200–399,25,72
+48_redraw_estructural,154,400 o más,12,72
+48_redraw_estructural,155,0–199,32,72
+48_redraw_estructural,155,200–399,31,72
+48_redraw_estructural,155,400 o más,9,72
+48_redraw_estructural,156,0–199,33,72
+48_redraw_estructural,156,200–399,28,72
+48_redraw_estructural,156,400 o más,11,72
+48_redraw_estructural,157,0–199,30,72
+48_redraw_estructural,157,200–399,33,72
+48_redraw_estructural,157,400 o más,9,72
+48_redraw_estructural,158,0–199,33,72
+48_redraw_estructural,158,200–399,28,72
+48_redraw_estructural,158,400 o más,11,72
+48_redraw_estructural,159,0–199,34,72
+48_redraw_estructural,159,200–399,28,72
+48_redraw_estructural,159,400 o más,10,72
+48_redraw_estructural,160,0–199,31,72
+48_redraw_estructural,160,200–399,33,72
+48_redraw_estructural,160,400 o más,8,72
+48_redraw_estructural,161,0–199,32,72
+48_redraw_estructural,161,200–399,31,72
+48_redraw_estructural,161,400 o más,9,72
+48_redraw_estructural,162,0–199,34,72
+48_redraw_estructural,162,200–399,27,72
+48_redraw_estructural,162,400 o más,11,72
+48_redraw_estructural,163,0–199,34,72
+48_redraw_estructural,163,200–399,28,72
+48_redraw_estructural,163,400 o más,10,72
+48_redraw_estructural,164,0–199,32,72
+48_redraw_estructural,164,200–399,29,72
+48_redraw_estructural,164,400 o más,11,72
+48_redraw_estructural,165,0–199,36,72
+48_redraw_estructural,165,200–399,28,72
+48_redraw_estructural,165,400 o más,8,72
+48_redraw_estructural,166,0–199,38,72
+48_redraw_estructural,166,200–399,25,72
+48_redraw_estructural,166,400 o más,9,72
+48_redraw_estructural,167,0–199,33,72
+48_redraw_estructural,167,200–399,26,72
+48_redraw_estructural,167,400 o más,13,72
+48_redraw_estructural,168,0–199,31,72
+48_redraw_estructural,168,200–399,28,72
+48_redraw_estructural,168,400 o más,13,72
+48_redraw_estructural,169,0–199,33,72
+48_redraw_estructural,169,200–399,24,72
+48_redraw_estructural,169,400 o más,15,72
+48_redraw_estructural,170,0–199,34,72
+48_redraw_estructural,170,200–399,24,72
+48_redraw_estructural,170,400 o más,14,72
+48_redraw_estructural,171,0–199,36,72
+48_redraw_estructural,171,200–399,25,72
+48_redraw_estructural,171,400 o más,11,72
+48_redraw_estructural,172,0–199,33,72
+48_redraw_estructural,172,200–399,32,72
+48_redraw_estructural,172,400 o más,7,72
+48_redraw_estructural,173,0–199,31,72
+48_redraw_estructural,173,200–399,31,72
+48_redraw_estructural,173,400 o más,10,72
+48_redraw_estructural,174,0–199,28,72
+48_redraw_estructural,174,200–399,34,72
+48_redraw_estructural,174,400 o más,10,72
+48_redraw_estructural,175,0–199,39,72
+48_redraw_estructural,175,200–399,19,72
+48_redraw_estructural,175,400 o más,14,72
+48_redraw_estructural,176,0–199,34,72
+48_redraw_estructural,176,200–399,26,72
+48_redraw_estructural,176,400 o más,12,72
+48_redraw_estructural,177,0–199,31,72
+48_redraw_estructural,177,200–399,26,72
+48_redraw_estructural,177,400 o más,15,72
+48_redraw_estructural,178,0–199,34,72
+48_redraw_estructural,178,200–399,27,72
+48_redraw_estructural,178,400 o más,11,72
+48_redraw_estructural,179,0–199,34,72
+48_redraw_estructural,179,200–399,26,72
+48_redraw_estructural,179,400 o más,12,72
+48_redraw_estructural,180,0–199,34,72
+48_redraw_estructural,180,200–399,28,72
+48_redraw_estructural,180,400 o más,10,72
+48_redraw_estructural,181,0–199,37,72
+48_redraw_estructural,181,200–399,20,72
+48_redraw_estructural,181,400 o más,15,72
+48_redraw_estructural,182,0–199,27,72
+48_redraw_estructural,182,200–399,34,72
+48_redraw_estructural,182,400 o más,11,72
+48_redraw_estructural,183,0–199,30,72
+48_redraw_estructural,183,200–399,31,72
+48_redraw_estructural,183,400 o más,11,72
+48_redraw_estructural,184,0–199,35,72
+48_redraw_estructural,184,200–399,27,72
+48_redraw_estructural,184,400 o más,10,72
+48_redraw_estructural,185,0–199,34,72
+48_redraw_estructural,185,200–399,27,72
+48_redraw_estructural,185,400 o más,11,72
+48_redraw_estructural,186,0–199,34,72
+48_redraw_estructural,186,200–399,25,72
+48_redraw_estructural,186,400 o más,13,72
+48_redraw_estructural,187,0–199,31,72
+48_redraw_estructural,187,200–399,30,72
+48_redraw_estructural,187,400 o más,11,72
+48_redraw_estructural,188,0–199,37,72
+48_redraw_estructural,188,200–399,22,72
+48_redraw_estructural,188,400 o más,13,72
+48_redraw_estructural,189,0–199,34,72
+48_redraw_estructural,189,200–399,28,72
+48_redraw_estructural,189,400 o más,10,72
+48_redraw_estructural,190,0–199,35,72
+48_redraw_estructural,190,200–399,26,72
+48_redraw_estructural,190,400 o más,11,72
+48_redraw_estructural,191,0–199,32,72
+48_redraw_estructural,191,200–399,29,72
+48_redraw_estructural,191,400 o más,11,72
+48_redraw_estructural,192,0–199,35,72
+48_redraw_estructural,192,200–399,28,72
+48_redraw_estructural,192,400 o más,9,72
+48_redraw_estructural,193,0–199,34,72
+48_redraw_estructural,193,200–399,28,72
+48_redraw_estructural,193,400 o más,10,72
+48_redraw_estructural,194,0–199,31,72
+48_redraw_estructural,194,200–399,30,72
+48_redraw_estructural,194,400 o más,11,72
+48_redraw_estructural,195,0–199,34,72
+48_redraw_estructural,195,200–399,26,72
+48_redraw_estructural,195,400 o más,12,72
+48_redraw_estructural,196,0–199,34,72
+48_redraw_estructural,196,200–399,26,72
+48_redraw_estructural,196,400 o más,12,72
+48_redraw_estructural,197,0–199,30,72
+48_redraw_estructural,197,200–399,31,72
+48_redraw_estructural,197,400 o más,11,72
+48_redraw_estructural,198,0–199,35,72
+48_redraw_estructural,198,200–399,28,72
+48_redraw_estructural,198,400 o más,9,72
+48_redraw_estructural,199,0–199,35,72
+48_redraw_estructural,199,200–399,26,72
+48_redraw_estructural,199,400 o más,11,72
+48_redraw_estructural,200,0–199,31,72
+48_redraw_estructural,200,200–399,32,72
+48_redraw_estructural,200,400 o más,9,72
+48_redraw_estructural,201,0–199,35,72
+48_redraw_estructural,201,200–399,28,72
+48_redraw_estructural,201,400 o más,9,72
+48_redraw_estructural,202,0–199,32,72
+48_redraw_estructural,202,200–399,30,72
+48_redraw_estructural,202,400 o más,10,72
+48_redraw_estructural,203,0–199,32,72
+48_redraw_estructural,203,200–399,29,72
+48_redraw_estructural,203,400 o más,11,72
+48_redraw_estructural,204,0–199,33,72
+48_redraw_estructural,204,200–399,25,72
+48_redraw_estructural,204,400 o más,14,72
+48_redraw_estructural,205,0–199,33,72
+48_redraw_estructural,205,200–399,29,72
+48_redraw_estructural,205,400 o más,10,72
+48_redraw_estructural,206,0–199,36,72
+48_redraw_estructural,206,200–399,23,72
+48_redraw_estructural,206,400 o más,13,72
+48_redraw_estructural,207,0–199,29,72
+48_redraw_estructural,207,200–399,33,72
+48_redraw_estructural,207,400 o más,10,72
+48_redraw_estructural,208,0–199,31,72
+48_redraw_estructural,208,200–399,32,72
+48_redraw_estructural,208,400 o más,9,72
+48_redraw_estructural,209,0–199,32,72
+48_redraw_estructural,209,200–399,30,72
+48_redraw_estructural,209,400 o más,10,72
+48_redraw_estructural,210,0–199,32,72
+48_redraw_estructural,210,200–399,28,72
+48_redraw_estructural,210,400 o más,12,72
+48_redraw_estructural,211,0–199,37,72
+48_redraw_estructural,211,200–399,25,72
+48_redraw_estructural,211,400 o más,10,72
+48_redraw_estructural,212,0–199,38,72
+48_redraw_estructural,212,200–399,25,72
+48_redraw_estructural,212,400 o más,9,72
+48_redraw_estructural,213,0–199,38,72
+48_redraw_estructural,213,200–399,23,72
+48_redraw_estructural,213,400 o más,11,72
+48_redraw_estructural,214,0–199,30,72
+48_redraw_estructural,214,200–399,31,72
+48_redraw_estructural,214,400 o más,11,72
+48_redraw_estructural,215,0–199,31,72
+48_redraw_estructural,215,200–399,32,72
+48_redraw_estructural,215,400 o más,9,72
+48_redraw_estructural,216,0–199,34,72
+48_redraw_estructural,216,200–399,28,72
+48_redraw_estructural,216,400 o más,10,72
+48_redraw_estructural,217,0–199,35,72
+48_redraw_estructural,217,200–399,26,72
+48_redraw_estructural,217,400 o más,11,72
+48_redraw_estructural,218,0–199,31,72
+48_redraw_estructural,218,200–399,33,72
+48_redraw_estructural,218,400 o más,8,72
+48_redraw_estructural,219,0–199,33,72
+48_redraw_estructural,219,200–399,28,72
+48_redraw_estructural,219,400 o más,11,72
+48_redraw_estructural,220,0–199,35,72
+48_redraw_estructural,220,200–399,25,72
+48_redraw_estructural,220,400 o más,12,72
+48_redraw_estructural,221,0–199,32,72
+48_redraw_estructural,221,200–399,31,72
+48_redraw_estructural,221,400 o más,9,72
+48_redraw_estructural,222,0–199,32,72
+48_redraw_estructural,222,200–399,32,72
+48_redraw_estructural,222,400 o más,8,72
+48_redraw_estructural,223,0–199,30,72
+48_redraw_estructural,223,200–399,31,72
+48_redraw_estructural,223,400 o más,11,72
+48_redraw_estructural,224,0–199,31,72
+48_redraw_estructural,224,200–399,34,72
+48_redraw_estructural,224,400 o más,7,72
+48_redraw_estructural,225,0–199,30,72
+48_redraw_estructural,225,200–399,29,72
+48_redraw_estructural,225,400 o más,13,72
+48_redraw_estructural,226,0–199,33,72
+48_redraw_estructural,226,200–399,28,72
+48_redraw_estructural,226,400 o más,11,72
+48_redraw_estructural,227,0–199,34,72
+48_redraw_estructural,227,200–399,27,72
+48_redraw_estructural,227,400 o más,11,72
+48_redraw_estructural,228,0–199,34,72
+48_redraw_estructural,228,200–399,25,72
+48_redraw_estructural,228,400 o más,13,72
+48_redraw_estructural,229,0–199,29,72
+48_redraw_estructural,229,200–399,34,72
+48_redraw_estructural,229,400 o más,9,72
+48_redraw_estructural,230,0–199,36,72
+48_redraw_estructural,230,200–399,25,72
+48_redraw_estructural,230,400 o más,11,72
+48_redraw_estructural,231,0–199,37,72
+48_redraw_estructural,231,200–399,25,72
+48_redraw_estructural,231,400 o más,10,72
+48_redraw_estructural,232,0–199,34,72
+48_redraw_estructural,232,200–399,25,72
+48_redraw_estructural,232,400 o más,13,72
+48_redraw_estructural,233,0–199,29,72
+48_redraw_estructural,233,200–399,33,72
+48_redraw_estructural,233,400 o más,10,72
+48_redraw_estructural,234,0–199,33,72
+48_redraw_estructural,234,200–399,26,72
+48_redraw_estructural,234,400 o más,13,72
+48_redraw_estructural,235,0–199,36,72
+48_redraw_estructural,235,200–399,21,72
+48_redraw_estructural,235,400 o más,15,72
+48_redraw_estructural,236,0–199,34,72
+48_redraw_estructural,236,200–399,27,72
+48_redraw_estructural,236,400 o más,11,72
+48_redraw_estructural,237,0–199,37,72
+48_redraw_estructural,237,200–399,23,72
+48_redraw_estructural,237,400 o más,12,72
+48_redraw_estructural,238,0–199,27,72
+48_redraw_estructural,238,200–399,38,72
+48_redraw_estructural,238,400 o más,7,72
+48_redraw_estructural,239,0–199,36,72
+48_redraw_estructural,239,200–399,25,72
+48_redraw_estructural,239,400 o más,11,72
+48_redraw_estructural,240,0–199,33,72
+48_redraw_estructural,240,200–399,26,72
+48_redraw_estructural,240,400 o más,13,72
+48_redraw_estructural,241,0–199,34,72
+48_redraw_estructural,241,200–399,29,72
+48_redraw_estructural,241,400 o más,9,72
+48_redraw_estructural,242,0–199,35,72
+48_redraw_estructural,242,200–399,26,72
+48_redraw_estructural,242,400 o más,11,72
+48_redraw_estructural,243,0–199,35,72
+48_redraw_estructural,243,200–399,25,72
+48_redraw_estructural,243,400 o más,12,72
+48_redraw_estructural,244,0–199,33,72
+48_redraw_estructural,244,200–399,27,72
+48_redraw_estructural,244,400 o más,12,72
+48_redraw_estructural,245,0–199,36,72
+48_redraw_estructural,245,200–399,26,72
+48_redraw_estructural,245,400 o más,10,72
+48_redraw_estructural,246,0–199,31,72
+48_redraw_estructural,246,200–399,32,72
+48_redraw_estructural,246,400 o más,9,72
+48_redraw_estructural,247,0–199,34,72
+48_redraw_estructural,247,200–399,25,72
+48_redraw_estructural,247,400 o más,13,72
+48_redraw_estructural,248,0–199,34,72
+48_redraw_estructural,248,200–399,28,72
+48_redraw_estructural,248,400 o más,10,72
+48_redraw_estructural,249,0–199,32,72
+48_redraw_estructural,249,200–399,28,72
+48_redraw_estructural,249,400 o más,12,72
+48_redraw_estructural,250,0–199,33,72
+48_redraw_estructural,250,200–399,28,72
+48_redraw_estructural,250,400 o más,11,72
+48_redraw_estructural,251,0–199,35,72
+48_redraw_estructural,251,200–399,22,72
+48_redraw_estructural,251,400 o más,15,72
+48_redraw_estructural,252,0–199,29,72
+48_redraw_estructural,252,200–399,34,72
+48_redraw_estructural,252,400 o más,9,72
+48_redraw_estructural,253,0–199,33,72
+48_redraw_estructural,253,200–399,28,72
+48_redraw_estructural,253,400 o más,11,72
+48_redraw_estructural,254,0–199,34,72
+48_redraw_estructural,254,200–399,25,72
+48_redraw_estructural,254,400 o más,13,72
+48_redraw_estructural,255,0–199,31,72
+48_redraw_estructural,255,200–399,27,72
+48_redraw_estructural,255,400 o más,14,72
+48_redraw_estructural,256,0–199,32,72
+48_redraw_estructural,256,200–399,26,72
+48_redraw_estructural,256,400 o más,14,72
+48_redraw_estructural,257,0–199,35,72
+48_redraw_estructural,257,200–399,27,72
+48_redraw_estructural,257,400 o más,10,72
+48_redraw_estructural,258,0–199,31,72
+48_redraw_estructural,258,200–399,30,72
+48_redraw_estructural,258,400 o más,11,72
+48_redraw_estructural,259,0–199,32,72
+48_redraw_estructural,259,200–399,30,72
+48_redraw_estructural,259,400 o más,10,72
+48_redraw_estructural,260,0–199,29,72
+48_redraw_estructural,260,200–399,30,72
+48_redraw_estructural,260,400 o más,13,72
+48_redraw_estructural,261,0–199,34,72
+48_redraw_estructural,261,200–399,27,72
+48_redraw_estructural,261,400 o más,11,72
+48_redraw_estructural,262,0–199,31,72
+48_redraw_estructural,262,200–399,32,72
+48_redraw_estructural,262,400 o más,9,72
+48_redraw_estructural,263,0–199,34,72
+48_redraw_estructural,263,200–399,29,72
+48_redraw_estructural,263,400 o más,9,72
+48_redraw_estructural,264,0–199,32,72
+48_redraw_estructural,264,200–399,29,72
+48_redraw_estructural,264,400 o más,11,72
+48_redraw_estructural,265,0–199,33,72
+48_redraw_estructural,265,200–399,28,72
+48_redraw_estructural,265,400 o más,11,72
+48_redraw_estructural,266,0–199,34,72
+48_redraw_estructural,266,200–399,27,72
+48_redraw_estructural,266,400 o más,11,72
+48_redraw_estructural,267,0–199,32,72
+48_redraw_estructural,267,200–399,28,72
+48_redraw_estructural,267,400 o más,12,72
+48_redraw_estructural,268,0–199,40,72
+48_redraw_estructural,268,200–399,21,72
+48_redraw_estructural,268,400 o más,11,72
+48_redraw_estructural,269,0–199,36,72
+48_redraw_estructural,269,200–399,23,72
+48_redraw_estructural,269,400 o más,13,72
+48_redraw_estructural,270,0–199,33,72
+48_redraw_estructural,270,200–399,29,72
+48_redraw_estructural,270,400 o más,10,72
+48_redraw_estructural,271,0–199,30,72
+48_redraw_estructural,271,200–399,34,72
+48_redraw_estructural,271,400 o más,8,72
+48_redraw_estructural,272,0–199,32,72
+48_redraw_estructural,272,200–399,32,72
+48_redraw_estructural,272,400 o más,8,72
+48_redraw_estructural,273,0–199,34,72
+48_redraw_estructural,273,200–399,29,72
+48_redraw_estructural,273,400 o más,9,72
+48_redraw_estructural,274,0–199,36,72
+48_redraw_estructural,274,200–399,24,72
+48_redraw_estructural,274,400 o más,12,72
+48_redraw_estructural,275,0–199,32,72
+48_redraw_estructural,275,200–399,30,72
+48_redraw_estructural,275,400 o más,10,72
+48_redraw_estructural,276,0–199,36,72
+48_redraw_estructural,276,200–399,25,72
+48_redraw_estructural,276,400 o más,11,72
+48_redraw_estructural,277,0–199,31,72
+48_redraw_estructural,277,200–399,32,72
+48_redraw_estructural,277,400 o más,9,72
+48_redraw_estructural,278,0–199,31,72
+48_redraw_estructural,278,200–399,29,72
+48_redraw_estructural,278,400 o más,12,72
+48_redraw_estructural,279,0–199,34,72
+48_redraw_estructural,279,200–399,25,72
+48_redraw_estructural,279,400 o más,13,72
+48_redraw_estructural,280,0–199,31,72
+48_redraw_estructural,280,200–399,30,72
+48_redraw_estructural,280,400 o más,11,72
+48_redraw_estructural,281,0–199,32,72
+48_redraw_estructural,281,200–399,30,72
+48_redraw_estructural,281,400 o más,10,72
+48_redraw_estructural,282,0–199,29,72
+48_redraw_estructural,282,200–399,33,72
+48_redraw_estructural,282,400 o más,10,72
+48_redraw_estructural,283,0–199,35,72
+48_redraw_estructural,283,200–399,24,72
+48_redraw_estructural,283,400 o más,13,72
+48_redraw_estructural,284,0–199,37,72
+48_redraw_estructural,284,200–399,23,72
+48_redraw_estructural,284,400 o más,12,72
+48_redraw_estructural,285,0–199,33,72
+48_redraw_estructural,285,200–399,27,72
+48_redraw_estructural,285,400 o más,12,72
+48_redraw_estructural,286,0–199,31,72
+48_redraw_estructural,286,200–399,31,72
+48_redraw_estructural,286,400 o más,10,72
+48_redraw_estructural,287,0–199,31,72
+48_redraw_estructural,287,200–399,30,72
+48_redraw_estructural,287,400 o más,11,72
+48_redraw_estructural,288,0–199,36,72
+48_redraw_estructural,288,200–399,25,72
+48_redraw_estructural,288,400 o más,11,72
+48_redraw_estructural,289,0–199,35,72
+48_redraw_estructural,289,200–399,30,72
+48_redraw_estructural,289,400 o más,7,72
+48_redraw_estructural,290,0–199,32,72
+48_redraw_estructural,290,200–399,29,72
+48_redraw_estructural,290,400 o más,11,72
+48_redraw_estructural,291,0–199,33,72
+48_redraw_estructural,291,200–399,27,72
+48_redraw_estructural,291,400 o más,12,72
+48_redraw_estructural,292,0–199,34,72
+48_redraw_estructural,292,200–399,29,72
+48_redraw_estructural,292,400 o más,9,72
+48_redraw_estructural,293,0–199,32,72
+48_redraw_estructural,293,200–399,28,72
+48_redraw_estructural,293,400 o más,12,72
+48_redraw_estructural,294,0–199,33,72
+48_redraw_estructural,294,200–399,26,72
+48_redraw_estructural,294,400 o más,13,72
+48_redraw_estructural,295,0–199,34,72
+48_redraw_estructural,295,200–399,26,72
+48_redraw_estructural,295,400 o más,12,72
+48_redraw_estructural,296,0–199,32,72
+48_redraw_estructural,296,200–399,29,72
+48_redraw_estructural,296,400 o más,11,72
+48_redraw_estructural,297,0–199,34,72
+48_redraw_estructural,297,200–399,30,72
+48_redraw_estructural,297,400 o más,8,72
+48_redraw_estructural,298,0–199,28,72
+48_redraw_estructural,298,200–399,36,72
+48_redraw_estructural,298,400 o más,8,72
+48_redraw_estructural,299,0–199,31,72
+48_redraw_estructural,299,200–399,32,72
+48_redraw_estructural,299,400 o más,9,72
+48_redraw_estructural,300,0–199,35,72
+48_redraw_estructural,300,200–399,29,72
+48_redraw_estructural,300,400 o más,8,72
+64_confederaciones,1,0–199,45,96
+64_confederaciones,1,200–399,38,96
+64_confederaciones,1,400 o más,13,96
+64_confederaciones,2,0–199,43,96
+64_confederaciones,2,200–399,40,96
+64_confederaciones,2,400 o más,13,96
+64_confederaciones,3,0–199,43,96
+64_confederaciones,3,200–399,41,96
+64_confederaciones,3,400 o más,12,96
+64_confederaciones,4,0–199,40,96
+64_confederaciones,4,200–399,42,96
+64_confederaciones,4,400 o más,14,96
+64_confederaciones,5,0–199,43,96
+64_confederaciones,5,200–399,39,96
+64_confederaciones,5,400 o más,14,96
+64_confederaciones,6,0–199,47,96
+64_confederaciones,6,200–399,35,96
+64_confederaciones,6,400 o más,14,96
+64_confederaciones,7,0–199,45,96
+64_confederaciones,7,200–399,37,96
+64_confederaciones,7,400 o más,14,96
+64_confederaciones,8,0–199,44,96
+64_confederaciones,8,200–399,39,96
+64_confederaciones,8,400 o más,13,96
+64_confederaciones,9,0–199,44,96
+64_confederaciones,9,200–399,38,96
+64_confederaciones,9,400 o más,14,96
+64_confederaciones,10,0–199,47,96
+64_confederaciones,10,200–399,36,96
+64_confederaciones,10,400 o más,13,96
+64_confederaciones,11,0–199,44,96
+64_confederaciones,11,200–399,40,96
+64_confederaciones,11,400 o más,12,96
+64_confederaciones,12,0–199,42,96
+64_confederaciones,12,200–399,45,96
+64_confederaciones,12,400 o más,9,96
+64_confederaciones,13,0–199,45,96
+64_confederaciones,13,200–399,38,96
+64_confederaciones,13,400 o más,13,96
+64_confederaciones,14,0–199,47,96
+64_confederaciones,14,200–399,33,96
+64_confederaciones,14,400 o más,16,96
+64_confederaciones,15,0–199,41,96
+64_confederaciones,15,200–399,41,96
+64_confederaciones,15,400 o más,14,96
+64_confederaciones,16,0–199,40,96
+64_confederaciones,16,200–399,42,96
+64_confederaciones,16,400 o más,14,96
+64_confederaciones,17,0–199,40,96
+64_confederaciones,17,200–399,46,96
+64_confederaciones,17,400 o más,10,96
+64_confederaciones,18,0–199,41,96
+64_confederaciones,18,200–399,41,96
+64_confederaciones,18,400 o más,14,96
+64_confederaciones,19,0–199,45,96
+64_confederaciones,19,200–399,37,96
+64_confederaciones,19,400 o más,14,96
+64_confederaciones,20,0–199,46,96
+64_confederaciones,20,200–399,39,96
+64_confederaciones,20,400 o más,11,96
+64_confederaciones,21,0–199,49,96
+64_confederaciones,21,200–399,32,96
+64_confederaciones,21,400 o más,15,96
+64_confederaciones,22,0–199,43,96
+64_confederaciones,22,200–399,42,96
+64_confederaciones,22,400 o más,11,96
+64_confederaciones,23,0–199,46,96
+64_confederaciones,23,200–399,33,96
+64_confederaciones,23,400 o más,17,96
+64_confederaciones,24,0–199,42,96
+64_confederaciones,24,200–399,41,96
+64_confederaciones,24,400 o más,13,96
+64_confederaciones,25,0–199,48,96
+64_confederaciones,25,200–399,34,96
+64_confederaciones,25,400 o más,14,96
+64_confederaciones,26,0–199,44,96
+64_confederaciones,26,200–399,41,96
+64_confederaciones,26,400 o más,11,96
+64_confederaciones,27,0–199,43,96
+64_confederaciones,27,200–399,38,96
+64_confederaciones,27,400 o más,15,96
+64_confederaciones,28,0–199,43,96
+64_confederaciones,28,200–399,37,96
+64_confederaciones,28,400 o más,16,96
+64_confederaciones,29,0–199,45,96
+64_confederaciones,29,200–399,38,96
+64_confederaciones,29,400 o más,13,96
+64_confederaciones,30,0–199,41,96
+64_confederaciones,30,200–399,45,96
+64_confederaciones,30,400 o más,10,96
+64_confederaciones,31,0–199,41,96
+64_confederaciones,31,200–399,41,96
+64_confederaciones,31,400 o más,14,96
+64_confederaciones,32,0–199,51,96
+64_confederaciones,32,200–399,33,96
+64_confederaciones,32,400 o más,12,96
+64_confederaciones,33,0–199,46,96
+64_confederaciones,33,200–399,35,96
+64_confederaciones,33,400 o más,15,96
+64_confederaciones,34,0–199,46,96
+64_confederaciones,34,200–399,37,96
+64_confederaciones,34,400 o más,13,96
+64_confederaciones,35,0–199,46,96
+64_confederaciones,35,200–399,35,96
+64_confederaciones,35,400 o más,15,96
+64_confederaciones,36,0–199,43,96
+64_confederaciones,36,200–399,38,96
+64_confederaciones,36,400 o más,15,96
+64_confederaciones,37,0–199,42,96
+64_confederaciones,37,200–399,42,96
+64_confederaciones,37,400 o más,12,96
+64_confederaciones,38,0–199,41,96
+64_confederaciones,38,200–399,43,96
+64_confederaciones,38,400 o más,12,96
+64_confederaciones,39,0–199,44,96
+64_confederaciones,39,200–399,39,96
+64_confederaciones,39,400 o más,13,96
+64_confederaciones,40,0–199,41,96
+64_confederaciones,40,200–399,39,96
+64_confederaciones,40,400 o más,16,96
+64_confederaciones,41,0–199,45,96
+64_confederaciones,41,200–399,38,96
+64_confederaciones,41,400 o más,13,96
+64_confederaciones,42,0–199,45,96
+64_confederaciones,42,200–399,39,96
+64_confederaciones,42,400 o más,12,96
+64_confederaciones,43,0–199,43,96
+64_confederaciones,43,200–399,44,96
+64_confederaciones,43,400 o más,9,96
+64_confederaciones,44,0–199,44,96
+64_confederaciones,44,200–399,39,96
+64_confederaciones,44,400 o más,13,96
+64_confederaciones,45,0–199,44,96
+64_confederaciones,45,200–399,39,96
+64_confederaciones,45,400 o más,13,96
+64_confederaciones,46,0–199,45,96
+64_confederaciones,46,200–399,38,96
+64_confederaciones,46,400 o más,13,96
+64_confederaciones,47,0–199,45,96
+64_confederaciones,47,200–399,37,96
+64_confederaciones,47,400 o más,14,96
+64_confederaciones,48,0–199,44,96
+64_confederaciones,48,200–399,36,96
+64_confederaciones,48,400 o más,16,96
+64_confederaciones,49,0–199,49,96
+64_confederaciones,49,200–399,32,96
+64_confederaciones,49,400 o más,15,96
+64_confederaciones,50,0–199,45,96
+64_confederaciones,50,200–399,40,96
+64_confederaciones,50,400 o más,11,96
+64_confederaciones,51,0–199,40,96
+64_confederaciones,51,200–399,42,96
+64_confederaciones,51,400 o más,14,96
+64_confederaciones,52,0–199,40,96
+64_confederaciones,52,200–399,43,96
+64_confederaciones,52,400 o más,13,96
+64_confederaciones,53,0–199,45,96
+64_confederaciones,53,200–399,37,96
+64_confederaciones,53,400 o más,14,96
+64_confederaciones,54,0–199,42,96
+64_confederaciones,54,200–399,40,96
+64_confederaciones,54,400 o más,14,96
+64_confederaciones,55,0–199,46,96
+64_confederaciones,55,200–399,35,96
+64_confederaciones,55,400 o más,15,96
+64_confederaciones,56,0–199,41,96
+64_confederaciones,56,200–399,42,96
+64_confederaciones,56,400 o más,13,96
+64_confederaciones,57,0–199,41,96
+64_confederaciones,57,200–399,43,96
+64_confederaciones,57,400 o más,12,96
+64_confederaciones,58,0–199,43,96
+64_confederaciones,58,200–399,39,96
+64_confederaciones,58,400 o más,14,96
+64_confederaciones,59,0–199,40,96
+64_confederaciones,59,200–399,42,96
+64_confederaciones,59,400 o más,14,96
+64_confederaciones,60,0–199,45,96
+64_confederaciones,60,200–399,39,96
+64_confederaciones,60,400 o más,12,96
+64_confederaciones,61,0–199,46,96
+64_confederaciones,61,200–399,39,96
+64_confederaciones,61,400 o más,11,96
+64_confederaciones,62,0–199,47,96
+64_confederaciones,62,200–399,37,96
+64_confederaciones,62,400 o más,12,96
+64_confederaciones,63,0–199,42,96
+64_confederaciones,63,200–399,45,96
+64_confederaciones,63,400 o más,9,96
+64_confederaciones,64,0–199,40,96
+64_confederaciones,64,200–399,43,96
+64_confederaciones,64,400 o más,13,96
+64_confederaciones,65,0–199,43,96
+64_confederaciones,65,200–399,38,96
+64_confederaciones,65,400 o más,15,96
+64_confederaciones,66,0–199,43,96
+64_confederaciones,66,200–399,43,96
+64_confederaciones,66,400 o más,10,96
+64_confederaciones,67,0–199,45,96
+64_confederaciones,67,200–399,38,96
+64_confederaciones,67,400 o más,13,96
+64_confederaciones,68,0–199,49,96
+64_confederaciones,68,200–399,32,96
+64_confederaciones,68,400 o más,15,96
+64_confederaciones,69,0–199,46,96
+64_confederaciones,69,200–399,36,96
+64_confederaciones,69,400 o más,14,96
+64_confederaciones,70,0–199,40,96
+64_confederaciones,70,200–399,45,96
+64_confederaciones,70,400 o más,11,96
+64_confederaciones,71,0–199,42,96
+64_confederaciones,71,200–399,41,96
+64_confederaciones,71,400 o más,13,96
+64_confederaciones,72,0–199,45,96
+64_confederaciones,72,200–399,37,96
+64_confederaciones,72,400 o más,14,96
+64_confederaciones,73,0–199,42,96
+64_confederaciones,73,200–399,40,96
+64_confederaciones,73,400 o más,14,96
+64_confederaciones,74,0–199,43,96
+64_confederaciones,74,200–399,40,96
+64_confederaciones,74,400 o más,13,96
+64_confederaciones,75,0–199,45,96
+64_confederaciones,75,200–399,41,96
+64_confederaciones,75,400 o más,10,96
+64_confederaciones,76,0–199,46,96
+64_confederaciones,76,200–399,40,96
+64_confederaciones,76,400 o más,10,96
+64_confederaciones,77,0–199,47,96
+64_confederaciones,77,200–399,35,96
+64_confederaciones,77,400 o más,14,96
+64_confederaciones,78,0–199,49,96
+64_confederaciones,78,200–399,36,96
+64_confederaciones,78,400 o más,11,96
+64_confederaciones,79,0–199,45,96
+64_confederaciones,79,200–399,36,96
+64_confederaciones,79,400 o más,15,96
+64_confederaciones,80,0–199,35,96
+64_confederaciones,80,200–399,49,96
+64_confederaciones,80,400 o más,12,96
+64_confederaciones,81,0–199,42,96
+64_confederaciones,81,200–399,41,96
+64_confederaciones,81,400 o más,13,96
+64_confederaciones,82,0–199,45,96
+64_confederaciones,82,200–399,40,96
+64_confederaciones,82,400 o más,11,96
+64_confederaciones,83,0–199,41,96
+64_confederaciones,83,200–399,44,96
+64_confederaciones,83,400 o más,11,96
+64_confederaciones,84,0–199,43,96
+64_confederaciones,84,200–399,37,96
+64_confederaciones,84,400 o más,16,96
+64_confederaciones,85,0–199,48,96
+64_confederaciones,85,200–399,33,96
+64_confederaciones,85,400 o más,15,96
+64_confederaciones,86,0–199,47,96
+64_confederaciones,86,200–399,38,96
+64_confederaciones,86,400 o más,11,96
+64_confederaciones,87,0–199,42,96
+64_confederaciones,87,200–399,42,96
+64_confederaciones,87,400 o más,12,96
+64_confederaciones,88,0–199,42,96
+64_confederaciones,88,200–399,41,96
+64_confederaciones,88,400 o más,13,96
+64_confederaciones,89,0–199,46,96
+64_confederaciones,89,200–399,32,96
+64_confederaciones,89,400 o más,18,96
+64_confederaciones,90,0–199,43,96
+64_confederaciones,90,200–399,37,96
+64_confederaciones,90,400 o más,16,96
+64_confederaciones,91,0–199,45,96
+64_confederaciones,91,200–399,37,96
+64_confederaciones,91,400 o más,14,96
+64_confederaciones,92,0–199,47,96
+64_confederaciones,92,200–399,34,96
+64_confederaciones,92,400 o más,15,96
+64_confederaciones,93,0–199,42,96
+64_confederaciones,93,200–399,42,96
+64_confederaciones,93,400 o más,12,96
+64_confederaciones,94,0–199,43,96
+64_confederaciones,94,200–399,42,96
+64_confederaciones,94,400 o más,11,96
+64_confederaciones,95,0–199,44,96
+64_confederaciones,95,200–399,39,96
+64_confederaciones,95,400 o más,13,96
+64_confederaciones,96,0–199,46,96
+64_confederaciones,96,200–399,38,96
+64_confederaciones,96,400 o más,12,96
+64_confederaciones,97,0–199,43,96
+64_confederaciones,97,200–399,41,96
+64_confederaciones,97,400 o más,12,96
+64_confederaciones,98,0–199,48,96
+64_confederaciones,98,200–399,37,96
+64_confederaciones,98,400 o más,11,96
+64_confederaciones,99,0–199,41,96
+64_confederaciones,99,200–399,45,96
+64_confederaciones,99,400 o más,10,96
+64_confederaciones,100,0–199,44,96
+64_confederaciones,100,200–399,38,96
+64_confederaciones,100,400 o más,14,96
+64_confederaciones,101,0–199,44,96
+64_confederaciones,101,200–399,37,96
+64_confederaciones,101,400 o más,15,96
+64_confederaciones,102,0–199,46,96
+64_confederaciones,102,200–399,37,96
+64_confederaciones,102,400 o más,13,96
+64_confederaciones,103,0–199,43,96
+64_confederaciones,103,200–399,41,96
+64_confederaciones,103,400 o más,12,96
+64_confederaciones,104,0–199,41,96
+64_confederaciones,104,200–399,45,96
+64_confederaciones,104,400 o más,10,96
+64_confederaciones,105,0–199,44,96
+64_confederaciones,105,200–399,38,96
+64_confederaciones,105,400 o más,14,96
+64_confederaciones,106,0–199,44,96
+64_confederaciones,106,200–399,40,96
+64_confederaciones,106,400 o más,12,96
+64_confederaciones,107,0–199,44,96
+64_confederaciones,107,200–399,40,96
+64_confederaciones,107,400 o más,12,96
+64_confederaciones,108,0–199,47,96
+64_confederaciones,108,200–399,35,96
+64_confederaciones,108,400 o más,14,96
+64_confederaciones,109,0–199,46,96
+64_confederaciones,109,200–399,36,96
+64_confederaciones,109,400 o más,14,96
+64_confederaciones,110,0–199,47,96
+64_confederaciones,110,200–399,35,96
+64_confederaciones,110,400 o más,14,96
+64_confederaciones,111,0–199,45,96
+64_confederaciones,111,200–399,40,96
+64_confederaciones,111,400 o más,11,96
+64_confederaciones,112,0–199,46,96
+64_confederaciones,112,200–399,37,96
+64_confederaciones,112,400 o más,13,96
+64_confederaciones,113,0–199,45,96
+64_confederaciones,113,200–399,38,96
+64_confederaciones,113,400 o más,13,96
+64_confederaciones,114,0–199,44,96
+64_confederaciones,114,200–399,37,96
+64_confederaciones,114,400 o más,15,96
+64_confederaciones,115,0–199,47,96
+64_confederaciones,115,200–399,35,96
+64_confederaciones,115,400 o más,14,96
+64_confederaciones,116,0–199,45,96
+64_confederaciones,116,200–399,37,96
+64_confederaciones,116,400 o más,14,96
+64_confederaciones,117,0–199,44,96
+64_confederaciones,117,200–399,37,96
+64_confederaciones,117,400 o más,15,96
+64_confederaciones,118,0–199,44,96
+64_confederaciones,118,200–399,37,96
+64_confederaciones,118,400 o más,15,96
+64_confederaciones,119,0–199,40,96
+64_confederaciones,119,200–399,42,96
+64_confederaciones,119,400 o más,14,96
+64_confederaciones,120,0–199,47,96
+64_confederaciones,120,200–399,38,96
+64_confederaciones,120,400 o más,11,96
+64_confederaciones,121,0–199,48,96
+64_confederaciones,121,200–399,34,96
+64_confederaciones,121,400 o más,14,96
+64_confederaciones,122,0–199,45,96
+64_confederaciones,122,200–399,39,96
+64_confederaciones,122,400 o más,12,96
+64_confederaciones,123,0–199,43,96
+64_confederaciones,123,200–399,44,96
+64_confederaciones,123,400 o más,9,96
+64_confederaciones,124,0–199,42,96
+64_confederaciones,124,200–399,42,96
+64_confederaciones,124,400 o más,12,96
+64_confederaciones,125,0–199,40,96
+64_confederaciones,125,200–399,43,96
+64_confederaciones,125,400 o más,13,96
+64_confederaciones,126,0–199,41,96
+64_confederaciones,126,200–399,41,96
+64_confederaciones,126,400 o más,14,96
+64_confederaciones,127,0–199,47,96
+64_confederaciones,127,200–399,33,96
+64_confederaciones,127,400 o más,16,96
+64_confederaciones,128,0–199,42,96
+64_confederaciones,128,200–399,43,96
+64_confederaciones,128,400 o más,11,96
+64_confederaciones,129,0–199,42,96
+64_confederaciones,129,200–399,42,96
+64_confederaciones,129,400 o más,12,96
+64_confederaciones,130,0–199,44,96
+64_confederaciones,130,200–399,42,96
+64_confederaciones,130,400 o más,10,96
+64_confederaciones,131,0–199,40,96
+64_confederaciones,131,200–399,44,96
+64_confederaciones,131,400 o más,12,96
+64_confederaciones,132,0–199,45,96
+64_confederaciones,132,200–399,39,96
+64_confederaciones,132,400 o más,12,96
+64_confederaciones,133,0–199,42,96
+64_confederaciones,133,200–399,41,96
+64_confederaciones,133,400 o más,13,96
+64_confederaciones,134,0–199,41,96
+64_confederaciones,134,200–399,44,96
+64_confederaciones,134,400 o más,11,96
+64_confederaciones,135,0–199,51,96
+64_confederaciones,135,200–399,32,96
+64_confederaciones,135,400 o más,13,96
+64_confederaciones,136,0–199,40,96
+64_confederaciones,136,200–399,45,96
+64_confederaciones,136,400 o más,11,96
+64_confederaciones,137,0–199,46,96
+64_confederaciones,137,200–399,34,96
+64_confederaciones,137,400 o más,16,96
+64_confederaciones,138,0–199,47,96
+64_confederaciones,138,200–399,36,96
+64_confederaciones,138,400 o más,13,96
+64_confederaciones,139,0–199,44,96
+64_confederaciones,139,200–399,37,96
+64_confederaciones,139,400 o más,15,96
+64_confederaciones,140,0–199,45,96
+64_confederaciones,140,200–399,37,96
+64_confederaciones,140,400 o más,14,96
+64_confederaciones,141,0–199,46,96
+64_confederaciones,141,200–399,37,96
+64_confederaciones,141,400 o más,13,96
+64_confederaciones,142,0–199,40,96
+64_confederaciones,142,200–399,43,96
+64_confederaciones,142,400 o más,13,96
+64_confederaciones,143,0–199,44,96
+64_confederaciones,143,200–399,44,96
+64_confederaciones,143,400 o más,8,96
+64_confederaciones,144,0–199,42,96
+64_confederaciones,144,200–399,43,96
+64_confederaciones,144,400 o más,11,96
+64_confederaciones,145,0–199,41,96
+64_confederaciones,145,200–399,43,96
+64_confederaciones,145,400 o más,12,96
+64_confederaciones,146,0–199,43,96
+64_confederaciones,146,200–399,37,96
+64_confederaciones,146,400 o más,16,96
+64_confederaciones,147,0–199,41,96
+64_confederaciones,147,200–399,44,96
+64_confederaciones,147,400 o más,11,96
+64_confederaciones,148,0–199,43,96
+64_confederaciones,148,200–399,42,96
+64_confederaciones,148,400 o más,11,96
+64_confederaciones,149,0–199,46,96
+64_confederaciones,149,200–399,39,96
+64_confederaciones,149,400 o más,11,96
+64_confederaciones,150,0–199,42,96
+64_confederaciones,150,200–399,41,96
+64_confederaciones,150,400 o más,13,96
+64_confederaciones,151,0–199,46,96
+64_confederaciones,151,200–399,36,96
+64_confederaciones,151,400 o más,14,96
+64_confederaciones,152,0–199,45,96
+64_confederaciones,152,200–399,38,96
+64_confederaciones,152,400 o más,13,96
+64_confederaciones,153,0–199,44,96
+64_confederaciones,153,200–399,39,96
+64_confederaciones,153,400 o más,13,96
+64_confederaciones,154,0–199,44,96
+64_confederaciones,154,200–399,38,96
+64_confederaciones,154,400 o más,14,96
+64_confederaciones,155,0–199,49,96
+64_confederaciones,155,200–399,35,96
+64_confederaciones,155,400 o más,12,96
+64_confederaciones,156,0–199,41,96
+64_confederaciones,156,200–399,46,96
+64_confederaciones,156,400 o más,9,96
+64_confederaciones,157,0–199,49,96
+64_confederaciones,157,200–399,33,96
+64_confederaciones,157,400 o más,14,96
+64_confederaciones,158,0–199,41,96
+64_confederaciones,158,200–399,41,96
+64_confederaciones,158,400 o más,14,96
+64_confederaciones,159,0–199,41,96
+64_confederaciones,159,200–399,42,96
+64_confederaciones,159,400 o más,13,96
+64_confederaciones,160,0–199,42,96
+64_confederaciones,160,200–399,41,96
+64_confederaciones,160,400 o más,13,96
+64_confederaciones,161,0–199,39,96
+64_confederaciones,161,200–399,45,96
+64_confederaciones,161,400 o más,12,96
+64_confederaciones,162,0–199,45,96
+64_confederaciones,162,200–399,38,96
+64_confederaciones,162,400 o más,13,96
+64_confederaciones,163,0–199,42,96
+64_confederaciones,163,200–399,41,96
+64_confederaciones,163,400 o más,13,96
+64_confederaciones,164,0–199,40,96
+64_confederaciones,164,200–399,40,96
+64_confederaciones,164,400 o más,16,96
+64_confederaciones,165,0–199,48,96
+64_confederaciones,165,200–399,37,96
+64_confederaciones,165,400 o más,11,96
+64_confederaciones,166,0–199,40,96
+64_confederaciones,166,200–399,41,96
+64_confederaciones,166,400 o más,15,96
+64_confederaciones,167,0–199,43,96
+64_confederaciones,167,200–399,41,96
+64_confederaciones,167,400 o más,12,96
+64_confederaciones,168,0–199,44,96
+64_confederaciones,168,200–399,37,96
+64_confederaciones,168,400 o más,15,96
+64_confederaciones,169,0–199,47,96
+64_confederaciones,169,200–399,34,96
+64_confederaciones,169,400 o más,15,96
+64_confederaciones,170,0–199,46,96
+64_confederaciones,170,200–399,38,96
+64_confederaciones,170,400 o más,12,96
+64_confederaciones,171,0–199,45,96
+64_confederaciones,171,200–399,36,96
+64_confederaciones,171,400 o más,15,96
+64_confederaciones,172,0–199,45,96
+64_confederaciones,172,200–399,38,96
+64_confederaciones,172,400 o más,13,96
+64_confederaciones,173,0–199,42,96
+64_confederaciones,173,200–399,42,96
+64_confederaciones,173,400 o más,12,96
+64_confederaciones,174,0–199,46,96
+64_confederaciones,174,200–399,39,96
+64_confederaciones,174,400 o más,11,96
+64_confederaciones,175,0–199,40,96
+64_confederaciones,175,200–399,45,96
+64_confederaciones,175,400 o más,11,96
+64_confederaciones,176,0–199,44,96
+64_confederaciones,176,200–399,38,96
+64_confederaciones,176,400 o más,14,96
+64_confederaciones,177,0–199,44,96
+64_confederaciones,177,200–399,40,96
+64_confederaciones,177,400 o más,12,96
+64_confederaciones,178,0–199,44,96
+64_confederaciones,178,200–399,41,96
+64_confederaciones,178,400 o más,11,96
+64_confederaciones,179,0–199,43,96
+64_confederaciones,179,200–399,40,96
+64_confederaciones,179,400 o más,13,96
+64_confederaciones,180,0–199,44,96
+64_confederaciones,180,200–399,40,96
+64_confederaciones,180,400 o más,12,96
+64_confederaciones,181,0–199,44,96
+64_confederaciones,181,200–399,37,96
+64_confederaciones,181,400 o más,15,96
+64_confederaciones,182,0–199,45,96
+64_confederaciones,182,200–399,38,96
+64_confederaciones,182,400 o más,13,96
+64_confederaciones,183,0–199,43,96
+64_confederaciones,183,200–399,35,96
+64_confederaciones,183,400 o más,18,96
+64_confederaciones,184,0–199,43,96
+64_confederaciones,184,200–399,42,96
+64_confederaciones,184,400 o más,11,96
+64_confederaciones,185,0–199,44,96
+64_confederaciones,185,200–399,41,96
+64_confederaciones,185,400 o más,11,96
+64_confederaciones,186,0–199,42,96
+64_confederaciones,186,200–399,43,96
+64_confederaciones,186,400 o más,11,96
+64_confederaciones,187,0–199,46,96
+64_confederaciones,187,200–399,34,96
+64_confederaciones,187,400 o más,16,96
+64_confederaciones,188,0–199,47,96
+64_confederaciones,188,200–399,36,96
+64_confederaciones,188,400 o más,13,96
+64_confederaciones,189,0–199,44,96
+64_confederaciones,189,200–399,38,96
+64_confederaciones,189,400 o más,14,96
+64_confederaciones,190,0–199,48,96
+64_confederaciones,190,200–399,35,96
+64_confederaciones,190,400 o más,13,96
+64_confederaciones,191,0–199,44,96
+64_confederaciones,191,200–399,36,96
+64_confederaciones,191,400 o más,16,96
+64_confederaciones,192,0–199,41,96
+64_confederaciones,192,200–399,39,96
+64_confederaciones,192,400 o más,16,96
+64_confederaciones,193,0–199,44,96
+64_confederaciones,193,200–399,37,96
+64_confederaciones,193,400 o más,15,96
+64_confederaciones,194,0–199,49,96
+64_confederaciones,194,200–399,33,96
+64_confederaciones,194,400 o más,14,96
+64_confederaciones,195,0–199,42,96
+64_confederaciones,195,200–399,42,96
+64_confederaciones,195,400 o más,12,96
+64_confederaciones,196,0–199,42,96
+64_confederaciones,196,200–399,43,96
+64_confederaciones,196,400 o más,11,96
+64_confederaciones,197,0–199,45,96
+64_confederaciones,197,200–399,35,96
+64_confederaciones,197,400 o más,16,96
+64_confederaciones,198,0–199,44,96
+64_confederaciones,198,200–399,44,96
+64_confederaciones,198,400 o más,8,96
+64_confederaciones,199,0–199,42,96
+64_confederaciones,199,200–399,42,96
+64_confederaciones,199,400 o más,12,96
+64_confederaciones,200,0–199,40,96
+64_confederaciones,200,200–399,42,96
+64_confederaciones,200,400 o más,14,96
+64_confederaciones,201,0–199,42,96
+64_confederaciones,201,200–399,43,96
+64_confederaciones,201,400 o más,11,96
+64_confederaciones,202,0–199,43,96
+64_confederaciones,202,200–399,41,96
+64_confederaciones,202,400 o más,12,96
+64_confederaciones,203,0–199,45,96
+64_confederaciones,203,200–399,39,96
+64_confederaciones,203,400 o más,12,96
+64_confederaciones,204,0–199,40,96
+64_confederaciones,204,200–399,45,96
+64_confederaciones,204,400 o más,11,96
+64_confederaciones,205,0–199,44,96
+64_confederaciones,205,200–399,44,96
+64_confederaciones,205,400 o más,8,96
+64_confederaciones,206,0–199,41,96
+64_confederaciones,206,200–399,42,96
+64_confederaciones,206,400 o más,13,96
+64_confederaciones,207,0–199,48,96
+64_confederaciones,207,200–399,31,96
+64_confederaciones,207,400 o más,17,96
+64_confederaciones,208,0–199,45,96
+64_confederaciones,208,200–399,38,96
+64_confederaciones,208,400 o más,13,96
+64_confederaciones,209,0–199,43,96
+64_confederaciones,209,200–399,42,96
+64_confederaciones,209,400 o más,11,96
+64_confederaciones,210,0–199,43,96
+64_confederaciones,210,200–399,41,96
+64_confederaciones,210,400 o más,12,96
+64_confederaciones,211,0–199,46,96
+64_confederaciones,211,200–399,39,96
+64_confederaciones,211,400 o más,11,96
+64_confederaciones,212,0–199,44,96
+64_confederaciones,212,200–399,38,96
+64_confederaciones,212,400 o más,14,96
+64_confederaciones,213,0–199,47,96
+64_confederaciones,213,200–399,34,96
+64_confederaciones,213,400 o más,15,96
+64_confederaciones,214,0–199,44,96
+64_confederaciones,214,200–399,41,96
+64_confederaciones,214,400 o más,11,96
+64_confederaciones,215,0–199,46,96
+64_confederaciones,215,200–399,36,96
+64_confederaciones,215,400 o más,14,96
+64_confederaciones,216,0–199,46,96
+64_confederaciones,216,200–399,36,96
+64_confederaciones,216,400 o más,14,96
+64_confederaciones,217,0–199,41,96
+64_confederaciones,217,200–399,44,96
+64_confederaciones,217,400 o más,11,96
+64_confederaciones,218,0–199,45,96
+64_confederaciones,218,200–399,35,96
+64_confederaciones,218,400 o más,16,96
+64_confederaciones,219,0–199,48,96
+64_confederaciones,219,200–399,36,96
+64_confederaciones,219,400 o más,12,96
+64_confederaciones,220,0–199,39,96
+64_confederaciones,220,200–399,45,96
+64_confederaciones,220,400 o más,12,96
+64_confederaciones,221,0–199,47,96
+64_confederaciones,221,200–399,38,96
+64_confederaciones,221,400 o más,11,96
+64_confederaciones,222,0–199,42,96
+64_confederaciones,222,200–399,44,96
+64_confederaciones,222,400 o más,10,96
+64_confederaciones,223,0–199,43,96
+64_confederaciones,223,200–399,40,96
+64_confederaciones,223,400 o más,13,96
+64_confederaciones,224,0–199,42,96
+64_confederaciones,224,200–399,39,96
+64_confederaciones,224,400 o más,15,96
+64_confederaciones,225,0–199,41,96
+64_confederaciones,225,200–399,43,96
+64_confederaciones,225,400 o más,12,96
+64_confederaciones,226,0–199,46,96
+64_confederaciones,226,200–399,39,96
+64_confederaciones,226,400 o más,11,96
+64_confederaciones,227,0–199,46,96
+64_confederaciones,227,200–399,38,96
+64_confederaciones,227,400 o más,12,96
+64_confederaciones,228,0–199,47,96
+64_confederaciones,228,200–399,36,96
+64_confederaciones,228,400 o más,13,96
+64_confederaciones,229,0–199,43,96
+64_confederaciones,229,200–399,39,96
+64_confederaciones,229,400 o más,14,96
+64_confederaciones,230,0–199,46,96
+64_confederaciones,230,200–399,35,96
+64_confederaciones,230,400 o más,15,96
+64_confederaciones,231,0–199,42,96
+64_confederaciones,231,200–399,41,96
+64_confederaciones,231,400 o más,13,96
+64_confederaciones,232,0–199,42,96
+64_confederaciones,232,200–399,40,96
+64_confederaciones,232,400 o más,14,96
+64_confederaciones,233,0–199,47,96
+64_confederaciones,233,200–399,38,96
+64_confederaciones,233,400 o más,11,96
+64_confederaciones,234,0–199,45,96
+64_confederaciones,234,200–399,36,96
+64_confederaciones,234,400 o más,15,96
+64_confederaciones,235,0–199,44,96
+64_confederaciones,235,200–399,35,96
+64_confederaciones,235,400 o más,17,96
+64_confederaciones,236,0–199,41,96
+64_confederaciones,236,200–399,42,96
+64_confederaciones,236,400 o más,13,96
+64_confederaciones,237,0–199,44,96
+64_confederaciones,237,200–399,39,96
+64_confederaciones,237,400 o más,13,96
+64_confederaciones,238,0–199,43,96
+64_confederaciones,238,200–399,39,96
+64_confederaciones,238,400 o más,14,96
+64_confederaciones,239,0–199,41,96
+64_confederaciones,239,200–399,40,96
+64_confederaciones,239,400 o más,15,96
+64_confederaciones,240,0–199,46,96
+64_confederaciones,240,200–399,35,96
+64_confederaciones,240,400 o más,15,96
+64_confederaciones,241,0–199,45,96
+64_confederaciones,241,200–399,40,96
+64_confederaciones,241,400 o más,11,96
+64_confederaciones,242,0–199,48,96
+64_confederaciones,242,200–399,36,96
+64_confederaciones,242,400 o más,12,96
+64_confederaciones,243,0–199,43,96
+64_confederaciones,243,200–399,41,96
+64_confederaciones,243,400 o más,12,96
+64_confederaciones,244,0–199,44,96
+64_confederaciones,244,200–399,38,96
+64_confederaciones,244,400 o más,14,96
+64_confederaciones,245,0–199,48,96
+64_confederaciones,245,200–399,32,96
+64_confederaciones,245,400 o más,16,96
+64_confederaciones,246,0–199,45,96
+64_confederaciones,246,200–399,37,96
+64_confederaciones,246,400 o más,14,96
+64_confederaciones,247,0–199,46,96
+64_confederaciones,247,200–399,39,96
+64_confederaciones,247,400 o más,11,96
+64_confederaciones,248,0–199,45,96
+64_confederaciones,248,200–399,34,96
+64_confederaciones,248,400 o más,17,96
+64_confederaciones,249,0–199,44,96
+64_confederaciones,249,200–399,36,96
+64_confederaciones,249,400 o más,16,96
+64_confederaciones,250,0–199,45,96
+64_confederaciones,250,200–399,37,96
+64_confederaciones,250,400 o más,14,96
+64_confederaciones,251,0–199,45,96
+64_confederaciones,251,200–399,34,96
+64_confederaciones,251,400 o más,17,96
+64_confederaciones,252,0–199,49,96
+64_confederaciones,252,200–399,37,96
+64_confederaciones,252,400 o más,10,96
+64_confederaciones,253,0–199,48,96
+64_confederaciones,253,200–399,34,96
+64_confederaciones,253,400 o más,14,96
+64_confederaciones,254,0–199,49,96
+64_confederaciones,254,200–399,32,96
+64_confederaciones,254,400 o más,15,96
+64_confederaciones,255,0–199,45,96
+64_confederaciones,255,200–399,36,96
+64_confederaciones,255,400 o más,15,96
+64_confederaciones,256,0–199,48,96
+64_confederaciones,256,200–399,36,96
+64_confederaciones,256,400 o más,12,96
+64_confederaciones,257,0–199,43,96
+64_confederaciones,257,200–399,42,96
+64_confederaciones,257,400 o más,11,96
+64_confederaciones,258,0–199,44,96
+64_confederaciones,258,200–399,41,96
+64_confederaciones,258,400 o más,11,96
+64_confederaciones,259,0–199,47,96
+64_confederaciones,259,200–399,32,96
+64_confederaciones,259,400 o más,17,96
+64_confederaciones,260,0–199,40,96
+64_confederaciones,260,200–399,43,96
+64_confederaciones,260,400 o más,13,96
+64_confederaciones,261,0–199,45,96
+64_confederaciones,261,200–399,37,96
+64_confederaciones,261,400 o más,14,96
+64_confederaciones,262,0–199,45,96
+64_confederaciones,262,200–399,39,96
+64_confederaciones,262,400 o más,12,96
+64_confederaciones,263,0–199,42,96
+64_confederaciones,263,200–399,42,96
+64_confederaciones,263,400 o más,12,96
+64_confederaciones,264,0–199,51,96
+64_confederaciones,264,200–399,31,96
+64_confederaciones,264,400 o más,14,96
+64_confederaciones,265,0–199,43,96
+64_confederaciones,265,200–399,38,96
+64_confederaciones,265,400 o más,15,96
+64_confederaciones,266,0–199,45,96
+64_confederaciones,266,200–399,37,96
+64_confederaciones,266,400 o más,14,96
+64_confederaciones,267,0–199,45,96
+64_confederaciones,267,200–399,35,96
+64_confederaciones,267,400 o más,16,96
+64_confederaciones,268,0–199,48,96
+64_confederaciones,268,200–399,37,96
+64_confederaciones,268,400 o más,11,96
+64_confederaciones,269,0–199,49,96
+64_confederaciones,269,200–399,31,96
+64_confederaciones,269,400 o más,16,96
+64_confederaciones,270,0–199,42,96
+64_confederaciones,270,200–399,42,96
+64_confederaciones,270,400 o más,12,96
+64_confederaciones,271,0–199,42,96
+64_confederaciones,271,200–399,42,96
+64_confederaciones,271,400 o más,12,96
+64_confederaciones,272,0–199,43,96
+64_confederaciones,272,200–399,46,96
+64_confederaciones,272,400 o más,7,96
+64_confederaciones,273,0–199,46,96
+64_confederaciones,273,200–399,35,96
+64_confederaciones,273,400 o más,15,96
+64_confederaciones,274,0–199,41,96
+64_confederaciones,274,200–399,48,96
+64_confederaciones,274,400 o más,7,96
+64_confederaciones,275,0–199,46,96
+64_confederaciones,275,200–399,37,96
+64_confederaciones,275,400 o más,13,96
+64_confederaciones,276,0–199,40,96
+64_confederaciones,276,200–399,43,96
+64_confederaciones,276,400 o más,13,96
+64_confederaciones,277,0–199,41,96
+64_confederaciones,277,200–399,42,96
+64_confederaciones,277,400 o más,13,96
+64_confederaciones,278,0–199,39,96
+64_confederaciones,278,200–399,45,96
+64_confederaciones,278,400 o más,12,96
+64_confederaciones,279,0–199,49,96
+64_confederaciones,279,200–399,31,96
+64_confederaciones,279,400 o más,16,96
+64_confederaciones,280,0–199,45,96
+64_confederaciones,280,200–399,42,96
+64_confederaciones,280,400 o más,9,96
+64_confederaciones,281,0–199,48,96
+64_confederaciones,281,200–399,36,96
+64_confederaciones,281,400 o más,12,96
+64_confederaciones,282,0–199,40,96
+64_confederaciones,282,200–399,45,96
+64_confederaciones,282,400 o más,11,96
+64_confederaciones,283,0–199,44,96
+64_confederaciones,283,200–399,40,96
+64_confederaciones,283,400 o más,12,96
+64_confederaciones,284,0–199,38,96
+64_confederaciones,284,200–399,44,96
+64_confederaciones,284,400 o más,14,96
+64_confederaciones,285,0–199,43,96
+64_confederaciones,285,200–399,41,96
+64_confederaciones,285,400 o más,12,96
+64_confederaciones,286,0–199,46,96
+64_confederaciones,286,200–399,38,96
+64_confederaciones,286,400 o más,12,96
+64_confederaciones,287,0–199,45,96
+64_confederaciones,287,200–399,39,96
+64_confederaciones,287,400 o más,12,96
+64_confederaciones,288,0–199,44,96
+64_confederaciones,288,200–399,37,96
+64_confederaciones,288,400 o más,15,96
+64_confederaciones,289,0–199,44,96
+64_confederaciones,289,200–399,40,96
+64_confederaciones,289,400 o más,12,96
+64_confederaciones,290,0–199,42,96
+64_confederaciones,290,200–399,42,96
+64_confederaciones,290,400 o más,12,96
+64_confederaciones,291,0–199,46,96
+64_confederaciones,291,200–399,33,96
+64_confederaciones,291,400 o más,17,96
+64_confederaciones,292,0–199,42,96
+64_confederaciones,292,200–399,41,96
+64_confederaciones,292,400 o más,13,96
+64_confederaciones,293,0–199,44,96
+64_confederaciones,293,200–399,40,96
+64_confederaciones,293,400 o más,12,96
+64_confederaciones,294,0–199,42,96
+64_confederaciones,294,200–399,39,96
+64_confederaciones,294,400 o más,15,96
+64_confederaciones,295,0–199,45,96
+64_confederaciones,295,200–399,35,96
+64_confederaciones,295,400 o más,16,96
+64_confederaciones,296,0–199,46,96
+64_confederaciones,296,200–399,34,96
+64_confederaciones,296,400 o más,16,96
+64_confederaciones,297,0–199,41,96
+64_confederaciones,297,200–399,42,96
+64_confederaciones,297,400 o más,13,96
+64_confederaciones,298,0–199,39,96
+64_confederaciones,298,200–399,46,96
+64_confederaciones,298,400 o más,11,96
+64_confederaciones,299,0–199,41,96
+64_confederaciones,299,200–399,42,96
+64_confederaciones,299,400 o más,13,96
+64_confederaciones,300,0–199,43,96
+64_confederaciones,300,200–399,37,96
+64_confederaciones,300,400 o más,16,96
+64_elo_puro,1,0–199,48,96
+64_elo_puro,1,200–399,37,96
+64_elo_puro,1,400 o más,11,96
+64_elo_puro,2,0–199,49,96
+64_elo_puro,2,200–399,37,96
+64_elo_puro,2,400 o más,10,96
+64_elo_puro,3,0–199,49,96
+64_elo_puro,3,200–399,36,96
+64_elo_puro,3,400 o más,11,96
+64_elo_puro,4,0–199,52,96
+64_elo_puro,4,200–399,34,96
+64_elo_puro,4,400 o más,10,96
+64_elo_puro,5,0–199,52,96
+64_elo_puro,5,200–399,33,96
+64_elo_puro,5,400 o más,11,96
+64_elo_puro,6,0–199,50,96
+64_elo_puro,6,200–399,36,96
+64_elo_puro,6,400 o más,10,96
+64_elo_puro,7,0–199,50,96
+64_elo_puro,7,200–399,36,96
+64_elo_puro,7,400 o más,10,96
+64_elo_puro,8,0–199,52,96
+64_elo_puro,8,200–399,33,96
+64_elo_puro,8,400 o más,11,96
+64_elo_puro,9,0–199,49,96
+64_elo_puro,9,200–399,36,96
+64_elo_puro,9,400 o más,11,96
+64_elo_puro,10,0–199,52,96
+64_elo_puro,10,200–399,33,96
+64_elo_puro,10,400 o más,11,96
+64_elo_puro,11,0–199,50,96
+64_elo_puro,11,200–399,35,96
+64_elo_puro,11,400 o más,11,96
+64_elo_puro,12,0–199,58,96
+64_elo_puro,12,200–399,29,96
+64_elo_puro,12,400 o más,9,96
+64_elo_puro,13,0–199,52,96
+64_elo_puro,13,200–399,34,96
+64_elo_puro,13,400 o más,10,96
+64_elo_puro,14,0–199,52,96
+64_elo_puro,14,200–399,35,96
+64_elo_puro,14,400 o más,9,96
+64_elo_puro,15,0–199,51,96
+64_elo_puro,15,200–399,33,96
+64_elo_puro,15,400 o más,12,96
+64_elo_puro,16,0–199,45,96
+64_elo_puro,16,200–399,41,96
+64_elo_puro,16,400 o más,10,96
+64_elo_puro,17,0–199,54,96
+64_elo_puro,17,200–399,34,96
+64_elo_puro,17,400 o más,8,96
+64_elo_puro,18,0–199,52,96
+64_elo_puro,18,200–399,34,96
+64_elo_puro,18,400 o más,10,96
+64_elo_puro,19,0–199,56,96
+64_elo_puro,19,200–399,29,96
+64_elo_puro,19,400 o más,11,96
+64_elo_puro,20,0–199,53,96
+64_elo_puro,20,200–399,34,96
+64_elo_puro,20,400 o más,9,96
+64_elo_puro,21,0–199,48,96
+64_elo_puro,21,200–399,38,96
+64_elo_puro,21,400 o más,10,96
+64_elo_puro,22,0–199,50,96
+64_elo_puro,22,200–399,37,96
+64_elo_puro,22,400 o más,9,96
+64_elo_puro,23,0–199,53,96
+64_elo_puro,23,200–399,31,96
+64_elo_puro,23,400 o más,12,96
+64_elo_puro,24,0–199,55,96
+64_elo_puro,24,200–399,31,96
+64_elo_puro,24,400 o más,10,96
+64_elo_puro,25,0–199,50,96
+64_elo_puro,25,200–399,36,96
+64_elo_puro,25,400 o más,10,96
+64_elo_puro,26,0–199,53,96
+64_elo_puro,26,200–399,33,96
+64_elo_puro,26,400 o más,10,96
+64_elo_puro,27,0–199,53,96
+64_elo_puro,27,200–399,30,96
+64_elo_puro,27,400 o más,13,96
+64_elo_puro,28,0–199,50,96
+64_elo_puro,28,200–399,39,96
+64_elo_puro,28,400 o más,7,96
+64_elo_puro,29,0–199,53,96
+64_elo_puro,29,200–399,33,96
+64_elo_puro,29,400 o más,10,96
+64_elo_puro,30,0–199,51,96
+64_elo_puro,30,200–399,35,96
+64_elo_puro,30,400 o más,10,96
+64_elo_puro,31,0–199,49,96
+64_elo_puro,31,200–399,36,96
+64_elo_puro,31,400 o más,11,96
+64_elo_puro,32,0–199,51,96
+64_elo_puro,32,200–399,37,96
+64_elo_puro,32,400 o más,8,96
+64_elo_puro,33,0–199,51,96
+64_elo_puro,33,200–399,37,96
+64_elo_puro,33,400 o más,8,96
+64_elo_puro,34,0–199,53,96
+64_elo_puro,34,200–399,29,96
+64_elo_puro,34,400 o más,14,96
+64_elo_puro,35,0–199,55,96
+64_elo_puro,35,200–399,32,96
+64_elo_puro,35,400 o más,9,96
+64_elo_puro,36,0–199,49,96
+64_elo_puro,36,200–399,36,96
+64_elo_puro,36,400 o más,11,96
+64_elo_puro,37,0–199,52,96
+64_elo_puro,37,200–399,31,96
+64_elo_puro,37,400 o más,13,96
+64_elo_puro,38,0–199,55,96
+64_elo_puro,38,200–399,33,96
+64_elo_puro,38,400 o más,8,96
+64_elo_puro,39,0–199,53,96
+64_elo_puro,39,200–399,35,96
+64_elo_puro,39,400 o más,8,96
+64_elo_puro,40,0–199,55,96
+64_elo_puro,40,200–399,33,96
+64_elo_puro,40,400 o más,8,96
+64_elo_puro,41,0–199,50,96
+64_elo_puro,41,200–399,37,96
+64_elo_puro,41,400 o más,9,96
+64_elo_puro,42,0–199,47,96
+64_elo_puro,42,200–399,39,96
+64_elo_puro,42,400 o más,10,96
+64_elo_puro,43,0–199,44,96
+64_elo_puro,43,200–399,42,96
+64_elo_puro,43,400 o más,10,96
+64_elo_puro,44,0–199,51,96
+64_elo_puro,44,200–399,34,96
+64_elo_puro,44,400 o más,11,96
+64_elo_puro,45,0–199,53,96
+64_elo_puro,45,200–399,36,96
+64_elo_puro,45,400 o más,7,96
+64_elo_puro,46,0–199,45,96
+64_elo_puro,46,200–399,42,96
+64_elo_puro,46,400 o más,9,96
+64_elo_puro,47,0–199,54,96
+64_elo_puro,47,200–399,32,96
+64_elo_puro,47,400 o más,10,96
+64_elo_puro,48,0–199,45,96
+64_elo_puro,48,200–399,44,96
+64_elo_puro,48,400 o más,7,96
+64_elo_puro,49,0–199,55,96
+64_elo_puro,49,200–399,32,96
+64_elo_puro,49,400 o más,9,96
+64_elo_puro,50,0–199,54,96
+64_elo_puro,50,200–399,31,96
+64_elo_puro,50,400 o más,11,96
+64_elo_puro,51,0–199,56,96
+64_elo_puro,51,200–399,27,96
+64_elo_puro,51,400 o más,13,96
+64_elo_puro,52,0–199,53,96
+64_elo_puro,52,200–399,33,96
+64_elo_puro,52,400 o más,10,96
+64_elo_puro,53,0–199,55,96
+64_elo_puro,53,200–399,35,96
+64_elo_puro,53,400 o más,6,96
+64_elo_puro,54,0–199,53,96
+64_elo_puro,54,200–399,35,96
+64_elo_puro,54,400 o más,8,96
+64_elo_puro,55,0–199,51,96
+64_elo_puro,55,200–399,36,96
+64_elo_puro,55,400 o más,9,96
+64_elo_puro,56,0–199,54,96
+64_elo_puro,56,200–399,36,96
+64_elo_puro,56,400 o más,6,96
+64_elo_puro,57,0–199,49,96
+64_elo_puro,57,200–399,37,96
+64_elo_puro,57,400 o más,10,96
+64_elo_puro,58,0–199,53,96
+64_elo_puro,58,200–399,33,96
+64_elo_puro,58,400 o más,10,96
+64_elo_puro,59,0–199,55,96
+64_elo_puro,59,200–399,32,96
+64_elo_puro,59,400 o más,9,96
+64_elo_puro,60,0–199,51,96
+64_elo_puro,60,200–399,34,96
+64_elo_puro,60,400 o más,11,96
+64_elo_puro,61,0–199,47,96
+64_elo_puro,61,200–399,38,96
+64_elo_puro,61,400 o más,11,96
+64_elo_puro,62,0–199,51,96
+64_elo_puro,62,200–399,36,96
+64_elo_puro,62,400 o más,9,96
+64_elo_puro,63,0–199,52,96
+64_elo_puro,63,200–399,34,96
+64_elo_puro,63,400 o más,10,96
+64_elo_puro,64,0–199,51,96
+64_elo_puro,64,200–399,34,96
+64_elo_puro,64,400 o más,11,96
+64_elo_puro,65,0–199,48,96
+64_elo_puro,65,200–399,40,96
+64_elo_puro,65,400 o más,8,96
+64_elo_puro,66,0–199,50,96
+64_elo_puro,66,200–399,32,96
+64_elo_puro,66,400 o más,14,96
+64_elo_puro,67,0–199,48,96
+64_elo_puro,67,200–399,39,96
+64_elo_puro,67,400 o más,9,96
+64_elo_puro,68,0–199,52,96
+64_elo_puro,68,200–399,34,96
+64_elo_puro,68,400 o más,10,96
+64_elo_puro,69,0–199,54,96
+64_elo_puro,69,200–399,30,96
+64_elo_puro,69,400 o más,12,96
+64_elo_puro,70,0–199,51,96
+64_elo_puro,70,200–399,36,96
+64_elo_puro,70,400 o más,9,96
+64_elo_puro,71,0–199,54,96
+64_elo_puro,71,200–399,31,96
+64_elo_puro,71,400 o más,11,96
+64_elo_puro,72,0–199,54,96
+64_elo_puro,72,200–399,31,96
+64_elo_puro,72,400 o más,11,96
+64_elo_puro,73,0–199,50,96
+64_elo_puro,73,200–399,40,96
+64_elo_puro,73,400 o más,6,96
+64_elo_puro,74,0–199,54,96
+64_elo_puro,74,200–399,30,96
+64_elo_puro,74,400 o más,12,96
+64_elo_puro,75,0–199,50,96
+64_elo_puro,75,200–399,37,96
+64_elo_puro,75,400 o más,9,96
+64_elo_puro,76,0–199,51,96
+64_elo_puro,76,200–399,34,96
+64_elo_puro,76,400 o más,11,96
+64_elo_puro,77,0–199,50,96
+64_elo_puro,77,200–399,33,96
+64_elo_puro,77,400 o más,13,96
+64_elo_puro,78,0–199,49,96
+64_elo_puro,78,200–399,40,96
+64_elo_puro,78,400 o más,7,96
+64_elo_puro,79,0–199,54,96
+64_elo_puro,79,200–399,29,96
+64_elo_puro,79,400 o más,13,96
+64_elo_puro,80,0–199,53,96
+64_elo_puro,80,200–399,33,96
+64_elo_puro,80,400 o más,10,96
+64_elo_puro,81,0–199,50,96
+64_elo_puro,81,200–399,35,96
+64_elo_puro,81,400 o más,11,96
+64_elo_puro,82,0–199,49,96
+64_elo_puro,82,200–399,38,96
+64_elo_puro,82,400 o más,9,96
+64_elo_puro,83,0–199,54,96
+64_elo_puro,83,200–399,31,96
+64_elo_puro,83,400 o más,11,96
+64_elo_puro,84,0–199,54,96
+64_elo_puro,84,200–399,30,96
+64_elo_puro,84,400 o más,12,96
+64_elo_puro,85,0–199,51,96
+64_elo_puro,85,200–399,35,96
+64_elo_puro,85,400 o más,10,96
+64_elo_puro,86,0–199,51,96
+64_elo_puro,86,200–399,36,96
+64_elo_puro,86,400 o más,9,96
+64_elo_puro,87,0–199,52,96
+64_elo_puro,87,200–399,37,96
+64_elo_puro,87,400 o más,7,96
+64_elo_puro,88,0–199,50,96
+64_elo_puro,88,200–399,34,96
+64_elo_puro,88,400 o más,12,96
+64_elo_puro,89,0–199,55,96
+64_elo_puro,89,200–399,33,96
+64_elo_puro,89,400 o más,8,96
+64_elo_puro,90,0–199,49,96
+64_elo_puro,90,200–399,39,96
+64_elo_puro,90,400 o más,8,96
+64_elo_puro,91,0–199,49,96
+64_elo_puro,91,200–399,38,96
+64_elo_puro,91,400 o más,9,96
+64_elo_puro,92,0–199,51,96
+64_elo_puro,92,200–399,36,96
+64_elo_puro,92,400 o más,9,96
+64_elo_puro,93,0–199,51,96
+64_elo_puro,93,200–399,37,96
+64_elo_puro,93,400 o más,8,96
+64_elo_puro,94,0–199,50,96
+64_elo_puro,94,200–399,35,96
+64_elo_puro,94,400 o más,11,96
+64_elo_puro,95,0–199,49,96
+64_elo_puro,95,200–399,38,96
+64_elo_puro,95,400 o más,9,96
+64_elo_puro,96,0–199,51,96
+64_elo_puro,96,200–399,37,96
+64_elo_puro,96,400 o más,8,96
+64_elo_puro,97,0–199,51,96
+64_elo_puro,97,200–399,35,96
+64_elo_puro,97,400 o más,10,96
+64_elo_puro,98,0–199,52,96
+64_elo_puro,98,200–399,35,96
+64_elo_puro,98,400 o más,9,96
+64_elo_puro,99,0–199,53,96
+64_elo_puro,99,200–399,33,96
+64_elo_puro,99,400 o más,10,96
+64_elo_puro,100,0–199,48,96
+64_elo_puro,100,200–399,37,96
+64_elo_puro,100,400 o más,11,96
+64_elo_puro,101,0–199,53,96
+64_elo_puro,101,200–399,34,96
+64_elo_puro,101,400 o más,9,96
+64_elo_puro,102,0–199,53,96
+64_elo_puro,102,200–399,33,96
+64_elo_puro,102,400 o más,10,96
+64_elo_puro,103,0–199,50,96
+64_elo_puro,103,200–399,39,96
+64_elo_puro,103,400 o más,7,96
+64_elo_puro,104,0–199,49,96
+64_elo_puro,104,200–399,39,96
+64_elo_puro,104,400 o más,8,96
+64_elo_puro,105,0–199,54,96
+64_elo_puro,105,200–399,32,96
+64_elo_puro,105,400 o más,10,96
+64_elo_puro,106,0–199,48,96
+64_elo_puro,106,200–399,38,96
+64_elo_puro,106,400 o más,10,96
+64_elo_puro,107,0–199,54,96
+64_elo_puro,107,200–399,33,96
+64_elo_puro,107,400 o más,9,96
+64_elo_puro,108,0–199,54,96
+64_elo_puro,108,200–399,31,96
+64_elo_puro,108,400 o más,11,96
+64_elo_puro,109,0–199,54,96
+64_elo_puro,109,200–399,33,96
+64_elo_puro,109,400 o más,9,96
+64_elo_puro,110,0–199,54,96
+64_elo_puro,110,200–399,33,96
+64_elo_puro,110,400 o más,9,96
+64_elo_puro,111,0–199,49,96
+64_elo_puro,111,200–399,37,96
+64_elo_puro,111,400 o más,10,96
+64_elo_puro,112,0–199,53,96
+64_elo_puro,112,200–399,31,96
+64_elo_puro,112,400 o más,12,96
+64_elo_puro,113,0–199,51,96
+64_elo_puro,113,200–399,35,96
+64_elo_puro,113,400 o más,10,96
+64_elo_puro,114,0–199,51,96
+64_elo_puro,114,200–399,35,96
+64_elo_puro,114,400 o más,10,96
+64_elo_puro,115,0–199,50,96
+64_elo_puro,115,200–399,36,96
+64_elo_puro,115,400 o más,10,96
+64_elo_puro,116,0–199,53,96
+64_elo_puro,116,200–399,35,96
+64_elo_puro,116,400 o más,8,96
+64_elo_puro,117,0–199,50,96
+64_elo_puro,117,200–399,36,96
+64_elo_puro,117,400 o más,10,96
+64_elo_puro,118,0–199,51,96
+64_elo_puro,118,200–399,37,96
+64_elo_puro,118,400 o más,8,96
+64_elo_puro,119,0–199,51,96
+64_elo_puro,119,200–399,36,96
+64_elo_puro,119,400 o más,9,96
+64_elo_puro,120,0–199,48,96
+64_elo_puro,120,200–399,38,96
+64_elo_puro,120,400 o más,10,96
+64_elo_puro,121,0–199,49,96
+64_elo_puro,121,200–399,41,96
+64_elo_puro,121,400 o más,6,96
+64_elo_puro,122,0–199,49,96
+64_elo_puro,122,200–399,38,96
+64_elo_puro,122,400 o más,9,96
+64_elo_puro,123,0–199,47,96
+64_elo_puro,123,200–399,39,96
+64_elo_puro,123,400 o más,10,96
+64_elo_puro,124,0–199,50,96
+64_elo_puro,124,200–399,34,96
+64_elo_puro,124,400 o más,12,96
+64_elo_puro,125,0–199,56,96
+64_elo_puro,125,200–399,33,96
+64_elo_puro,125,400 o más,7,96
+64_elo_puro,126,0–199,54,96
+64_elo_puro,126,200–399,32,96
+64_elo_puro,126,400 o más,10,96
+64_elo_puro,127,0–199,49,96
+64_elo_puro,127,200–399,37,96
+64_elo_puro,127,400 o más,10,96
+64_elo_puro,128,0–199,49,96
+64_elo_puro,128,200–399,39,96
+64_elo_puro,128,400 o más,8,96
+64_elo_puro,129,0–199,46,96
+64_elo_puro,129,200–399,42,96
+64_elo_puro,129,400 o más,8,96
+64_elo_puro,130,0–199,48,96
+64_elo_puro,130,200–399,37,96
+64_elo_puro,130,400 o más,11,96
+64_elo_puro,131,0–199,49,96
+64_elo_puro,131,200–399,35,96
+64_elo_puro,131,400 o más,12,96
+64_elo_puro,132,0–199,54,96
+64_elo_puro,132,200–399,32,96
+64_elo_puro,132,400 o más,10,96
+64_elo_puro,133,0–199,54,96
+64_elo_puro,133,200–399,35,96
+64_elo_puro,133,400 o más,7,96
+64_elo_puro,134,0–199,50,96
+64_elo_puro,134,200–399,37,96
+64_elo_puro,134,400 o más,9,96
+64_elo_puro,135,0–199,49,96
+64_elo_puro,135,200–399,39,96
+64_elo_puro,135,400 o más,8,96
+64_elo_puro,136,0–199,53,96
+64_elo_puro,136,200–399,33,96
+64_elo_puro,136,400 o más,10,96
+64_elo_puro,137,0–199,49,96
+64_elo_puro,137,200–399,39,96
+64_elo_puro,137,400 o más,8,96
+64_elo_puro,138,0–199,52,96
+64_elo_puro,138,200–399,36,96
+64_elo_puro,138,400 o más,8,96
+64_elo_puro,139,0–199,55,96
+64_elo_puro,139,200–399,32,96
+64_elo_puro,139,400 o más,9,96
+64_elo_puro,140,0–199,49,96
+64_elo_puro,140,200–399,39,96
+64_elo_puro,140,400 o más,8,96
+64_elo_puro,141,0–199,53,96
+64_elo_puro,141,200–399,31,96
+64_elo_puro,141,400 o más,12,96
+64_elo_puro,142,0–199,51,96
+64_elo_puro,142,200–399,38,96
+64_elo_puro,142,400 o más,7,96
+64_elo_puro,143,0–199,51,96
+64_elo_puro,143,200–399,34,96
+64_elo_puro,143,400 o más,11,96
+64_elo_puro,144,0–199,55,96
+64_elo_puro,144,200–399,31,96
+64_elo_puro,144,400 o más,10,96
+64_elo_puro,145,0–199,47,96
+64_elo_puro,145,200–399,40,96
+64_elo_puro,145,400 o más,9,96
+64_elo_puro,146,0–199,55,96
+64_elo_puro,146,200–399,31,96
+64_elo_puro,146,400 o más,10,96
+64_elo_puro,147,0–199,50,96
+64_elo_puro,147,200–399,39,96
+64_elo_puro,147,400 o más,7,96
+64_elo_puro,148,0–199,48,96
+64_elo_puro,148,200–399,39,96
+64_elo_puro,148,400 o más,9,96
+64_elo_puro,149,0–199,47,96
+64_elo_puro,149,200–399,39,96
+64_elo_puro,149,400 o más,10,96
+64_elo_puro,150,0–199,52,96
+64_elo_puro,150,200–399,34,96
+64_elo_puro,150,400 o más,10,96
+64_elo_puro,151,0–199,48,96
+64_elo_puro,151,200–399,41,96
+64_elo_puro,151,400 o más,7,96
+64_elo_puro,152,0–199,47,96
+64_elo_puro,152,200–399,40,96
+64_elo_puro,152,400 o más,9,96
+64_elo_puro,153,0–199,51,96
+64_elo_puro,153,200–399,34,96
+64_elo_puro,153,400 o más,11,96
+64_elo_puro,154,0–199,51,96
+64_elo_puro,154,200–399,35,96
+64_elo_puro,154,400 o más,10,96
+64_elo_puro,155,0–199,53,96
+64_elo_puro,155,200–399,35,96
+64_elo_puro,155,400 o más,8,96
+64_elo_puro,156,0–199,51,96
+64_elo_puro,156,200–399,35,96
+64_elo_puro,156,400 o más,10,96
+64_elo_puro,157,0–199,53,96
+64_elo_puro,157,200–399,32,96
+64_elo_puro,157,400 o más,11,96
+64_elo_puro,158,0–199,50,96
+64_elo_puro,158,200–399,39,96
+64_elo_puro,158,400 o más,7,96
+64_elo_puro,159,0–199,49,96
+64_elo_puro,159,200–399,38,96
+64_elo_puro,159,400 o más,9,96
+64_elo_puro,160,0–199,54,96
+64_elo_puro,160,200–399,32,96
+64_elo_puro,160,400 o más,10,96
+64_elo_puro,161,0–199,51,96
+64_elo_puro,161,200–399,37,96
+64_elo_puro,161,400 o más,8,96
+64_elo_puro,162,0–199,52,96
+64_elo_puro,162,200–399,36,96
+64_elo_puro,162,400 o más,8,96
+64_elo_puro,163,0–199,50,96
+64_elo_puro,163,200–399,36,96
+64_elo_puro,163,400 o más,10,96
+64_elo_puro,164,0–199,54,96
+64_elo_puro,164,200–399,34,96
+64_elo_puro,164,400 o más,8,96
+64_elo_puro,165,0–199,50,96
+64_elo_puro,165,200–399,36,96
+64_elo_puro,165,400 o más,10,96
+64_elo_puro,166,0–199,52,96
+64_elo_puro,166,200–399,35,96
+64_elo_puro,166,400 o más,9,96
+64_elo_puro,167,0–199,52,96
+64_elo_puro,167,200–399,33,96
+64_elo_puro,167,400 o más,11,96
+64_elo_puro,168,0–199,46,96
+64_elo_puro,168,200–399,38,96
+64_elo_puro,168,400 o más,12,96
+64_elo_puro,169,0–199,54,96
+64_elo_puro,169,200–399,32,96
+64_elo_puro,169,400 o más,10,96
+64_elo_puro,170,0–199,49,96
+64_elo_puro,170,200–399,36,96
+64_elo_puro,170,400 o más,11,96
+64_elo_puro,171,0–199,54,96
+64_elo_puro,171,200–399,32,96
+64_elo_puro,171,400 o más,10,96
+64_elo_puro,172,0–199,54,96
+64_elo_puro,172,200–399,33,96
+64_elo_puro,172,400 o más,9,96
+64_elo_puro,173,0–199,48,96
+64_elo_puro,173,200–399,38,96
+64_elo_puro,173,400 o más,10,96
+64_elo_puro,174,0–199,54,96
+64_elo_puro,174,200–399,32,96
+64_elo_puro,174,400 o más,10,96
+64_elo_puro,175,0–199,54,96
+64_elo_puro,175,200–399,30,96
+64_elo_puro,175,400 o más,12,96
+64_elo_puro,176,0–199,51,96
+64_elo_puro,176,200–399,34,96
+64_elo_puro,176,400 o más,11,96
+64_elo_puro,177,0–199,57,96
+64_elo_puro,177,200–399,30,96
+64_elo_puro,177,400 o más,9,96
+64_elo_puro,178,0–199,55,96
+64_elo_puro,178,200–399,31,96
+64_elo_puro,178,400 o más,10,96
+64_elo_puro,179,0–199,53,96
+64_elo_puro,179,200–399,34,96
+64_elo_puro,179,400 o más,9,96
+64_elo_puro,180,0–199,53,96
+64_elo_puro,180,200–399,34,96
+64_elo_puro,180,400 o más,9,96
+64_elo_puro,181,0–199,52,96
+64_elo_puro,181,200–399,36,96
+64_elo_puro,181,400 o más,8,96
+64_elo_puro,182,0–199,55,96
+64_elo_puro,182,200–399,33,96
+64_elo_puro,182,400 o más,8,96
+64_elo_puro,183,0–199,50,96
+64_elo_puro,183,200–399,37,96
+64_elo_puro,183,400 o más,9,96
+64_elo_puro,184,0–199,52,96
+64_elo_puro,184,200–399,34,96
+64_elo_puro,184,400 o más,10,96
+64_elo_puro,185,0–199,53,96
+64_elo_puro,185,200–399,33,96
+64_elo_puro,185,400 o más,10,96
+64_elo_puro,186,0–199,52,96
+64_elo_puro,186,200–399,34,96
+64_elo_puro,186,400 o más,10,96
+64_elo_puro,187,0–199,50,96
+64_elo_puro,187,200–399,36,96
+64_elo_puro,187,400 o más,10,96
+64_elo_puro,188,0–199,49,96
+64_elo_puro,188,200–399,37,96
+64_elo_puro,188,400 o más,10,96
+64_elo_puro,189,0–199,52,96
+64_elo_puro,189,200–399,37,96
+64_elo_puro,189,400 o más,7,96
+64_elo_puro,190,0–199,51,96
+64_elo_puro,190,200–399,35,96
+64_elo_puro,190,400 o más,10,96
+64_elo_puro,191,0–199,53,96
+64_elo_puro,191,200–399,32,96
+64_elo_puro,191,400 o más,11,96
+64_elo_puro,192,0–199,52,96
+64_elo_puro,192,200–399,35,96
+64_elo_puro,192,400 o más,9,96
+64_elo_puro,193,0–199,51,96
+64_elo_puro,193,200–399,35,96
+64_elo_puro,193,400 o más,10,96
+64_elo_puro,194,0–199,52,96
+64_elo_puro,194,200–399,31,96
+64_elo_puro,194,400 o más,13,96
+64_elo_puro,195,0–199,44,96
+64_elo_puro,195,200–399,43,96
+64_elo_puro,195,400 o más,9,96
+64_elo_puro,196,0–199,54,96
+64_elo_puro,196,200–399,33,96
+64_elo_puro,196,400 o más,9,96
+64_elo_puro,197,0–199,49,96
+64_elo_puro,197,200–399,35,96
+64_elo_puro,197,400 o más,12,96
+64_elo_puro,198,0–199,51,96
+64_elo_puro,198,200–399,34,96
+64_elo_puro,198,400 o más,11,96
+64_elo_puro,199,0–199,56,96
+64_elo_puro,199,200–399,28,96
+64_elo_puro,199,400 o más,12,96
+64_elo_puro,200,0–199,51,96
+64_elo_puro,200,200–399,36,96
+64_elo_puro,200,400 o más,9,96
+64_elo_puro,201,0–199,53,96
+64_elo_puro,201,200–399,33,96
+64_elo_puro,201,400 o más,10,96
+64_elo_puro,202,0–199,56,96
+64_elo_puro,202,200–399,32,96
+64_elo_puro,202,400 o más,8,96
+64_elo_puro,203,0–199,52,96
+64_elo_puro,203,200–399,34,96
+64_elo_puro,203,400 o más,10,96
+64_elo_puro,204,0–199,53,96
+64_elo_puro,204,200–399,34,96
+64_elo_puro,204,400 o más,9,96
+64_elo_puro,205,0–199,49,96
+64_elo_puro,205,200–399,36,96
+64_elo_puro,205,400 o más,11,96
+64_elo_puro,206,0–199,53,96
+64_elo_puro,206,200–399,36,96
+64_elo_puro,206,400 o más,7,96
+64_elo_puro,207,0–199,47,96
+64_elo_puro,207,200–399,40,96
+64_elo_puro,207,400 o más,9,96
+64_elo_puro,208,0–199,56,96
+64_elo_puro,208,200–399,27,96
+64_elo_puro,208,400 o más,13,96
+64_elo_puro,209,0–199,49,96
+64_elo_puro,209,200–399,38,96
+64_elo_puro,209,400 o más,9,96
+64_elo_puro,210,0–199,50,96
+64_elo_puro,210,200–399,37,96
+64_elo_puro,210,400 o más,9,96
+64_elo_puro,211,0–199,50,96
+64_elo_puro,211,200–399,36,96
+64_elo_puro,211,400 o más,10,96
+64_elo_puro,212,0–199,52,96
+64_elo_puro,212,200–399,33,96
+64_elo_puro,212,400 o más,11,96
+64_elo_puro,213,0–199,53,96
+64_elo_puro,213,200–399,33,96
+64_elo_puro,213,400 o más,10,96
+64_elo_puro,214,0–199,47,96
+64_elo_puro,214,200–399,41,96
+64_elo_puro,214,400 o más,8,96
+64_elo_puro,215,0–199,50,96
+64_elo_puro,215,200–399,38,96
+64_elo_puro,215,400 o más,8,96
+64_elo_puro,216,0–199,47,96
+64_elo_puro,216,200–399,39,96
+64_elo_puro,216,400 o más,10,96
+64_elo_puro,217,0–199,49,96
+64_elo_puro,217,200–399,40,96
+64_elo_puro,217,400 o más,7,96
+64_elo_puro,218,0–199,52,96
+64_elo_puro,218,200–399,35,96
+64_elo_puro,218,400 o más,9,96
+64_elo_puro,219,0–199,55,96
+64_elo_puro,219,200–399,30,96
+64_elo_puro,219,400 o más,11,96
+64_elo_puro,220,0–199,55,96
+64_elo_puro,220,200–399,30,96
+64_elo_puro,220,400 o más,11,96
+64_elo_puro,221,0–199,50,96
+64_elo_puro,221,200–399,39,96
+64_elo_puro,221,400 o más,7,96
+64_elo_puro,222,0–199,50,96
+64_elo_puro,222,200–399,37,96
+64_elo_puro,222,400 o más,9,96
+64_elo_puro,223,0–199,52,96
+64_elo_puro,223,200–399,36,96
+64_elo_puro,223,400 o más,8,96
+64_elo_puro,224,0–199,56,96
+64_elo_puro,224,200–399,27,96
+64_elo_puro,224,400 o más,13,96
+64_elo_puro,225,0–199,50,96
+64_elo_puro,225,200–399,37,96
+64_elo_puro,225,400 o más,9,96
+64_elo_puro,226,0–199,51,96
+64_elo_puro,226,200–399,38,96
+64_elo_puro,226,400 o más,7,96
+64_elo_puro,227,0–199,51,96
+64_elo_puro,227,200–399,37,96
+64_elo_puro,227,400 o más,8,96
+64_elo_puro,228,0–199,48,96
+64_elo_puro,228,200–399,37,96
+64_elo_puro,228,400 o más,11,96
+64_elo_puro,229,0–199,52,96
+64_elo_puro,229,200–399,36,96
+64_elo_puro,229,400 o más,8,96
+64_elo_puro,230,0–199,55,96
+64_elo_puro,230,200–399,30,96
+64_elo_puro,230,400 o más,11,96
+64_elo_puro,231,0–199,53,96
+64_elo_puro,231,200–399,35,96
+64_elo_puro,231,400 o más,8,96
+64_elo_puro,232,0–199,56,96
+64_elo_puro,232,200–399,27,96
+64_elo_puro,232,400 o más,13,96
+64_elo_puro,233,0–199,49,96
+64_elo_puro,233,200–399,38,96
+64_elo_puro,233,400 o más,9,96
+64_elo_puro,234,0–199,48,96
+64_elo_puro,234,200–399,40,96
+64_elo_puro,234,400 o más,8,96
+64_elo_puro,235,0–199,56,96
+64_elo_puro,235,200–399,30,96
+64_elo_puro,235,400 o más,10,96
+64_elo_puro,236,0–199,49,96
+64_elo_puro,236,200–399,39,96
+64_elo_puro,236,400 o más,8,96
+64_elo_puro,237,0–199,52,96
+64_elo_puro,237,200–399,34,96
+64_elo_puro,237,400 o más,10,96
+64_elo_puro,238,0–199,53,96
+64_elo_puro,238,200–399,34,96
+64_elo_puro,238,400 o más,9,96
+64_elo_puro,239,0–199,50,96
+64_elo_puro,239,200–399,37,96
+64_elo_puro,239,400 o más,9,96
+64_elo_puro,240,0–199,54,96
+64_elo_puro,240,200–399,32,96
+64_elo_puro,240,400 o más,10,96
+64_elo_puro,241,0–199,51,96
+64_elo_puro,241,200–399,34,96
+64_elo_puro,241,400 o más,11,96
+64_elo_puro,242,0–199,54,96
+64_elo_puro,242,200–399,33,96
+64_elo_puro,242,400 o más,9,96
+64_elo_puro,243,0–199,49,96
+64_elo_puro,243,200–399,37,96
+64_elo_puro,243,400 o más,10,96
+64_elo_puro,244,0–199,50,96
+64_elo_puro,244,200–399,39,96
+64_elo_puro,244,400 o más,7,96
+64_elo_puro,245,0–199,48,96
+64_elo_puro,245,200–399,41,96
+64_elo_puro,245,400 o más,7,96
+64_elo_puro,246,0–199,49,96
+64_elo_puro,246,200–399,35,96
+64_elo_puro,246,400 o más,12,96
+64_elo_puro,247,0–199,48,96
+64_elo_puro,247,200–399,41,96
+64_elo_puro,247,400 o más,7,96
+64_elo_puro,248,0–199,53,96
+64_elo_puro,248,200–399,33,96
+64_elo_puro,248,400 o más,10,96
+64_elo_puro,249,0–199,50,96
+64_elo_puro,249,200–399,35,96
+64_elo_puro,249,400 o más,11,96
+64_elo_puro,250,0–199,48,96
+64_elo_puro,250,200–399,37,96
+64_elo_puro,250,400 o más,11,96
+64_elo_puro,251,0–199,49,96
+64_elo_puro,251,200–399,38,96
+64_elo_puro,251,400 o más,9,96
+64_elo_puro,252,0–199,52,96
+64_elo_puro,252,200–399,34,96
+64_elo_puro,252,400 o más,10,96
+64_elo_puro,253,0–199,55,96
+64_elo_puro,253,200–399,31,96
+64_elo_puro,253,400 o más,10,96
+64_elo_puro,254,0–199,46,96
+64_elo_puro,254,200–399,42,96
+64_elo_puro,254,400 o más,8,96
+64_elo_puro,255,0–199,52,96
+64_elo_puro,255,200–399,36,96
+64_elo_puro,255,400 o más,8,96
+64_elo_puro,256,0–199,53,96
+64_elo_puro,256,200–399,31,96
+64_elo_puro,256,400 o más,12,96
+64_elo_puro,257,0–199,50,96
+64_elo_puro,257,200–399,38,96
+64_elo_puro,257,400 o más,8,96
+64_elo_puro,258,0–199,52,96
+64_elo_puro,258,200–399,33,96
+64_elo_puro,258,400 o más,11,96
+64_elo_puro,259,0–199,52,96
+64_elo_puro,259,200–399,30,96
+64_elo_puro,259,400 o más,14,96
+64_elo_puro,260,0–199,51,96
+64_elo_puro,260,200–399,33,96
+64_elo_puro,260,400 o más,12,96
+64_elo_puro,261,0–199,52,96
+64_elo_puro,261,200–399,35,96
+64_elo_puro,261,400 o más,9,96
+64_elo_puro,262,0–199,51,96
+64_elo_puro,262,200–399,36,96
+64_elo_puro,262,400 o más,9,96
+64_elo_puro,263,0–199,48,96
+64_elo_puro,263,200–399,38,96
+64_elo_puro,263,400 o más,10,96
+64_elo_puro,264,0–199,53,96
+64_elo_puro,264,200–399,32,96
+64_elo_puro,264,400 o más,11,96
+64_elo_puro,265,0–199,53,96
+64_elo_puro,265,200–399,31,96
+64_elo_puro,265,400 o más,12,96
+64_elo_puro,266,0–199,54,96
+64_elo_puro,266,200–399,32,96
+64_elo_puro,266,400 o más,10,96
+64_elo_puro,267,0–199,53,96
+64_elo_puro,267,200–399,35,96
+64_elo_puro,267,400 o más,8,96
+64_elo_puro,268,0–199,50,96
+64_elo_puro,268,200–399,35,96
+64_elo_puro,268,400 o más,11,96
+64_elo_puro,269,0–199,49,96
+64_elo_puro,269,200–399,37,96
+64_elo_puro,269,400 o más,10,96
+64_elo_puro,270,0–199,54,96
+64_elo_puro,270,200–399,31,96
+64_elo_puro,270,400 o más,11,96
+64_elo_puro,271,0–199,54,96
+64_elo_puro,271,200–399,33,96
+64_elo_puro,271,400 o más,9,96
+64_elo_puro,272,0–199,50,96
+64_elo_puro,272,200–399,36,96
+64_elo_puro,272,400 o más,10,96
+64_elo_puro,273,0–199,53,96
+64_elo_puro,273,200–399,34,96
+64_elo_puro,273,400 o más,9,96
+64_elo_puro,274,0–199,51,96
+64_elo_puro,274,200–399,36,96
+64_elo_puro,274,400 o más,9,96
+64_elo_puro,275,0–199,46,96
+64_elo_puro,275,200–399,43,96
+64_elo_puro,275,400 o más,7,96
+64_elo_puro,276,0–199,51,96
+64_elo_puro,276,200–399,37,96
+64_elo_puro,276,400 o más,8,96
+64_elo_puro,277,0–199,51,96
+64_elo_puro,277,200–399,35,96
+64_elo_puro,277,400 o más,10,96
+64_elo_puro,278,0–199,50,96
+64_elo_puro,278,200–399,38,96
+64_elo_puro,278,400 o más,8,96
+64_elo_puro,279,0–199,51,96
+64_elo_puro,279,200–399,38,96
+64_elo_puro,279,400 o más,7,96
+64_elo_puro,280,0–199,52,96
+64_elo_puro,280,200–399,35,96
+64_elo_puro,280,400 o más,9,96
+64_elo_puro,281,0–199,51,96
+64_elo_puro,281,200–399,36,96
+64_elo_puro,281,400 o más,9,96
+64_elo_puro,282,0–199,55,96
+64_elo_puro,282,200–399,33,96
+64_elo_puro,282,400 o más,8,96
+64_elo_puro,283,0–199,53,96
+64_elo_puro,283,200–399,32,96
+64_elo_puro,283,400 o más,11,96
+64_elo_puro,284,0–199,50,96
+64_elo_puro,284,200–399,35,96
+64_elo_puro,284,400 o más,11,96
+64_elo_puro,285,0–199,50,96
+64_elo_puro,285,200–399,35,96
+64_elo_puro,285,400 o más,11,96
+64_elo_puro,286,0–199,50,96
+64_elo_puro,286,200–399,35,96
+64_elo_puro,286,400 o más,11,96
+64_elo_puro,287,0–199,57,96
+64_elo_puro,287,200–399,31,96
+64_elo_puro,287,400 o más,8,96
+64_elo_puro,288,0–199,53,96
+64_elo_puro,288,200–399,32,96
+64_elo_puro,288,400 o más,11,96
+64_elo_puro,289,0–199,53,96
+64_elo_puro,289,200–399,34,96
+64_elo_puro,289,400 o más,9,96
+64_elo_puro,290,0–199,49,96
+64_elo_puro,290,200–399,37,96
+64_elo_puro,290,400 o más,10,96
+64_elo_puro,291,0–199,48,96
+64_elo_puro,291,200–399,43,96
+64_elo_puro,291,400 o más,5,96
+64_elo_puro,292,0–199,52,96
+64_elo_puro,292,200–399,35,96
+64_elo_puro,292,400 o más,9,96
+64_elo_puro,293,0–199,55,96
+64_elo_puro,293,200–399,32,96
+64_elo_puro,293,400 o más,9,96
+64_elo_puro,294,0–199,53,96
+64_elo_puro,294,200–399,31,96
+64_elo_puro,294,400 o más,12,96
+64_elo_puro,295,0–199,50,96
+64_elo_puro,295,200–399,36,96
+64_elo_puro,295,400 o más,10,96
+64_elo_puro,296,0–199,52,96
+64_elo_puro,296,200–399,34,96
+64_elo_puro,296,400 o más,10,96
+64_elo_puro,297,0–199,48,96
+64_elo_puro,297,200–399,38,96
+64_elo_puro,297,400 o más,10,96
+64_elo_puro,298,0–199,50,96
+64_elo_puro,298,200–399,36,96
+64_elo_puro,298,400 o más,10,96
+64_elo_puro,299,0–199,52,96
+64_elo_puro,299,200–399,35,96
+64_elo_puro,299,400 o más,9,96
+64_elo_puro,300,0–199,47,96
+64_elo_puro,300,200–399,39,96
+64_elo_puro,300,400 o más,10,96

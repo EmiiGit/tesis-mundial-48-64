@@ -1,0 +1,49 @@
+﻿team_id,team_name,fifa_code,confederation,host,group_2026,draw_pot_2026,draw_entry_2026,elo_rating_2026-06-10,elo_rank_2026-06-10,fifa_rank_2026-06-11,fifa_points_2026-06-11
+mexico,Mexico,MEX,CONCACAF,True,A,1,Mexico,1875,18,14,1687.48
+south_africa,South Africa,RSA,CAF,False,A,3,South Africa,1517,80,60,1428.38
+korea_republic,Korea Republic,KOR,AFC,False,A,2,Korea Republic,1758,33,25,1591.63
+czechia,Czechia,CZE,UEFA,False,A,4,UEFA Play-Off D,1740,35,40,1505.74
+canada,Canada,CAN,CONCACAF,True,B,1,Canada,1788,25,30,1559.48
+bosnia_and_herzegovina,Bosnia and Herzegovina,BIH,UEFA,False,B,4,UEFA Play-Off A,1595,65,64,1387.22
+qatar,Qatar,QAT,AFC,False,B,3,Qatar,1421,96,56,1450.31
+switzerland,Switzerland,SUI,UEFA,False,B,2,Switzerland,1891,17,19,1650.06
+brazil,Brazil,BRA,CONMEBOL,False,C,1,Brazil,1991,5,6,1765.86
+morocco,Morocco,MAR,CAF,False,C,2,Morocco,1827,24,7,1755.1
+haiti,Haiti,HAI,CONCACAF,False,C,4,Haiti,1548,73,83,1293.1
+scotland,Scotland,SCO,UEFA,False,C,3,Scotland,1782,26,42,1503.34
+usa,USA,USA,CONCACAF,True,D,1,USA,1726,39,17,1671.23
+paraguay,Paraguay,PAR,CONMEBOL,False,D,3,Paraguay,1834,22,41,1505.35
+australia,Australia,AUS,AFC,False,D,2,Australia,1777,28,27,1579.34
+turkiye,Türkiye,TUR,UEFA,False,D,4,UEFA Play-Off C,1911,13,22,1605.73
+germany,Germany,GER,UEFA,False,E,1,Germany,1932,10,10,1735.77
+curacao,Curaçao,CUW,CONCACAF,False,E,4,Curaçao,1434,91,82,1294.77
+cote_divoire,Côte d'Ivoire,CIV,CAF,False,E,3,Côte d'Ivoire,1695,49,33,1540.87
+ecuador,Ecuador,ECU,CONMEBOL,False,E,2,Ecuador,1938,9,23,1598.52
+netherlands,Netherlands,NED,UEFA,False,F,1,Netherlands,1948,8,8,1753.57
+japan,Japan,JPN,AFC,False,F,2,Japan,1906,14,18,1661.58
+sweden,Sweden,SWE,UEFA,False,F,4,UEFA Play-Off B,1712,43,38,1509.79
+tunisia,Tunisia,TUN,CAF,False,F,3,Tunisia,1628,58,45,1476.41
+belgium,Belgium,BEL,UEFA,False,G,1,Belgium,1894,15,9,1742.24
+egypt,Egypt,EGY,CAF,False,G,3,Egypt,1696,48,29,1562.37
+iran,IR Iran,IRN,AFC,False,G,2,IR Iran,1772,29,20,1619.58
+new_zealand,New Zealand,NZL,OFC,False,G,4,New Zealand,1562,72,85,1275.58
+spain,Spain,ESP,UEFA,False,H,1,Spain,2157,1,2,1874.71
+cabo_verde,Cabo Verde,CPV,CAF,False,H,4,Cabo Verde,1578,68,67,1371.11
+saudi_arabia,Saudi Arabia,KSA,AFC,False,H,3,Saudi Arabia,1576,69,61,1423.88
+uruguay,Uruguay,URU,CONMEBOL,False,H,2,Uruguay,1892,16,16,1673.07
+france,France,FRA,UEFA,False,I,1,France,2063,3,3,1870.7
+senegal,Senegal,SEN,CAF,False,I,2,Senegal,1860,21,15,1684.07
+iraq,Iraq,IRQ,AFC,False,I,4,FIFA Play-Off 2,1607,63,57,1446.28
+norway,Norway,NOR,UEFA,False,I,3,Norway,1914,11,31,1557.44
+argentina,Argentina,ARG,CONMEBOL,False,J,1,Argentina,2115,2,1,1877.27
+algeria,Algeria,ALG,CAF,False,J,3,Algeria,1772,29,28,1571.03
+austria,Austria,AUT,UEFA,False,J,2,Austria,1830,23,24,1597.4
+jordan,Jordan,JOR,AFC,False,J,4,Jordan,1680,52,63,1387.74
+portugal,Portugal,POR,UEFA,False,K,1,Portugal,1989,6,5,1767.85
+congo_dr,Congo DR,COD,CAF,False,K,4,FIFA Play-Off 1,1652,55,46,1474.43
+uzbekistan,Uzbekistan,UZB,AFC,False,K,3,Uzbekistan,1714,41,50,1458.73
+colombia,Colombia,COL,CONMEBOL,False,K,2,Colombia,1982,7,13,1698.35
+england,England,ENG,UEFA,False,L,1,England,2024,4,4,1828.02
+croatia,Croatia,CRO,UEFA,False,L,2,Croatia,1912,12,11,1714.87
+ghana,Ghana,GHA,CAF,False,L,4,Ghana,1510,81,73,1346.88
+panama,Panama,PAN,CONCACAF,False,L,3,Panama,1730,38,34,1539.16

@@ -1,0 +1,21 @@
+{
+  "entradas_sha256": {
+    "Datos/diseno/sorteos_60.json": "7c21c8cd195001715a047f7a16c4dfbaad35747c5c993407f03c0bd48bedfef5",
+    "Resultados/actuales/corridas_n06.csv": "05f33f26121ea1ac44732074f75c2d5fc22c8bc8fc6f186cb1fa71269b4c7422",
+    "Datos/processed/equipos_master_64_confederaciones.csv": "a88184253eb2eb94fceeb36553be57eaa4c4378e7396ad376a7741b17becfb6c",
+    "Datos/processed/equipos_master_64_elo_puro.csv": "4ff924c6c1595213708a275e8f911fa24bc0e1e806afaaf0c321a3c32fce98cf",
+    "Datos/processed/equipos_master_tesis.csv": "a9f50a44168140275f16cdf468e7f6ada4f9ab6432f5eb0452d2ef33b1f962e6"
+  },
+  "sorteos": 900,
+  "partidos_verificados": 79200,
+  "nuevos_sorteos": 0,
+  "nuevos_torneos": 0,
+  "objetivos_retroactivos": {
+    "cba1_elo_efectivo": 0.002,
+    "media_gap_elo_efectivo": 1.0
+  },
+  "resultados_canonicos_sin_cambios": true,
+  "error_max_cb": 2.7755575615628914e-16,
+  "error_max_gap": 5.684341886080802e-14,
+  "alcance": "79.200 pares contrastados con motor Elo y referencia independiente; sin probabilidades Poisson auxiliares"
+}

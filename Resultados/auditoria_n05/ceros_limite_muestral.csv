@@ -1,0 +1,7 @@
+notebook,escenario,metrica,sorteos,limite_superior_unilateral_95,unidad,supuesto
+n05,64_confederaciones,tasa_equipos_dependencia_intergrupal,300,0.00993608194445772,sorteo con al menos un evento entre 60 torneos,sorteos independientes e identicamente distribuidos; limite conservador para tasa media por torneo
+n05,64_confederaciones,tasa_partidos_con_dependencia_intergrupal,300,0.00993608194445772,sorteo con al menos un evento entre 60 torneos,sorteos independientes e identicamente distribuidos; limite conservador para tasa media por torneo
+n05,64_confederaciones,tasa_partidos_colusion_robusta_ex_ante,300,0.00993608194445772,sorteo con al menos un evento entre 60 torneos,sorteos independientes e identicamente distribuidos; limite conservador para tasa media por torneo
+n05,64_elo_puro,tasa_equipos_dependencia_intergrupal,300,0.00993608194445772,sorteo con al menos un evento entre 60 torneos,sorteos independientes e identicamente distribuidos; limite conservador para tasa media por torneo
+n05,64_elo_puro,tasa_partidos_con_dependencia_intergrupal,300,0.00993608194445772,sorteo con al menos un evento entre 60 torneos,sorteos independientes e identicamente distribuidos; limite conservador para tasa media por torneo
+n05,64_elo_puro,tasa_partidos_colusion_robusta_ex_ante,300,0.00993608194445772,sorteo con al menos un evento entre 60 torneos,sorteos independientes e identicamente distribuidos; limite conservador para tasa media por torneo

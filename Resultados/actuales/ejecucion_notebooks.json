@@ -1,0 +1,38 @@
+[
+  {
+    "notebook": "01_modelo_probabilistico_partido.ipynb",
+    "estado": "ok",
+    "segundos": 1.7440454529996714,
+    "metodo": "IPython"
+  },
+  {
+    "notebook": "02_simulacion_fase_grupos.ipynb",
+    "estado": "ok",
+    "segundos": 1.7160621339999125,
+    "metodo": "IPython"
+  },
+  {
+    "notebook": "03_simulacion_torneo_completo.ipynb",
+    "estado": "ok",
+    "segundos": 152.6092564620003,
+    "metodo": "IPython"
+  },
+  {
+    "notebook": "04_estados_competitivos_stakeless.ipynb",
+    "estado": "ok",
+    "segundos": 9.851368980999723,
+    "metodo": "IPython"
+  },
+  {
+    "notebook": "05_dependencia_intergrupal_colusion.ipynb",
+    "estado": "ok",
+    "segundos": 6.457046860999981,
+    "metodo": "IPython"
+  },
+  {
+    "notebook": "06_paridad_competitiva.ipynb",
+    "estado": "ok",
+    "segundos": 4.285919317000662,
+    "metodo": "IPython"
+  }
+]

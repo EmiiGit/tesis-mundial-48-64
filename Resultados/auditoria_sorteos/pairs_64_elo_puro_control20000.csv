@@ -1,0 +1,2017 @@
+team1,team2,count,frequency
+Algeria,Argentina,9,0.0703125
+Algeria,Australia,9,0.0703125
+Algeria,Austria,8,0.0625
+Algeria,Belgium,8,0.0625
+Algeria,Bosnia and Herzegovina,10,0.078125
+Algeria,Brazil,8,0.0625
+Algeria,Cabo Verde,0,0.0
+Algeria,Canada,5,0.0390625
+Algeria,Chile,12,0.09375
+Algeria,Colombia,7,0.0546875
+Algeria,Congo DR,0,0.0
+Algeria,Croatia,15,0.1171875
+Algeria,Curaçao,14,0.109375
+Algeria,Czechia,0,0.0
+Algeria,Côte d'Ivoire,0,0.0
+Algeria,Denmark,7,0.0546875
+Algeria,Ecuador,6,0.046875
+Algeria,Egypt,0,0.0
+Algeria,England,5,0.0390625
+Algeria,France,10,0.078125
+Algeria,Germany,13,0.1015625
+Algeria,Ghana,0,0.0
+Algeria,Greece,0,0.0
+Algeria,Haiti,15,0.1171875
+Algeria,Hungary,0,0.0
+Algeria,IR Iran,13,0.1015625
+Algeria,Iraq,10,0.078125
+Algeria,Italy,12,0.09375
+Algeria,Japan,7,0.0546875
+Algeria,Jordan,12,0.09375
+Algeria,Korea Republic,7,0.0546875
+Algeria,Kosovo,11,0.0859375
+Algeria,Mexico,5,0.0390625
+Algeria,Morocco,0,0.0
+Algeria,Netherlands,7,0.0546875
+Algeria,New Zealand,5,0.0390625
+Algeria,Nigeria,0,0.0
+Algeria,Norway,14,0.109375
+Algeria,Panama,6,0.046875
+Algeria,Paraguay,0,0.0
+Algeria,Peru,10,0.078125
+Algeria,Poland,15,0.1171875
+Algeria,Portugal,9,0.0703125
+Algeria,Qatar,0,0.0
+Algeria,Republic of Ireland,7,0.0546875
+Algeria,Saudi Arabia,9,0.0703125
+Algeria,Scotland,0,0.0
+Algeria,Senegal,0,0.0
+Algeria,Serbia,0,0.0
+Algeria,Slovakia,0,0.0
+Algeria,Slovenia,13,0.1015625
+Algeria,South Africa,0,0.0
+Algeria,Spain,9,0.0703125
+Algeria,Sweden,0,0.0
+Algeria,Switzerland,6,0.046875
+Algeria,Tunisia,0,0.0
+Algeria,Türkiye,11,0.0859375
+Algeria,USA,6,0.046875
+Algeria,Ukraine,6,0.046875
+Algeria,Uruguay,3,0.0234375
+Algeria,Uzbekistan,0,0.0
+Algeria,Venezuela,0,0.0
+Algeria,Wales,10,0.078125
+Argentina,Australia,8,0.0625
+Argentina,Austria,8,0.0625
+Argentina,Belgium,0,0.0
+Argentina,Bosnia and Herzegovina,13,0.1015625
+Argentina,Brazil,0,0.0
+Argentina,Cabo Verde,4,0.03125
+Argentina,Canada,0,0.0
+Argentina,Chile,0,0.0
+Argentina,Colombia,0,0.0
+Argentina,Congo DR,5,0.0390625
+Argentina,Croatia,0,0.0
+Argentina,Curaçao,6,0.046875
+Argentina,Czechia,10,0.078125
+Argentina,Côte d'Ivoire,9,0.0703125
+Argentina,Denmark,9,0.0703125
+Argentina,Ecuador,0,0.0
+Argentina,Egypt,7,0.0546875
+Argentina,England,0,0.0
+Argentina,France,0,0.0
+Argentina,Germany,0,0.0
+Argentina,Ghana,5,0.0390625
+Argentina,Greece,12,0.09375
+Argentina,Haiti,13,0.1015625
+Argentina,Hungary,14,0.109375
+Argentina,IR Iran,9,0.0703125
+Argentina,Iraq,8,0.0625
+Argentina,Italy,0,0.0
+Argentina,Japan,7,0.0546875
+Argentina,Jordan,15,0.1171875
+Argentina,Korea Republic,5,0.0390625
+Argentina,Kosovo,8,0.0625
+Argentina,Mexico,0,0.0
+Argentina,Morocco,0,0.0
+Argentina,Netherlands,0,0.0
+Argentina,New Zealand,11,0.0859375
+Argentina,Nigeria,4,0.03125
+Argentina,Norway,7,0.0546875
+Argentina,Panama,5,0.0390625
+Argentina,Paraguay,0,0.0
+Argentina,Peru,0,0.0
+Argentina,Poland,7,0.0546875
+Argentina,Portugal,0,0.0
+Argentina,Qatar,7,0.0546875
+Argentina,Republic of Ireland,10,0.078125
+Argentina,Saudi Arabia,10,0.078125
+Argentina,Scotland,6,0.046875
+Argentina,Senegal,12,0.09375
+Argentina,Serbia,10,0.078125
+Argentina,Slovakia,10,0.078125
+Argentina,Slovenia,9,0.0703125
+Argentina,South Africa,11,0.0859375
+Argentina,Spain,0,0.0
+Argentina,Sweden,7,0.0546875
+Argentina,Switzerland,11,0.0859375
+Argentina,Tunisia,16,0.125
+Argentina,Türkiye,18,0.140625
+Argentina,USA,0,0.0
+Argentina,Ukraine,12,0.09375
+Argentina,Uruguay,0,0.0
+Argentina,Uzbekistan,7,0.0546875
+Argentina,Venezuela,0,0.0
+Argentina,Wales,10,0.078125
+Australia,Austria,0,0.0
+Australia,Belgium,6,0.046875
+Australia,Bosnia and Herzegovina,9,0.0703125
+Australia,Brazil,6,0.046875
+Australia,Cabo Verde,10,0.078125
+Australia,Canada,8,0.0625
+Australia,Chile,7,0.0546875
+Australia,Colombia,7,0.0546875
+Australia,Congo DR,11,0.0859375
+Australia,Croatia,12,0.09375
+Australia,Curaçao,12,0.09375
+Australia,Czechia,7,0.0546875
+Australia,Côte d'Ivoire,10,0.078125
+Australia,Denmark,0,0.0
+Australia,Ecuador,0,0.0
+Australia,Egypt,6,0.046875
+Australia,England,9,0.0703125
+Australia,France,11,0.0859375
+Australia,Germany,12,0.09375
+Australia,Ghana,6,0.046875
+Australia,Greece,14,0.109375
+Australia,Haiti,9,0.0703125
+Australia,Hungary,13,0.1015625
+Australia,IR Iran,0,0.0
+Australia,Iraq,0,0.0
+Australia,Italy,9,0.0703125
+Australia,Japan,0,0.0
+Australia,Jordan,0,0.0
+Australia,Korea Republic,0,0.0
+Australia,Kosovo,10,0.078125
+Australia,Mexico,7,0.0546875
+Australia,Morocco,2,0.015625
+Australia,Netherlands,5,0.0390625
+Australia,New Zealand,11,0.0859375
+Australia,Nigeria,6,0.046875
+Australia,Norway,0,0.0
+Australia,Panama,0,0.0
+Australia,Paraguay,7,0.0546875
+Australia,Peru,8,0.0625
+Australia,Poland,0,0.0
+Australia,Portugal,10,0.078125
+Australia,Qatar,0,0.0
+Australia,Republic of Ireland,8,0.0625
+Australia,Saudi Arabia,0,0.0
+Australia,Scotland,17,0.1328125
+Australia,Senegal,0,0.0
+Australia,Serbia,6,0.046875
+Australia,Slovakia,10,0.078125
+Australia,Slovenia,17,0.1328125
+Australia,South Africa,10,0.078125
+Australia,Spain,10,0.078125
+Australia,Sweden,11,0.0859375
+Australia,Switzerland,0,0.0
+Australia,Tunisia,7,0.0546875
+Australia,Türkiye,0,0.0
+Australia,USA,6,0.046875
+Australia,Ukraine,0,0.0
+Australia,Uruguay,0,0.0
+Australia,Uzbekistan,0,0.0
+Australia,Venezuela,5,0.0390625
+Australia,Wales,0,0.0
+Austria,Belgium,7,0.0546875
+Austria,Bosnia and Herzegovina,3,0.0234375
+Austria,Brazil,15,0.1171875
+Austria,Cabo Verde,9,0.0703125
+Austria,Canada,7,0.0546875
+Austria,Chile,9,0.0703125
+Austria,Colombia,13,0.1015625
+Austria,Congo DR,4,0.03125
+Austria,Croatia,7,0.0546875
+Austria,Curaçao,6,0.046875
+Austria,Czechia,2,0.015625
+Austria,Côte d'Ivoire,14,0.109375
+Austria,Denmark,0,0.0
+Austria,Ecuador,0,0.0
+Austria,Egypt,6,0.046875
+Austria,England,5,0.0390625
+Austria,France,4,0.03125
+Austria,Germany,7,0.0546875
+Austria,Ghana,15,0.1171875
+Austria,Greece,5,0.0390625
+Austria,Haiti,7,0.0546875
+Austria,Hungary,5,0.0390625
+Austria,IR Iran,0,0.0
+Austria,Iraq,15,0.1171875
+Austria,Italy,4,0.03125
+Austria,Japan,0,0.0
+Austria,Jordan,12,0.09375
+Austria,Korea Republic,0,0.0
+Austria,Kosovo,4,0.03125
+Austria,Mexico,13,0.1015625
+Austria,Morocco,9,0.0703125
+Austria,Netherlands,8,0.0625
+Austria,New Zealand,7,0.0546875
+Austria,Nigeria,8,0.0625
+Austria,Norway,0,0.0
+Austria,Panama,0,0.0
+Austria,Paraguay,7,0.0546875
+Austria,Peru,10,0.078125
+Austria,Poland,0,0.0
+Austria,Portugal,8,0.0625
+Austria,Qatar,10,0.078125
+Austria,Republic of Ireland,5,0.0390625
+Austria,Saudi Arabia,11,0.0859375
+Austria,Scotland,4,0.03125
+Austria,Senegal,0,0.0
+Austria,Serbia,4,0.03125
+Austria,Slovakia,9,0.0703125
+Austria,Slovenia,1,0.0078125
+Austria,South Africa,10,0.078125
+Austria,Spain,8,0.0625
+Austria,Sweden,7,0.0546875
+Austria,Switzerland,0,0.0
+Austria,Tunisia,14,0.109375
+Austria,Türkiye,0,0.0
+Austria,USA,5,0.0390625
+Austria,Ukraine,0,0.0
+Austria,Uruguay,0,0.0
+Austria,Uzbekistan,17,0.1328125
+Austria,Venezuela,8,0.0625
+Austria,Wales,0,0.0
+Belgium,Bosnia and Herzegovina,6,0.046875
+Belgium,Brazil,0,0.0
+Belgium,Cabo Verde,13,0.1015625
+Belgium,Canada,0,0.0
+Belgium,Chile,16,0.125
+Belgium,Colombia,0,0.0
+Belgium,Congo DR,6,0.046875
+Belgium,Croatia,0,0.0
+Belgium,Curaçao,9,0.0703125
+Belgium,Czechia,4,0.03125
+Belgium,Côte d'Ivoire,8,0.0625
+Belgium,Denmark,5,0.0390625
+Belgium,Ecuador,18,0.140625
+Belgium,Egypt,11,0.0859375
+Belgium,England,0,0.0
+Belgium,France,0,0.0
+Belgium,Germany,0,0.0
+Belgium,Ghana,8,0.0625
+Belgium,Greece,6,0.046875
+Belgium,Haiti,9,0.0703125
+Belgium,Hungary,4,0.03125
+Belgium,IR Iran,7,0.0546875
+Belgium,Iraq,6,0.046875
+Belgium,Italy,0,0.0
+Belgium,Japan,10,0.078125
+Belgium,Jordan,3,0.0234375
+Belgium,Korea Republic,14,0.109375
+Belgium,Kosovo,5,0.0390625
+Belgium,Mexico,0,0.0
+Belgium,Morocco,0,0.0
+Belgium,Netherlands,0,0.0
+Belgium,New Zealand,14,0.109375
+Belgium,Nigeria,14,0.109375
+Belgium,Norway,7,0.0546875
+Belgium,Panama,13,0.1015625
+Belgium,Paraguay,2,0.015625
+Belgium,Peru,8,0.0625
+Belgium,Poland,8,0.0625
+Belgium,Portugal,0,0.0
+Belgium,Qatar,9,0.0703125
+Belgium,Republic of Ireland,6,0.046875
+Belgium,Saudi Arabia,6,0.046875
+Belgium,Scotland,5,0.0390625
+Belgium,Senegal,10,0.078125
+Belgium,Serbia,12,0.09375
+Belgium,Slovakia,4,0.03125
+Belgium,Slovenia,3,0.0234375
+Belgium,South Africa,10,0.078125
+Belgium,Spain,0,0.0
+Belgium,Sweden,5,0.0390625
+Belgium,Switzerland,6,0.046875
+Belgium,Tunisia,10,0.078125
+Belgium,Türkiye,2,0.015625
+Belgium,USA,0,0.0
+Belgium,Ukraine,3,0.0234375
+Belgium,Uruguay,8,0.0625
+Belgium,Uzbekistan,7,0.0546875
+Belgium,Venezuela,19,0.1484375
+Belgium,Wales,4,0.03125
+Bosnia and Herzegovina,Brazil,14,0.109375
+Bosnia and Herzegovina,Cabo Verde,0,0.0
+Bosnia and Herzegovina,Canada,13,0.1015625
+Bosnia and Herzegovina,Chile,0,0.0
+Bosnia and Herzegovina,Colombia,13,0.1015625
+Bosnia and Herzegovina,Congo DR,0,0.0
+Bosnia and Herzegovina,Croatia,8,0.0625
+Bosnia and Herzegovina,Curaçao,0,0.0
+Bosnia and Herzegovina,Czechia,7,0.0546875
+Bosnia and Herzegovina,Côte d'Ivoire,17,0.1328125
+Bosnia and Herzegovina,Denmark,3,0.0234375
+Bosnia and Herzegovina,Ecuador,13,0.1015625
+Bosnia and Herzegovina,Egypt,12,0.09375
+Bosnia and Herzegovina,England,6,0.046875
+Bosnia and Herzegovina,France,5,0.0390625
+Bosnia and Herzegovina,Germany,1,0.0078125
+Bosnia and Herzegovina,Ghana,0,0.0
+Bosnia and Herzegovina,Greece,1,0.0078125
+Bosnia and Herzegovina,Haiti,0,0.0
+Bosnia and Herzegovina,Hungary,3,0.0234375
+Bosnia and Herzegovina,IR Iran,18,0.140625
+Bosnia and Herzegovina,Iraq,0,0.0
+Bosnia and Herzegovina,Italy,4,0.03125
+Bosnia and Herzegovina,Japan,11,0.0859375
+Bosnia and Herzegovina,Jordan,0,0.0
+Bosnia and Herzegovina,Korea Republic,11,0.0859375
+Bosnia and Herzegovina,Kosovo,0,0.0
+Bosnia and Herzegovina,Mexico,5,0.0390625
+Bosnia and Herzegovina,Morocco,12,0.09375
+Bosnia and Herzegovina,Netherlands,5,0.0390625
+Bosnia and Herzegovina,New Zealand,0,0.0
+Bosnia and Herzegovina,Nigeria,7,0.0546875
+Bosnia and Herzegovina,Norway,6,0.046875
+Bosnia and Herzegovina,Panama,11,0.0859375
+Bosnia and Herzegovina,Paraguay,5,0.0390625
+Bosnia and Herzegovina,Peru,0,0.0
+Bosnia and Herzegovina,Poland,4,0.03125
+Bosnia and Herzegovina,Portugal,7,0.0546875
+Bosnia and Herzegovina,Qatar,9,0.0703125
+Bosnia and Herzegovina,Republic of Ireland,0,0.0
+Bosnia and Herzegovina,Saudi Arabia,0,0.0
+Bosnia and Herzegovina,Scotland,4,0.03125
+Bosnia and Herzegovina,Senegal,13,0.1015625
+Bosnia and Herzegovina,Serbia,6,0.046875
+Bosnia and Herzegovina,Slovakia,4,0.03125
+Bosnia and Herzegovina,Slovenia,0,0.0
+Bosnia and Herzegovina,South Africa,0,0.0
+Bosnia and Herzegovina,Spain,5,0.0390625
+Bosnia and Herzegovina,Sweden,6,0.046875
+Bosnia and Herzegovina,Switzerland,9,0.0703125
+Bosnia and Herzegovina,Tunisia,15,0.1171875
+Bosnia and Herzegovina,Türkiye,2,0.015625
+Bosnia and Herzegovina,USA,11,0.0859375
+Bosnia and Herzegovina,Ukraine,4,0.03125
+Bosnia and Herzegovina,Uruguay,5,0.0390625
+Bosnia and Herzegovina,Uzbekistan,11,0.0859375
+Bosnia and Herzegovina,Venezuela,11,0.0859375
+Bosnia and Herzegovina,Wales,6,0.046875
+Brazil,Cabo Verde,8,0.0625
+Brazil,Canada,0,0.0
+Brazil,Chile,0,0.0
+Brazil,Colombia,0,0.0
+Brazil,Congo DR,10,0.078125
+Brazil,Croatia,0,0.0
+Brazil,Curaçao,11,0.0859375
+Brazil,Czechia,14,0.109375
+Brazil,Côte d'Ivoire,5,0.0390625
+Brazil,Denmark,11,0.0859375
+Brazil,Ecuador,0,0.0
+Brazil,Egypt,7,0.0546875
+Brazil,England,0,0.0
+Brazil,France,0,0.0
+Brazil,Germany,0,0.0
+Brazil,Ghana,13,0.1015625
+Brazil,Greece,14,0.109375
+Brazil,Haiti,13,0.1015625
+Brazil,Hungary,13,0.1015625
+Brazil,IR Iran,8,0.0625
+Brazil,Iraq,3,0.0234375
+Brazil,Italy,0,0.0
+Brazil,Japan,3,0.0234375
+Brazil,Jordan,8,0.0625
+Brazil,Korea Republic,3,0.0234375
+Brazil,Kosovo,9,0.0703125
+Brazil,Mexico,0,0.0
+Brazil,Morocco,0,0.0
+Brazil,Netherlands,0,0.0
+Brazil,New Zealand,3,0.0234375
+Brazil,Nigeria,5,0.0390625
+Brazil,Norway,11,0.0859375
+Brazil,Panama,8,0.0625
+Brazil,Paraguay,0,0.0
+Brazil,Peru,0,0.0
+Brazil,Poland,10,0.078125
+Brazil,Portugal,0,0.0
+Brazil,Qatar,7,0.0546875
+Brazil,Republic of Ireland,10,0.078125
+Brazil,Saudi Arabia,7,0.0546875
+Brazil,Scotland,8,0.0625
+Brazil,Senegal,10,0.078125
+Brazil,Serbia,7,0.0546875
+Brazil,Slovakia,14,0.109375
+Brazil,Slovenia,10,0.078125
+Brazil,South Africa,9,0.0703125
+Brazil,Spain,0,0.0
+Brazil,Sweden,15,0.1171875
+Brazil,Switzerland,14,0.109375
+Brazil,Tunisia,6,0.046875
+Brazil,Türkiye,11,0.0859375
+Brazil,USA,0,0.0
+Brazil,Ukraine,9,0.0703125
+Brazil,Uruguay,0,0.0
+Brazil,Uzbekistan,5,0.0390625
+Brazil,Venezuela,0,0.0
+Brazil,Wales,9,0.0703125
+Cabo Verde,Canada,6,0.046875
+Cabo Verde,Chile,0,0.0
+Cabo Verde,Colombia,12,0.09375
+Cabo Verde,Congo DR,0,0.0
+Cabo Verde,Croatia,10,0.078125
+Cabo Verde,Curaçao,0,0.0
+Cabo Verde,Czechia,10,0.078125
+Cabo Verde,Côte d'Ivoire,0,0.0
+Cabo Verde,Denmark,7,0.0546875
+Cabo Verde,Ecuador,15,0.1171875
+Cabo Verde,Egypt,0,0.0
+Cabo Verde,England,11,0.0859375
+Cabo Verde,France,8,0.0625
+Cabo Verde,Germany,9,0.0703125
+Cabo Verde,Ghana,0,0.0
+Cabo Verde,Greece,14,0.109375
+Cabo Verde,Haiti,0,0.0
+Cabo Verde,Hungary,13,0.1015625
+Cabo Verde,IR Iran,9,0.0703125
+Cabo Verde,Iraq,0,0.0
+Cabo Verde,Italy,11,0.0859375
+Cabo Verde,Japan,8,0.0625
+Cabo Verde,Jordan,0,0.0
+Cabo Verde,Korea Republic,10,0.078125
+Cabo Verde,Kosovo,0,0.0
+Cabo Verde,Mexico,8,0.0625
+Cabo Verde,Morocco,0,0.0
+Cabo Verde,Netherlands,11,0.0859375
+Cabo Verde,New Zealand,0,0.0
+Cabo Verde,Nigeria,0,0.0
+Cabo Verde,Norway,5,0.0390625
+Cabo Verde,Panama,4,0.03125
+Cabo Verde,Paraguay,10,0.078125
+Cabo Verde,Peru,0,0.0
+Cabo Verde,Poland,11,0.0859375
+Cabo Verde,Portugal,4,0.03125
+Cabo Verde,Qatar,7,0.0546875
+Cabo Verde,Republic of Ireland,0,0.0
+Cabo Verde,Saudi Arabia,0,0.0
+Cabo Verde,Scotland,10,0.078125
+Cabo Verde,Senegal,0,0.0
+Cabo Verde,Serbia,20,0.15625
+Cabo Verde,Slovakia,11,0.0859375
+Cabo Verde,Slovenia,0,0.0
+Cabo Verde,South Africa,0,0.0
+Cabo Verde,Spain,6,0.046875
+Cabo Verde,Sweden,11,0.0859375
+Cabo Verde,Switzerland,8,0.0625
+Cabo Verde,Tunisia,0,0.0
+Cabo Verde,Türkiye,6,0.046875
+Cabo Verde,USA,7,0.0546875
+Cabo Verde,Ukraine,4,0.03125
+Cabo Verde,Uruguay,9,0.0703125
+Cabo Verde,Uzbekistan,9,0.0703125
+Cabo Verde,Venezuela,13,0.1015625
+Cabo Verde,Wales,13,0.1015625
+Canada,Chile,8,0.0625
+Canada,Colombia,0,0.0
+Canada,Congo DR,5,0.0390625
+Canada,Croatia,0,0.0
+Canada,Curaçao,0,0.0
+Canada,Czechia,5,0.0390625
+Canada,Côte d'Ivoire,8,0.0625
+Canada,Denmark,12,0.09375
+Canada,Ecuador,9,0.0703125
+Canada,Egypt,8,0.0625
+Canada,England,0,0.0
+Canada,France,0,0.0
+Canada,Germany,0,0.0
+Canada,Ghana,12,0.09375
+Canada,Greece,11,0.0859375
+Canada,Haiti,0,0.0
+Canada,Hungary,9,0.0703125
+Canada,IR Iran,6,0.046875
+Canada,Iraq,8,0.0625
+Canada,Italy,0,0.0
+Canada,Japan,8,0.0625
+Canada,Jordan,5,0.0390625
+Canada,Korea Republic,7,0.0546875
+Canada,Kosovo,16,0.125
+Canada,Mexico,0,0.0
+Canada,Morocco,0,0.0
+Canada,Netherlands,0,0.0
+Canada,New Zealand,6,0.046875
+Canada,Nigeria,9,0.0703125
+Canada,Norway,9,0.0703125
+Canada,Panama,0,0.0
+Canada,Paraguay,10,0.078125
+Canada,Peru,9,0.0703125
+Canada,Poland,12,0.09375
+Canada,Portugal,0,0.0
+Canada,Qatar,6,0.046875
+Canada,Republic of Ireland,14,0.109375
+Canada,Saudi Arabia,7,0.0546875
+Canada,Scotland,10,0.078125
+Canada,Senegal,7,0.0546875
+Canada,Serbia,8,0.0625
+Canada,Slovakia,13,0.1015625
+Canada,Slovenia,12,0.09375
+Canada,South Africa,7,0.0546875
+Canada,Spain,0,0.0
+Canada,Sweden,10,0.078125
+Canada,Switzerland,9,0.0703125
+Canada,Tunisia,3,0.0234375
+Canada,Türkiye,7,0.0546875
+Canada,USA,0,0.0
+Canada,Ukraine,12,0.09375
+Canada,Uruguay,3,0.0234375
+Canada,Uzbekistan,7,0.0546875
+Canada,Venezuela,6,0.046875
+Canada,Wales,12,0.09375
+Chile,Colombia,0,0.0
+Chile,Congo DR,0,0.0
+Chile,Croatia,7,0.0546875
+Chile,Curaçao,0,0.0
+Chile,Czechia,6,0.046875
+Chile,Côte d'Ivoire,8,0.0625
+Chile,Denmark,7,0.0546875
+Chile,Ecuador,0,0.0
+Chile,Egypt,13,0.1015625
+Chile,England,5,0.0390625
+Chile,France,14,0.109375
+Chile,Germany,8,0.0625
+Chile,Ghana,0,0.0
+Chile,Greece,13,0.1015625
+Chile,Haiti,0,0.0
+Chile,Hungary,6,0.046875
+Chile,IR Iran,7,0.0546875
+Chile,Iraq,0,0.0
+Chile,Italy,9,0.0703125
+Chile,Japan,16,0.125
+Chile,Jordan,0,0.0
+Chile,Korea Republic,13,0.1015625
+Chile,Kosovo,0,0.0
+Chile,Mexico,6,0.046875
+Chile,Morocco,12,0.09375
+Chile,Netherlands,14,0.109375
+Chile,New Zealand,0,0.0
+Chile,Nigeria,7,0.0546875
+Chile,Norway,12,0.09375
+Chile,Panama,7,0.0546875
+Chile,Paraguay,0,0.0
+Chile,Peru,0,0.0
+Chile,Poland,10,0.078125
+Chile,Portugal,14,0.109375
+Chile,Qatar,13,0.1015625
+Chile,Republic of Ireland,0,0.0
+Chile,Saudi Arabia,0,0.0
+Chile,Scotland,8,0.0625
+Chile,Senegal,8,0.0625
+Chile,Serbia,8,0.0625
+Chile,Slovakia,9,0.0703125
+Chile,Slovenia,0,0.0
+Chile,South Africa,0,0.0
+Chile,Spain,8,0.0625
+Chile,Sweden,6,0.046875
+Chile,Switzerland,6,0.046875
+Chile,Tunisia,9,0.0703125
+Chile,Türkiye,7,0.0546875
+Chile,USA,7,0.0546875
+Chile,Ukraine,9,0.0703125
+Chile,Uruguay,0,0.0
+Chile,Uzbekistan,10,0.078125
+Chile,Venezuela,0,0.0
+Chile,Wales,10,0.078125
+Colombia,Congo DR,4,0.03125
+Colombia,Croatia,0,0.0
+Colombia,Curaçao,8,0.0625
+Colombia,Czechia,8,0.0625
+Colombia,Côte d'Ivoire,7,0.0546875
+Colombia,Denmark,9,0.0703125
+Colombia,Ecuador,0,0.0
+Colombia,Egypt,9,0.0703125
+Colombia,England,0,0.0
+Colombia,France,0,0.0
+Colombia,Germany,0,0.0
+Colombia,Ghana,12,0.09375
+Colombia,Greece,5,0.0390625
+Colombia,Haiti,4,0.03125
+Colombia,Hungary,6,0.046875
+Colombia,IR Iran,4,0.03125
+Colombia,Iraq,9,0.0703125
+Colombia,Italy,0,0.0
+Colombia,Japan,5,0.0390625
+Colombia,Jordan,9,0.0703125
+Colombia,Korea Republic,1,0.0078125
+Colombia,Kosovo,7,0.0546875
+Colombia,Mexico,0,0.0
+Colombia,Morocco,0,0.0
+Colombia,Netherlands,0,0.0
+Colombia,New Zealand,7,0.0546875
+Colombia,Nigeria,7,0.0546875
+Colombia,Norway,20,0.15625
+Colombia,Panama,7,0.0546875
+Colombia,Paraguay,0,0.0
+Colombia,Peru,0,0.0
+Colombia,Poland,8,0.0625
+Colombia,Portugal,0,0.0
+Colombia,Qatar,6,0.046875
+Colombia,Republic of Ireland,10,0.078125
+Colombia,Saudi Arabia,10,0.078125
+Colombia,Scotland,17,0.1328125
+Colombia,Senegal,11,0.0859375
+Colombia,Serbia,13,0.1015625
+Colombia,Slovakia,19,0.1484375
+Colombia,Slovenia,15,0.1171875
+Colombia,South Africa,8,0.0625
+Colombia,Spain,0,0.0
+Colombia,Sweden,9,0.0703125
+Colombia,Switzerland,13,0.1015625
+Colombia,Tunisia,9,0.0703125
+Colombia,Türkiye,11,0.0859375
+Colombia,USA,0,0.0
+Colombia,Ukraine,12,0.09375
+Colombia,Uruguay,0,0.0
+Colombia,Uzbekistan,6,0.046875
+Colombia,Venezuela,0,0.0
+Colombia,Wales,7,0.0546875
+Congo DR,Croatia,8,0.0625
+Congo DR,Curaçao,0,0.0
+Congo DR,Czechia,15,0.1171875
+Congo DR,Côte d'Ivoire,0,0.0
+Congo DR,Denmark,5,0.0390625
+Congo DR,Ecuador,13,0.1015625
+Congo DR,Egypt,0,0.0
+Congo DR,England,12,0.09375
+Congo DR,France,7,0.0546875
+Congo DR,Germany,16,0.125
+Congo DR,Ghana,0,0.0
+Congo DR,Greece,12,0.09375
+Congo DR,Haiti,0,0.0
+Congo DR,Hungary,7,0.0546875
+Congo DR,IR Iran,11,0.0859375
+Congo DR,Iraq,0,0.0
+Congo DR,Italy,9,0.0703125
+Congo DR,Japan,12,0.09375
+Congo DR,Jordan,0,0.0
+Congo DR,Korea Republic,6,0.046875
+Congo DR,Kosovo,0,0.0
+Congo DR,Mexico,8,0.0625
+Congo DR,Morocco,0,0.0
+Congo DR,Netherlands,10,0.078125
+Congo DR,New Zealand,0,0.0
+Congo DR,Nigeria,0,0.0
+Congo DR,Norway,5,0.0390625
+Congo DR,Panama,7,0.0546875
+Congo DR,Paraguay,8,0.0625
+Congo DR,Peru,0,0.0
+Congo DR,Poland,9,0.0703125
+Congo DR,Portugal,5,0.0390625
+Congo DR,Qatar,11,0.0859375
+Congo DR,Republic of Ireland,0,0.0
+Congo DR,Saudi Arabia,0,0.0
+Congo DR,Scotland,19,0.1484375
+Congo DR,Senegal,0,0.0
+Congo DR,Serbia,6,0.046875
+Congo DR,Slovakia,12,0.09375
+Congo DR,Slovenia,0,0.0
+Congo DR,South Africa,0,0.0
+Congo DR,Spain,12,0.09375
+Congo DR,Sweden,14,0.109375
+Congo DR,Switzerland,10,0.078125
+Congo DR,Tunisia,0,0.0
+Congo DR,Türkiye,6,0.046875
+Congo DR,USA,11,0.0859375
+Congo DR,Ukraine,11,0.0859375
+Congo DR,Uruguay,9,0.0703125
+Congo DR,Uzbekistan,11,0.0859375
+Congo DR,Venezuela,13,0.1015625
+Congo DR,Wales,9,0.0703125
+Croatia,Curaçao,8,0.0625
+Croatia,Czechia,7,0.0546875
+Croatia,Côte d'Ivoire,6,0.046875
+Croatia,Denmark,2,0.015625
+Croatia,Ecuador,6,0.046875
+Croatia,Egypt,5,0.0390625
+Croatia,England,0,0.0
+Croatia,France,0,0.0
+Croatia,Germany,0,0.0
+Croatia,Ghana,5,0.0390625
+Croatia,Greece,6,0.046875
+Croatia,Haiti,16,0.125
+Croatia,Hungary,9,0.0703125
+Croatia,IR Iran,13,0.1015625
+Croatia,Iraq,7,0.0546875
+Croatia,Italy,0,0.0
+Croatia,Japan,16,0.125
+Croatia,Jordan,9,0.0703125
+Croatia,Korea Republic,10,0.078125
+Croatia,Kosovo,3,0.0234375
+Croatia,Mexico,0,0.0
+Croatia,Morocco,0,0.0
+Croatia,Netherlands,0,0.0
+Croatia,New Zealand,11,0.0859375
+Croatia,Nigeria,7,0.0546875
+Croatia,Norway,8,0.0625
+Croatia,Panama,9,0.0703125
+Croatia,Paraguay,14,0.109375
+Croatia,Peru,13,0.1015625
+Croatia,Poland,3,0.0234375
+Croatia,Portugal,0,0.0
+Croatia,Qatar,6,0.046875
+Croatia,Republic of Ireland,4,0.03125
+Croatia,Saudi Arabia,9,0.0703125
+Croatia,Scotland,8,0.0625
+Croatia,Senegal,12,0.09375
+Croatia,Serbia,5,0.0390625
+Croatia,Slovakia,3,0.0234375
+Croatia,Slovenia,5,0.0390625
+Croatia,South Africa,5,0.0390625
+Croatia,Spain,0,0.0
+Croatia,Sweden,6,0.046875
+Croatia,Switzerland,8,0.0625
+Croatia,Tunisia,11,0.0859375
+Croatia,Türkiye,6,0.046875
+Croatia,USA,0,0.0
+Croatia,Ukraine,0,0.0
+Croatia,Uruguay,8,0.0625
+Croatia,Uzbekistan,7,0.0546875
+Croatia,Venezuela,13,0.1015625
+Croatia,Wales,8,0.0625
+Curaçao,Czechia,8,0.0625
+Curaçao,Côte d'Ivoire,12,0.09375
+Curaçao,Denmark,11,0.0859375
+Curaçao,Ecuador,4,0.03125
+Curaçao,Egypt,3,0.0234375
+Curaçao,England,7,0.0546875
+Curaçao,France,17,0.1328125
+Curaçao,Germany,18,0.140625
+Curaçao,Ghana,0,0.0
+Curaçao,Greece,5,0.0390625
+Curaçao,Haiti,0,0.0
+Curaçao,Hungary,10,0.078125
+Curaçao,IR Iran,10,0.078125
+Curaçao,Iraq,0,0.0
+Curaçao,Italy,7,0.0546875
+Curaçao,Japan,12,0.09375
+Curaçao,Jordan,0,0.0
+Curaçao,Korea Republic,7,0.0546875
+Curaçao,Kosovo,0,0.0
+Curaçao,Mexico,0,0.0
+Curaçao,Morocco,7,0.0546875
+Curaçao,Netherlands,6,0.046875
+Curaçao,New Zealand,0,0.0
+Curaçao,Nigeria,9,0.0703125
+Curaçao,Norway,8,0.0625
+Curaçao,Panama,0,0.0
+Curaçao,Paraguay,7,0.0546875
+Curaçao,Peru,0,0.0
+Curaçao,Poland,10,0.078125
+Curaçao,Portugal,9,0.0703125
+Curaçao,Qatar,4,0.03125
+Curaçao,Republic of Ireland,0,0.0
+Curaçao,Saudi Arabia,0,0.0
+Curaçao,Scotland,9,0.0703125
+Curaçao,Senegal,8,0.0625
+Curaçao,Serbia,10,0.078125
+Curaçao,Slovakia,3,0.0234375
+Curaçao,Slovenia,0,0.0
+Curaçao,South Africa,0,0.0
+Curaçao,Spain,15,0.1171875
+Curaçao,Sweden,9,0.0703125
+Curaçao,Switzerland,8,0.0625
+Curaçao,Tunisia,9,0.0703125
+Curaçao,Türkiye,11,0.0859375
+Curaçao,USA,0,0.0
+Curaçao,Ukraine,8,0.0625
+Curaçao,Uruguay,9,0.0703125
+Curaçao,Uzbekistan,5,0.0390625
+Curaçao,Venezuela,11,0.0859375
+Curaçao,Wales,4,0.03125
+Czechia,Côte d'Ivoire,0,0.0
+Czechia,Denmark,7,0.0546875
+Czechia,Ecuador,12,0.09375
+Czechia,Egypt,0,0.0
+Czechia,England,3,0.0234375
+Czechia,France,6,0.046875
+Czechia,Germany,6,0.046875
+Czechia,Ghana,16,0.125
+Czechia,Greece,0,0.0
+Czechia,Haiti,12,0.09375
+Czechia,Hungary,0,0.0
+Czechia,IR Iran,14,0.109375
+Czechia,Iraq,7,0.0546875
+Czechia,Italy,8,0.0625
+Czechia,Japan,12,0.09375
+Czechia,Jordan,6,0.046875
+Czechia,Korea Republic,15,0.1171875
+Czechia,Kosovo,3,0.0234375
+Czechia,Mexico,9,0.0703125
+Czechia,Morocco,18,0.140625
+Czechia,Netherlands,7,0.0546875
+Czechia,New Zealand,6,0.046875
+Czechia,Nigeria,0,0.0
+Czechia,Norway,1,0.0078125
+Czechia,Panama,13,0.1015625
+Czechia,Paraguay,0,0.0
+Czechia,Peru,4,0.03125
+Czechia,Poland,8,0.0625
+Czechia,Portugal,3,0.0234375
+Czechia,Qatar,0,0.0
+Czechia,Republic of Ireland,5,0.0390625
+Czechia,Saudi Arabia,11,0.0859375
+Czechia,Scotland,0,0.0
+Czechia,Senegal,5,0.0390625
+Czechia,Serbia,0,0.0
+Czechia,Slovakia,0,0.0
+Czechia,Slovenia,4,0.03125
+Czechia,South Africa,8,0.0625
+Czechia,Spain,11,0.0859375
+Czechia,Sweden,0,0.0
+Czechia,Switzerland,5,0.0390625
+Czechia,Tunisia,0,0.0
+Czechia,Türkiye,4,0.03125
+Czechia,USA,9,0.0703125
+Czechia,Ukraine,6,0.046875
+Czechia,Uruguay,15,0.1171875
+Czechia,Uzbekistan,0,0.0
+Czechia,Venezuela,0,0.0
+Czechia,Wales,2,0.015625
+Côte d'Ivoire,Denmark,7,0.0546875
+Côte d'Ivoire,Ecuador,7,0.0546875
+Côte d'Ivoire,Egypt,0,0.0
+Côte d'Ivoire,England,9,0.0703125
+Côte d'Ivoire,France,13,0.1015625
+Côte d'Ivoire,Germany,11,0.0859375
+Côte d'Ivoire,Ghana,0,0.0
+Côte d'Ivoire,Greece,0,0.0
+Côte d'Ivoire,Haiti,7,0.0546875
+Côte d'Ivoire,Hungary,0,0.0
+Côte d'Ivoire,IR Iran,8,0.0625
+Côte d'Ivoire,Iraq,8,0.0625
+Côte d'Ivoire,Italy,4,0.03125
+Côte d'Ivoire,Japan,7,0.0546875
+Côte d'Ivoire,Jordan,11,0.0859375
+Côte d'Ivoire,Korea Republic,7,0.0546875
+Côte d'Ivoire,Kosovo,10,0.078125
+Côte d'Ivoire,Mexico,6,0.046875
+Côte d'Ivoire,Morocco,0,0.0
+Côte d'Ivoire,Netherlands,12,0.09375
+Côte d'Ivoire,New Zealand,6,0.046875
+Côte d'Ivoire,Nigeria,0,0.0
+Côte d'Ivoire,Norway,7,0.0546875
+Côte d'Ivoire,Panama,6,0.046875
+Côte d'Ivoire,Paraguay,0,0.0
+Côte d'Ivoire,Peru,18,0.140625
+Côte d'Ivoire,Poland,9,0.0703125
+Côte d'Ivoire,Portugal,16,0.125
+Côte d'Ivoire,Qatar,0,0.0
+Côte d'Ivoire,Republic of Ireland,13,0.1015625
+Côte d'Ivoire,Saudi Arabia,7,0.0546875
+Côte d'Ivoire,Scotland,0,0.0
+Côte d'Ivoire,Senegal,0,0.0
+Côte d'Ivoire,Serbia,0,0.0
+Côte d'Ivoire,Slovakia,0,0.0
+Côte d'Ivoire,Slovenia,11,0.0859375
+Côte d'Ivoire,South Africa,0,0.0
+Côte d'Ivoire,Spain,10,0.078125
+Côte d'Ivoire,Sweden,0,0.0
+Côte d'Ivoire,Switzerland,8,0.0625
+Côte d'Ivoire,Tunisia,0,0.0
+Côte d'Ivoire,Türkiye,10,0.078125
+Côte d'Ivoire,USA,4,0.03125
+Côte d'Ivoire,Ukraine,12,0.09375
+Côte d'Ivoire,Uruguay,5,0.0390625
+Côte d'Ivoire,Uzbekistan,0,0.0
+Côte d'Ivoire,Venezuela,0,0.0
+Côte d'Ivoire,Wales,11,0.0859375
+Denmark,Ecuador,0,0.0
+Denmark,Egypt,8,0.0625
+Denmark,England,6,0.046875
+Denmark,France,9,0.0703125
+Denmark,Germany,8,0.0625
+Denmark,Ghana,11,0.0859375
+Denmark,Greece,8,0.0625
+Denmark,Haiti,12,0.09375
+Denmark,Hungary,4,0.03125
+Denmark,IR Iran,0,0.0
+Denmark,Iraq,7,0.0546875
+Denmark,Italy,9,0.0703125
+Denmark,Japan,0,0.0
+Denmark,Jordan,11,0.0859375
+Denmark,Korea Republic,0,0.0
+Denmark,Kosovo,4,0.03125
+Denmark,Mexico,8,0.0625
+Denmark,Morocco,13,0.1015625
+Denmark,Netherlands,1,0.0078125
+Denmark,New Zealand,7,0.0546875
+Denmark,Nigeria,12,0.09375
+Denmark,Norway,0,0.0
+Denmark,Panama,0,0.0
+Denmark,Paraguay,10,0.078125
+Denmark,Peru,12,0.09375
+Denmark,Poland,0,0.0
+Denmark,Portugal,10,0.078125
+Denmark,Qatar,17,0.1328125
+Denmark,Republic of Ireland,3,0.0234375
+Denmark,Saudi Arabia,13,0.1015625
+Denmark,Scotland,4,0.03125
+Denmark,Senegal,0,0.0
+Denmark,Serbia,3,0.0234375
+Denmark,Slovakia,7,0.0546875
+Denmark,Slovenia,5,0.0390625
+Denmark,South Africa,10,0.078125
+Denmark,Spain,5,0.0390625
+Denmark,Sweden,5,0.0390625
+Denmark,Switzerland,0,0.0
+Denmark,Tunisia,8,0.0625
+Denmark,Türkiye,0,0.0
+Denmark,USA,11,0.0859375
+Denmark,Ukraine,0,0.0
+Denmark,Uruguay,0,0.0
+Denmark,Uzbekistan,7,0.0546875
+Denmark,Venezuela,14,0.109375
+Denmark,Wales,0,0.0
+Ecuador,Egypt,6,0.046875
+Ecuador,England,13,0.1015625
+Ecuador,France,9,0.0703125
+Ecuador,Germany,9,0.0703125
+Ecuador,Ghana,9,0.0703125
+Ecuador,Greece,5,0.0390625
+Ecuador,Haiti,11,0.0859375
+Ecuador,Hungary,9,0.0703125
+Ecuador,IR Iran,0,0.0
+Ecuador,Iraq,2,0.015625
+Ecuador,Italy,12,0.09375
+Ecuador,Japan,0,0.0
+Ecuador,Jordan,6,0.046875
+Ecuador,Korea Republic,0,0.0
+Ecuador,Kosovo,12,0.09375
+Ecuador,Mexico,4,0.03125
+Ecuador,Morocco,6,0.046875
+Ecuador,Netherlands,12,0.09375
+Ecuador,New Zealand,9,0.0703125
+Ecuador,Nigeria,11,0.0859375
+Ecuador,Norway,0,0.0
+Ecuador,Panama,0,0.0
+Ecuador,Paraguay,0,0.0
+Ecuador,Peru,0,0.0
+Ecuador,Poland,0,0.0
+Ecuador,Portugal,13,0.1015625
+Ecuador,Qatar,7,0.0546875
+Ecuador,Republic of Ireland,9,0.0703125
+Ecuador,Saudi Arabia,10,0.078125
+Ecuador,Scotland,12,0.09375
+Ecuador,Senegal,0,0.0
+Ecuador,Serbia,22,0.171875
+Ecuador,Slovakia,6,0.046875
+Ecuador,Slovenia,11,0.0859375
+Ecuador,South Africa,4,0.03125
+Ecuador,Spain,5,0.0390625
+Ecuador,Sweden,7,0.0546875
+Ecuador,Switzerland,0,0.0
+Ecuador,Tunisia,5,0.0390625
+Ecuador,Türkiye,0,0.0
+Ecuador,USA,12,0.09375
+Ecuador,Ukraine,0,0.0
+Ecuador,Uruguay,0,0.0
+Ecuador,Uzbekistan,13,0.1015625
+Ecuador,Venezuela,0,0.0
+Ecuador,Wales,0,0.0
+Egypt,England,5,0.0390625
+Egypt,France,5,0.0390625
+Egypt,Germany,12,0.09375
+Egypt,Ghana,0,0.0
+Egypt,Greece,0,0.0
+Egypt,Haiti,6,0.046875
+Egypt,Hungary,0,0.0
+Egypt,IR Iran,6,0.046875
+Egypt,Iraq,9,0.0703125
+Egypt,Italy,12,0.09375
+Egypt,Japan,9,0.0703125
+Egypt,Jordan,12,0.09375
+Egypt,Korea Republic,8,0.0625
+Egypt,Kosovo,16,0.125
+Egypt,Mexico,5,0.0390625
+Egypt,Morocco,0,0.0
+Egypt,Netherlands,12,0.09375
+Egypt,New Zealand,12,0.09375
+Egypt,Nigeria,0,0.0
+Egypt,Norway,11,0.0859375
+Egypt,Panama,11,0.0859375
+Egypt,Paraguay,0,0.0
+Egypt,Peru,11,0.0859375
+Egypt,Poland,9,0.0703125
+Egypt,Portugal,12,0.09375
+Egypt,Qatar,0,0.0
+Egypt,Republic of Ireland,14,0.109375
+Egypt,Saudi Arabia,14,0.109375
+Egypt,Scotland,0,0.0
+Egypt,Senegal,0,0.0
+Egypt,Serbia,0,0.0
+Egypt,Slovakia,0,0.0
+Egypt,Slovenia,6,0.046875
+Egypt,South Africa,0,0.0
+Egypt,Spain,12,0.09375
+Egypt,Sweden,0,0.0
+Egypt,Switzerland,7,0.0546875
+Egypt,Tunisia,0,0.0
+Egypt,Türkiye,8,0.0625
+Egypt,USA,6,0.046875
+Egypt,Ukraine,17,0.1328125
+Egypt,Uruguay,6,0.046875
+Egypt,Uzbekistan,0,0.0
+Egypt,Venezuela,0,0.0
+Egypt,Wales,10,0.078125
+England,France,0,0.0
+England,Germany,0,0.0
+England,Ghana,11,0.0859375
+England,Greece,8,0.0625
+England,Haiti,5,0.0390625
+England,Hungary,8,0.0625
+England,IR Iran,19,0.1484375
+England,Iraq,12,0.09375
+England,Italy,0,0.0
+England,Japan,7,0.0546875
+England,Jordan,6,0.046875
+England,Korea Republic,5,0.0390625
+England,Kosovo,2,0.015625
+England,Mexico,0,0.0
+England,Morocco,0,0.0
+England,Netherlands,0,0.0
+England,New Zealand,11,0.0859375
+England,Nigeria,9,0.0703125
+England,Norway,4,0.03125
+England,Panama,6,0.046875
+England,Paraguay,15,0.1171875
+England,Peru,8,0.0625
+England,Poland,4,0.03125
+England,Portugal,0,0.0
+England,Qatar,5,0.0390625
+England,Republic of Ireland,6,0.046875
+England,Saudi Arabia,7,0.0546875
+England,Scotland,8,0.0625
+England,Senegal,7,0.0546875
+England,Serbia,10,0.078125
+England,Slovakia,5,0.0390625
+England,Slovenia,6,0.046875
+England,South Africa,13,0.1015625
+England,Spain,0,0.0
+England,Sweden,8,0.0625
+England,Switzerland,6,0.046875
+England,Tunisia,8,0.0625
+England,Türkiye,8,0.0625
+England,USA,0,0.0
+England,Ukraine,8,0.0625
+England,Uruguay,14,0.109375
+England,Uzbekistan,12,0.09375
+England,Venezuela,10,0.078125
+England,Wales,7,0.0546875
+France,Germany,0,0.0
+France,Ghana,3,0.0234375
+France,Greece,5,0.0390625
+France,Haiti,13,0.1015625
+France,Hungary,6,0.046875
+France,IR Iran,5,0.0390625
+France,Iraq,12,0.09375
+France,Italy,0,0.0
+France,Japan,9,0.0703125
+France,Jordan,9,0.0703125
+France,Korea Republic,11,0.0859375
+France,Kosovo,4,0.03125
+France,Mexico,0,0.0
+France,Morocco,0,0.0
+France,Netherlands,0,0.0
+France,New Zealand,5,0.0390625
+France,Nigeria,12,0.09375
+France,Norway,4,0.03125
+France,Panama,4,0.03125
+France,Paraguay,5,0.0390625
+France,Peru,6,0.046875
+France,Poland,3,0.0234375
+France,Portugal,0,0.0
+France,Qatar,7,0.0546875
+France,Republic of Ireland,2,0.015625
+France,Saudi Arabia,10,0.078125
+France,Scotland,9,0.0703125
+France,Senegal,11,0.0859375
+France,Serbia,7,0.0546875
+France,Slovakia,5,0.0390625
+France,Slovenia,6,0.046875
+France,South Africa,7,0.0546875
+France,Spain,0,0.0
+France,Sweden,7,0.0546875
+France,Switzerland,7,0.0546875
+France,Tunisia,9,0.0703125
+France,Türkiye,9,0.0703125
+France,USA,0,0.0
+France,Ukraine,10,0.078125
+France,Uruguay,13,0.1015625
+France,Uzbekistan,10,0.078125
+France,Venezuela,12,0.09375
+France,Wales,9,0.0703125
+Germany,Ghana,8,0.0625
+Germany,Greece,5,0.0390625
+Germany,Haiti,10,0.078125
+Germany,Hungary,4,0.03125
+Germany,IR Iran,5,0.0390625
+Germany,Iraq,6,0.046875
+Germany,Italy,0,0.0
+Germany,Japan,11,0.0859375
+Germany,Jordan,6,0.046875
+Germany,Korea Republic,9,0.0703125
+Germany,Kosovo,3,0.0234375
+Germany,Mexico,0,0.0
+Germany,Morocco,0,0.0
+Germany,Netherlands,0,0.0
+Germany,New Zealand,8,0.0625
+Germany,Nigeria,8,0.0625
+Germany,Norway,3,0.0234375
+Germany,Panama,12,0.09375
+Germany,Paraguay,7,0.0546875
+Germany,Peru,9,0.0703125
+Germany,Poland,9,0.0703125
+Germany,Portugal,0,0.0
+Germany,Qatar,11,0.0859375
+Germany,Republic of Ireland,5,0.0390625
+Germany,Saudi Arabia,8,0.0625
+Germany,Scotland,2,0.015625
+Germany,Senegal,7,0.0546875
+Germany,Serbia,4,0.03125
+Germany,Slovakia,10,0.078125
+Germany,Slovenia,5,0.0390625
+Germany,South Africa,8,0.0625
+Germany,Spain,0,0.0
+Germany,Sweden,8,0.0625
+Germany,Switzerland,4,0.03125
+Germany,Tunisia,7,0.0546875
+Germany,Türkiye,7,0.0546875
+Germany,USA,0,0.0
+Germany,Ukraine,10,0.078125
+Germany,Uruguay,7,0.0546875
+Germany,Uzbekistan,7,0.0546875
+Germany,Venezuela,13,0.1015625
+Germany,Wales,8,0.0625
+Ghana,Greece,18,0.140625
+Ghana,Haiti,0,0.0
+Ghana,Hungary,5,0.0390625
+Ghana,IR Iran,8,0.0625
+Ghana,Iraq,0,0.0
+Ghana,Italy,8,0.0625
+Ghana,Japan,5,0.0390625
+Ghana,Jordan,0,0.0
+Ghana,Korea Republic,6,0.046875
+Ghana,Kosovo,0,0.0
+Ghana,Mexico,9,0.0703125
+Ghana,Morocco,0,0.0
+Ghana,Netherlands,5,0.0390625
+Ghana,New Zealand,0,0.0
+Ghana,Nigeria,0,0.0
+Ghana,Norway,6,0.046875
+Ghana,Panama,7,0.0546875
+Ghana,Paraguay,7,0.0546875
+Ghana,Peru,0,0.0
+Ghana,Poland,6,0.046875
+Ghana,Portugal,11,0.0859375
+Ghana,Qatar,13,0.1015625
+Ghana,Republic of Ireland,0,0.0
+Ghana,Saudi Arabia,0,0.0
+Ghana,Scotland,11,0.0859375
+Ghana,Senegal,0,0.0
+Ghana,Serbia,12,0.09375
+Ghana,Slovakia,14,0.109375
+Ghana,Slovenia,0,0.0
+Ghana,South Africa,0,0.0
+Ghana,Spain,8,0.0625
+Ghana,Sweden,14,0.109375
+Ghana,Switzerland,8,0.0625
+Ghana,Tunisia,0,0.0
+Ghana,Türkiye,5,0.0390625
+Ghana,USA,10,0.078125
+Ghana,Ukraine,13,0.1015625
+Ghana,Uruguay,19,0.1484375
+Ghana,Uzbekistan,10,0.078125
+Ghana,Venezuela,8,0.0625
+Ghana,Wales,4,0.03125
+Greece,Haiti,4,0.03125
+Greece,Hungary,0,0.0
+Greece,IR Iran,10,0.078125
+Greece,Iraq,6,0.046875
+Greece,Italy,6,0.046875
+Greece,Japan,9,0.0703125
+Greece,Jordan,9,0.0703125
+Greece,Korea Republic,13,0.1015625
+Greece,Kosovo,4,0.03125
+Greece,Mexico,13,0.1015625
+Greece,Morocco,11,0.0859375
+Greece,Netherlands,5,0.0390625
+Greece,New Zealand,13,0.1015625
+Greece,Nigeria,0,0.0
+Greece,Norway,7,0.0546875
+Greece,Panama,6,0.046875
+Greece,Paraguay,0,0.0
+Greece,Peru,8,0.0625
+Greece,Poland,7,0.0546875
+Greece,Portugal,3,0.0234375
+Greece,Qatar,0,0.0
+Greece,Republic of Ireland,2,0.015625
+Greece,Saudi Arabia,7,0.0546875
+Greece,Scotland,0,0.0
+Greece,Senegal,15,0.1171875
+Greece,Serbia,0,0.0
+Greece,Slovakia,0,0.0
+Greece,Slovenia,4,0.03125
+Greece,South Africa,8,0.0625
+Greece,Spain,3,0.0234375
+Greece,Sweden,0,0.0
+Greece,Switzerland,4,0.03125
+Greece,Tunisia,0,0.0
+Greece,Türkiye,6,0.046875
+Greece,USA,15,0.1171875
+Greece,Ukraine,8,0.0625
+Greece,Uruguay,8,0.0625
+Greece,Uzbekistan,0,0.0
+Greece,Venezuela,0,0.0
+Greece,Wales,3,0.0234375
+Haiti,Hungary,5,0.0390625
+Haiti,IR Iran,7,0.0546875
+Haiti,Iraq,0,0.0
+Haiti,Italy,13,0.1015625
+Haiti,Japan,7,0.0546875
+Haiti,Jordan,0,0.0
+Haiti,Korea Republic,10,0.078125
+Haiti,Kosovo,0,0.0
+Haiti,Mexico,0,0.0
+Haiti,Morocco,11,0.0859375
+Haiti,Netherlands,5,0.0390625
+Haiti,New Zealand,0,0.0
+Haiti,Nigeria,6,0.046875
+Haiti,Norway,5,0.0390625
+Haiti,Panama,0,0.0
+Haiti,Paraguay,8,0.0625
+Haiti,Peru,0,0.0
+Haiti,Poland,5,0.0390625
+Haiti,Portugal,9,0.0703125
+Haiti,Qatar,5,0.0390625
+Haiti,Republic of Ireland,0,0.0
+Haiti,Saudi Arabia,0,0.0
+Haiti,Scotland,6,0.046875
+Haiti,Senegal,8,0.0625
+Haiti,Serbia,9,0.0703125
+Haiti,Slovakia,8,0.0625
+Haiti,Slovenia,0,0.0
+Haiti,South Africa,0,0.0
+Haiti,Spain,7,0.0546875
+Haiti,Sweden,7,0.0546875
+Haiti,Switzerland,8,0.0625
+Haiti,Tunisia,10,0.078125
+Haiti,Türkiye,12,0.09375
+Haiti,USA,0,0.0
+Haiti,Ukraine,13,0.1015625
+Haiti,Uruguay,8,0.0625
+Haiti,Uzbekistan,11,0.0859375
+Haiti,Venezuela,9,0.0703125
+Haiti,Wales,6,0.046875
+Hungary,IR Iran,12,0.09375
+Hungary,Iraq,12,0.09375
+Hungary,Italy,5,0.0390625
+Hungary,Japan,14,0.109375
+Hungary,Jordan,11,0.0859375
+Hungary,Korea Republic,9,0.0703125
+Hungary,Kosovo,5,0.0390625
+Hungary,Mexico,15,0.1171875
+Hungary,Morocco,14,0.109375
+Hungary,Netherlands,5,0.0390625
+Hungary,New Zealand,4,0.03125
+Hungary,Nigeria,0,0.0
+Hungary,Norway,11,0.0859375
+Hungary,Panama,10,0.078125
+Hungary,Paraguay,0,0.0
+Hungary,Peru,9,0.0703125
+Hungary,Poland,3,0.0234375
+Hungary,Portugal,6,0.046875
+Hungary,Qatar,0,0.0
+Hungary,Republic of Ireland,3,0.0234375
+Hungary,Saudi Arabia,12,0.09375
+Hungary,Scotland,0,0.0
+Hungary,Senegal,16,0.125
+Hungary,Serbia,0,0.0
+Hungary,Slovakia,0,0.0
+Hungary,Slovenia,10,0.078125
+Hungary,South Africa,13,0.1015625
+Hungary,Spain,3,0.0234375
+Hungary,Sweden,0,0.0
+Hungary,Switzerland,1,0.0078125
+Hungary,Tunisia,0,0.0
+Hungary,Türkiye,7,0.0546875
+Hungary,USA,7,0.0546875
+Hungary,Ukraine,6,0.046875
+Hungary,Uruguay,3,0.0234375
+Hungary,Uzbekistan,0,0.0
+Hungary,Venezuela,0,0.0
+Hungary,Wales,5,0.0390625
+IR Iran,Iraq,0,0.0
+IR Iran,Italy,9,0.0703125
+IR Iran,Japan,0,0.0
+IR Iran,Jordan,0,0.0
+IR Iran,Korea Republic,0,0.0
+IR Iran,Kosovo,7,0.0546875
+IR Iran,Mexico,5,0.0390625
+IR Iran,Morocco,10,0.078125
+IR Iran,Netherlands,10,0.078125
+IR Iran,New Zealand,6,0.046875
+IR Iran,Nigeria,6,0.046875
+IR Iran,Norway,0,0.0
+IR Iran,Panama,0,0.0
+IR Iran,Paraguay,5,0.0390625
+IR Iran,Peru,9,0.0703125
+IR Iran,Poland,0,0.0
+IR Iran,Portugal,8,0.0625
+IR Iran,Qatar,0,0.0
+IR Iran,Republic of Ireland,12,0.09375
+IR Iran,Saudi Arabia,0,0.0
+IR Iran,Scotland,5,0.0390625
+IR Iran,Senegal,0,0.0
+IR Iran,Serbia,10,0.078125
+IR Iran,Slovakia,10,0.078125
+IR Iran,Slovenia,11,0.0859375
+IR Iran,South Africa,13,0.1015625
+IR Iran,Spain,7,0.0546875
+IR Iran,Sweden,10,0.078125
+IR Iran,Switzerland,0,0.0
+IR Iran,Tunisia,9,0.0703125
+IR Iran,Türkiye,0,0.0
+IR Iran,USA,3,0.0234375
+IR Iran,Ukraine,0,0.0
+IR Iran,Uruguay,0,0.0
+IR Iran,Uzbekistan,0,0.0
+IR Iran,Venezuela,10,0.078125
+IR Iran,Wales,0,0.0
+Iraq,Italy,5,0.0390625
+Iraq,Japan,0,0.0
+Iraq,Jordan,0,0.0
+Iraq,Korea Republic,0,0.0
+Iraq,Kosovo,0,0.0
+Iraq,Mexico,9,0.0703125
+Iraq,Morocco,16,0.125
+Iraq,Netherlands,7,0.0546875
+Iraq,New Zealand,0,0.0
+Iraq,Nigeria,17,0.1328125
+Iraq,Norway,10,0.078125
+Iraq,Panama,9,0.0703125
+Iraq,Paraguay,11,0.0859375
+Iraq,Peru,0,0.0
+Iraq,Poland,16,0.125
+Iraq,Portugal,9,0.0703125
+Iraq,Qatar,0,0.0
+Iraq,Republic of Ireland,0,0.0
+Iraq,Saudi Arabia,0,0.0
+Iraq,Scotland,11,0.0859375
+Iraq,Senegal,9,0.0703125
+Iraq,Serbia,6,0.046875
+Iraq,Slovakia,5,0.0390625
+Iraq,Slovenia,0,0.0
+Iraq,South Africa,0,0.0
+Iraq,Spain,4,0.03125
+Iraq,Sweden,12,0.09375
+Iraq,Switzerland,11,0.0859375
+Iraq,Tunisia,8,0.0625
+Iraq,Türkiye,15,0.1171875
+Iraq,USA,7,0.0546875
+Iraq,Ukraine,8,0.0625
+Iraq,Uruguay,8,0.0625
+Iraq,Uzbekistan,0,0.0
+Iraq,Venezuela,6,0.046875
+Iraq,Wales,18,0.140625
+Italy,Japan,8,0.0625
+Italy,Jordan,11,0.0859375
+Italy,Korea Republic,8,0.0625
+Italy,Kosovo,5,0.0390625
+Italy,Mexico,0,0.0
+Italy,Morocco,0,0.0
+Italy,Netherlands,0,0.0
+Italy,New Zealand,6,0.046875
+Italy,Nigeria,11,0.0859375
+Italy,Norway,8,0.0625
+Italy,Panama,13,0.1015625
+Italy,Paraguay,21,0.1640625
+Italy,Peru,13,0.1015625
+Italy,Poland,12,0.09375
+Italy,Portugal,0,0.0
+Italy,Qatar,12,0.09375
+Italy,Republic of Ireland,3,0.0234375
+Italy,Saudi Arabia,12,0.09375
+Italy,Scotland,3,0.0234375
+Italy,Senegal,5,0.0390625
+Italy,Serbia,4,0.03125
+Italy,Slovakia,5,0.0390625
+Italy,Slovenia,3,0.0234375
+Italy,South Africa,9,0.0703125
+Italy,Spain,0,0.0
+Italy,Sweden,4,0.03125
+Italy,Switzerland,4,0.03125
+Italy,Tunisia,9,0.0703125
+Italy,Türkiye,7,0.0546875
+Italy,USA,0,0.0
+Italy,Ukraine,5,0.0390625
+Italy,Uruguay,9,0.0703125
+Italy,Uzbekistan,5,0.0390625
+Italy,Venezuela,7,0.0546875
+Italy,Wales,6,0.046875
+Japan,Jordan,0,0.0
+Japan,Korea Republic,0,0.0
+Japan,Kosovo,12,0.09375
+Japan,Mexico,7,0.0546875
+Japan,Morocco,9,0.0703125
+Japan,Netherlands,11,0.0859375
+Japan,New Zealand,7,0.0546875
+Japan,Nigeria,9,0.0703125
+Japan,Norway,0,0.0
+Japan,Panama,0,0.0
+Japan,Paraguay,4,0.03125
+Japan,Peru,12,0.09375
+Japan,Poland,0,0.0
+Japan,Portugal,5,0.0390625
+Japan,Qatar,0,0.0
+Japan,Republic of Ireland,10,0.078125
+Japan,Saudi Arabia,0,0.0
+Japan,Scotland,7,0.0546875
+Japan,Senegal,0,0.0
+Japan,Serbia,13,0.1015625
+Japan,Slovakia,7,0.0546875
+Japan,Slovenia,8,0.0625
+Japan,South Africa,8,0.0625
+Japan,Spain,9,0.0703125
+Japan,Sweden,15,0.1171875
+Japan,Switzerland,0,0.0
+Japan,Tunisia,7,0.0546875
+Japan,Türkiye,0,0.0
+Japan,USA,3,0.0234375
+Japan,Ukraine,0,0.0
+Japan,Uruguay,0,0.0
+Japan,Uzbekistan,0,0.0
+Japan,Venezuela,8,0.0625
+Japan,Wales,0,0.0
+Jordan,Korea Republic,0,0.0
+Jordan,Kosovo,0,0.0
+Jordan,Mexico,6,0.046875
+Jordan,Morocco,9,0.0703125
+Jordan,Netherlands,10,0.078125
+Jordan,New Zealand,0,0.0
+Jordan,Nigeria,7,0.0546875
+Jordan,Norway,14,0.109375
+Jordan,Panama,6,0.046875
+Jordan,Paraguay,12,0.09375
+Jordan,Peru,0,0.0
+Jordan,Poland,9,0.0703125
+Jordan,Portugal,7,0.0546875
+Jordan,Qatar,0,0.0
+Jordan,Republic of Ireland,0,0.0
+Jordan,Saudi Arabia,0,0.0
+Jordan,Scotland,7,0.0546875
+Jordan,Senegal,12,0.09375
+Jordan,Serbia,5,0.0390625
+Jordan,Slovakia,11,0.0859375
+Jordan,Slovenia,0,0.0
+Jordan,South Africa,0,0.0
+Jordan,Spain,7,0.0546875
+Jordan,Sweden,7,0.0546875
+Jordan,Switzerland,9,0.0703125
+Jordan,Tunisia,13,0.1015625
+Jordan,Türkiye,16,0.125
+Jordan,USA,8,0.0625
+Jordan,Ukraine,12,0.09375
+Jordan,Uruguay,6,0.046875
+Jordan,Uzbekistan,0,0.0
+Jordan,Venezuela,5,0.0390625
+Jordan,Wales,15,0.1171875
+Korea Republic,Kosovo,18,0.140625
+Korea Republic,Mexico,10,0.078125
+Korea Republic,Morocco,8,0.0625
+Korea Republic,Netherlands,14,0.109375
+Korea Republic,New Zealand,2,0.015625
+Korea Republic,Nigeria,6,0.046875
+Korea Republic,Norway,0,0.0
+Korea Republic,Panama,0,0.0
+Korea Republic,Paraguay,11,0.0859375
+Korea Republic,Peru,6,0.046875
+Korea Republic,Poland,0,0.0
+Korea Republic,Portugal,8,0.0625
+Korea Republic,Qatar,0,0.0
+Korea Republic,Republic of Ireland,13,0.1015625
+Korea Republic,Saudi Arabia,0,0.0
+Korea Republic,Scotland,8,0.0625
+Korea Republic,Senegal,0,0.0
+Korea Republic,Serbia,9,0.0703125
+Korea Republic,Slovakia,9,0.0703125
+Korea Republic,Slovenia,13,0.1015625
+Korea Republic,South Africa,13,0.1015625
+Korea Republic,Spain,11,0.0859375
+Korea Republic,Sweden,10,0.078125
+Korea Republic,Switzerland,0,0.0
+Korea Republic,Tunisia,5,0.0390625
+Korea Republic,Türkiye,0,0.0
+Korea Republic,USA,4,0.03125
+Korea Republic,Ukraine,0,0.0
+Korea Republic,Uruguay,0,0.0
+Korea Republic,Uzbekistan,0,0.0
+Korea Republic,Venezuela,11,0.0859375
+Korea Republic,Wales,0,0.0
+Kosovo,Mexico,18,0.140625
+Kosovo,Morocco,13,0.1015625
+Kosovo,Netherlands,8,0.0625
+Kosovo,New Zealand,0,0.0
+Kosovo,Nigeria,16,0.125
+Kosovo,Norway,5,0.0390625
+Kosovo,Panama,13,0.1015625
+Kosovo,Paraguay,9,0.0703125
+Kosovo,Peru,0,0.0
+Kosovo,Poland,8,0.0625
+Kosovo,Portugal,6,0.046875
+Kosovo,Qatar,7,0.0546875
+Kosovo,Republic of Ireland,0,0.0
+Kosovo,Saudi Arabia,0,0.0
+Kosovo,Scotland,5,0.0390625
+Kosovo,Senegal,8,0.0625
+Kosovo,Serbia,1,0.0078125
+Kosovo,Slovakia,3,0.0234375
+Kosovo,Slovenia,0,0.0
+Kosovo,South Africa,0,0.0
+Kosovo,Spain,8,0.0625
+Kosovo,Sweden,4,0.03125
+Kosovo,Switzerland,5,0.0390625
+Kosovo,Tunisia,12,0.09375
+Kosovo,Türkiye,4,0.03125
+Kosovo,USA,13,0.1015625
+Kosovo,Ukraine,6,0.046875
+Kosovo,Uruguay,11,0.0859375
+Kosovo,Uzbekistan,13,0.1015625
+Kosovo,Venezuela,9,0.0703125
+Kosovo,Wales,1,0.0078125
+Mexico,Morocco,0,0.0
+Mexico,Netherlands,0,0.0
+Mexico,New Zealand,6,0.046875
+Mexico,Nigeria,6,0.046875
+Mexico,Norway,8,0.0625
+Mexico,Panama,0,0.0
+Mexico,Paraguay,2,0.015625
+Mexico,Peru,8,0.0625
+Mexico,Poland,12,0.09375
+Mexico,Portugal,0,0.0
+Mexico,Qatar,7,0.0546875
+Mexico,Republic of Ireland,17,0.1328125
+Mexico,Saudi Arabia,6,0.046875
+Mexico,Scotland,8,0.0625
+Mexico,Senegal,9,0.0703125
+Mexico,Serbia,7,0.0546875
+Mexico,Slovakia,16,0.125
+Mexico,Slovenia,16,0.125
+Mexico,South Africa,6,0.046875
+Mexico,Spain,0,0.0
+Mexico,Sweden,10,0.078125
+Mexico,Switzerland,6,0.046875
+Mexico,Tunisia,6,0.046875
+Mexico,Türkiye,8,0.0625
+Mexico,USA,0,0.0
+Mexico,Ukraine,8,0.0625
+Mexico,Uruguay,9,0.0703125
+Mexico,Uzbekistan,7,0.0546875
+Mexico,Venezuela,6,0.046875
+Mexico,Wales,14,0.109375
+Morocco,Netherlands,0,0.0
+Morocco,New Zealand,4,0.03125
+Morocco,Nigeria,0,0.0
+Morocco,Norway,7,0.0546875
+Morocco,Panama,9,0.0703125
+Morocco,Paraguay,7,0.0546875
+Morocco,Peru,15,0.1171875
+Morocco,Poland,9,0.0703125
+Morocco,Portugal,0,0.0
+Morocco,Qatar,10,0.078125
+Morocco,Republic of Ireland,9,0.0703125
+Morocco,Saudi Arabia,6,0.046875
+Morocco,Scotland,19,0.1484375
+Morocco,Senegal,0,0.0
+Morocco,Serbia,11,0.0859375
+Morocco,Slovakia,7,0.0546875
+Morocco,Slovenia,14,0.109375
+Morocco,South Africa,0,0.0
+Morocco,Spain,0,0.0
+Morocco,Sweden,17,0.1328125
+Morocco,Switzerland,8,0.0625
+Morocco,Tunisia,0,0.0
+Morocco,Türkiye,10,0.078125
+Morocco,USA,0,0.0
+Morocco,Ukraine,9,0.0703125
+Morocco,Uruguay,10,0.078125
+Morocco,Uzbekistan,6,0.046875
+Morocco,Venezuela,8,0.0625
+Morocco,Wales,9,0.0703125
+Netherlands,New Zealand,7,0.0546875
+Netherlands,Nigeria,7,0.0546875
+Netherlands,Norway,4,0.03125
+Netherlands,Panama,14,0.109375
+Netherlands,Paraguay,12,0.09375
+Netherlands,Peru,8,0.0625
+Netherlands,Poland,4,0.03125
+Netherlands,Portugal,0,0.0
+Netherlands,Qatar,7,0.0546875
+Netherlands,Republic of Ireland,6,0.046875
+Netherlands,Saudi Arabia,9,0.0703125
+Netherlands,Scotland,10,0.078125
+Netherlands,Senegal,7,0.0546875
+Netherlands,Serbia,4,0.03125
+Netherlands,Slovakia,2,0.015625
+Netherlands,Slovenia,7,0.0546875
+Netherlands,South Africa,10,0.078125
+Netherlands,Spain,0,0.0
+Netherlands,Sweden,7,0.0546875
+Netherlands,Switzerland,3,0.0234375
+Netherlands,Tunisia,11,0.0859375
+Netherlands,Türkiye,8,0.0625
+Netherlands,USA,0,0.0
+Netherlands,Ukraine,3,0.0234375
+Netherlands,Uruguay,17,0.1328125
+Netherlands,Uzbekistan,11,0.0859375
+Netherlands,Venezuela,9,0.0703125
+Netherlands,Wales,7,0.0546875
+New Zealand,Nigeria,9,0.0703125
+New Zealand,Norway,8,0.0625
+New Zealand,Panama,12,0.09375
+New Zealand,Paraguay,5,0.0390625
+New Zealand,Peru,0,0.0
+New Zealand,Poland,12,0.09375
+New Zealand,Portugal,8,0.0625
+New Zealand,Qatar,8,0.0625
+New Zealand,Republic of Ireland,0,0.0
+New Zealand,Saudi Arabia,0,0.0
+New Zealand,Scotland,5,0.0390625
+New Zealand,Senegal,9,0.0703125
+New Zealand,Serbia,13,0.1015625
+New Zealand,Slovakia,4,0.03125
+New Zealand,Slovenia,0,0.0
+New Zealand,South Africa,0,0.0
+New Zealand,Spain,13,0.1015625
+New Zealand,Sweden,8,0.0625
+New Zealand,Switzerland,11,0.0859375
+New Zealand,Tunisia,8,0.0625
+New Zealand,Türkiye,7,0.0546875
+New Zealand,USA,8,0.0625
+New Zealand,Ukraine,6,0.046875
+New Zealand,Uruguay,7,0.0546875
+New Zealand,Uzbekistan,10,0.078125
+New Zealand,Venezuela,12,0.09375
+New Zealand,Wales,7,0.0546875
+Nigeria,Norway,7,0.0546875
+Nigeria,Panama,12,0.09375
+Nigeria,Paraguay,0,0.0
+Nigeria,Peru,8,0.0625
+Nigeria,Poland,9,0.0703125
+Nigeria,Portugal,10,0.078125
+Nigeria,Qatar,0,0.0
+Nigeria,Republic of Ireland,14,0.109375
+Nigeria,Saudi Arabia,12,0.09375
+Nigeria,Scotland,0,0.0
+Nigeria,Senegal,0,0.0
+Nigeria,Serbia,0,0.0
+Nigeria,Slovakia,0,0.0
+Nigeria,Slovenia,16,0.125
+Nigeria,South Africa,0,0.0
+Nigeria,Spain,11,0.0859375
+Nigeria,Sweden,0,0.0
+Nigeria,Switzerland,11,0.0859375
+Nigeria,Tunisia,0,0.0
+Nigeria,Türkiye,8,0.0625
+Nigeria,USA,8,0.0625
+Nigeria,Ukraine,6,0.046875
+Nigeria,Uruguay,8,0.0625
+Nigeria,Uzbekistan,0,0.0
+Nigeria,Venezuela,0,0.0
+Nigeria,Wales,9,0.0703125
+Norway,Panama,0,0.0
+Norway,Paraguay,10,0.078125
+Norway,Peru,10,0.078125
+Norway,Poland,0,0.0
+Norway,Portugal,4,0.03125
+Norway,Qatar,10,0.078125
+Norway,Republic of Ireland,9,0.0703125
+Norway,Saudi Arabia,10,0.078125
+Norway,Scotland,2,0.015625
+Norway,Senegal,0,0.0
+Norway,Serbia,5,0.0390625
+Norway,Slovakia,5,0.0390625
+Norway,Slovenia,6,0.046875
+Norway,South Africa,9,0.0703125
+Norway,Spain,8,0.0625
+Norway,Sweden,6,0.046875
+Norway,Switzerland,0,0.0
+Norway,Tunisia,12,0.09375
+Norway,Türkiye,0,0.0
+Norway,USA,16,0.125
+Norway,Ukraine,0,0.0
+Norway,Uruguay,0,0.0
+Norway,Uzbekistan,10,0.078125
+Norway,Venezuela,10,0.078125
+Norway,Wales,0,0.0
+Panama,Paraguay,5,0.0390625
+Panama,Peru,12,0.09375
+Panama,Poland,0,0.0
+Panama,Portugal,13,0.1015625
+Panama,Qatar,7,0.0546875
+Panama,Republic of Ireland,16,0.125
+Panama,Saudi Arabia,9,0.0703125
+Panama,Scotland,8,0.0625
+Panama,Senegal,0,0.0
+Panama,Serbia,8,0.0625
+Panama,Slovakia,8,0.0625
+Panama,Slovenia,9,0.0703125
+Panama,South Africa,6,0.046875
+Panama,Spain,15,0.1171875
+Panama,Sweden,9,0.0703125
+Panama,Switzerland,0,0.0
+Panama,Tunisia,8,0.0625
+Panama,Türkiye,0,0.0
+Panama,USA,0,0.0
+Panama,Ukraine,0,0.0
+Panama,Uruguay,0,0.0
+Panama,Uzbekistan,8,0.0625
+Panama,Venezuela,3,0.0234375
+Panama,Wales,0,0.0
+Paraguay,Peru,0,0.0
+Paraguay,Poland,15,0.1171875
+Paraguay,Portugal,10,0.078125
+Paraguay,Qatar,0,0.0
+Paraguay,Republic of Ireland,11,0.0859375
+Paraguay,Saudi Arabia,12,0.09375
+Paraguay,Scotland,0,0.0
+Paraguay,Senegal,12,0.09375
+Paraguay,Serbia,0,0.0
+Paraguay,Slovakia,0,0.0
+Paraguay,Slovenia,7,0.0546875
+Paraguay,South Africa,16,0.125
+Paraguay,Spain,17,0.1328125
+Paraguay,Sweden,0,0.0
+Paraguay,Switzerland,11,0.0859375
+Paraguay,Tunisia,0,0.0
+Paraguay,Türkiye,8,0.0625
+Paraguay,USA,6,0.046875
+Paraguay,Ukraine,10,0.078125
+Paraguay,Uruguay,0,0.0
+Paraguay,Uzbekistan,0,0.0
+Paraguay,Venezuela,0,0.0
+Paraguay,Wales,13,0.1015625
+Peru,Poland,9,0.0703125
+Peru,Portugal,14,0.109375
+Peru,Qatar,9,0.0703125
+Peru,Republic of Ireland,0,0.0
+Peru,Saudi Arabia,0,0.0
+Peru,Scotland,9,0.0703125
+Peru,Senegal,14,0.109375
+Peru,Serbia,10,0.078125
+Peru,Slovakia,9,0.0703125
+Peru,Slovenia,0,0.0
+Peru,South Africa,0,0.0
+Peru,Spain,9,0.0703125
+Peru,Sweden,7,0.0546875
+Peru,Switzerland,5,0.0390625
+Peru,Tunisia,12,0.09375
+Peru,Türkiye,5,0.0390625
+Peru,USA,8,0.0625
+Peru,Ukraine,8,0.0625
+Peru,Uruguay,0,0.0
+Peru,Uzbekistan,4,0.03125
+Peru,Venezuela,0,0.0
+Peru,Wales,8,0.0625
+Poland,Portugal,4,0.03125
+Poland,Qatar,6,0.046875
+Poland,Republic of Ireland,3,0.0234375
+Poland,Saudi Arabia,6,0.046875
+Poland,Scotland,7,0.0546875
+Poland,Senegal,0,0.0
+Poland,Serbia,3,0.0234375
+Poland,Slovakia,5,0.0390625
+Poland,Slovenia,3,0.0234375
+Poland,South Africa,7,0.0546875
+Poland,Spain,8,0.0625
+Poland,Sweden,5,0.0390625
+Poland,Switzerland,0,0.0
+Poland,Tunisia,8,0.0625
+Poland,Türkiye,0,0.0
+Poland,USA,15,0.1171875
+Poland,Ukraine,0,0.0
+Poland,Uruguay,0,0.0
+Poland,Uzbekistan,8,0.0625
+Poland,Venezuela,11,0.0859375
+Poland,Wales,0,0.0
+Portugal,Qatar,9,0.0703125
+Portugal,Republic of Ireland,5,0.0390625
+Portugal,Saudi Arabia,9,0.0703125
+Portugal,Scotland,5,0.0390625
+Portugal,Senegal,9,0.0703125
+Portugal,Serbia,9,0.0703125
+Portugal,Slovakia,3,0.0234375
+Portugal,Slovenia,4,0.03125
+Portugal,South Africa,7,0.0546875
+Portugal,Spain,0,0.0
+Portugal,Sweden,3,0.0234375
+Portugal,Switzerland,8,0.0625
+Portugal,Tunisia,10,0.078125
+Portugal,Türkiye,2,0.015625
+Portugal,USA,0,0.0
+Portugal,Ukraine,10,0.078125
+Portugal,Uruguay,9,0.0703125
+Portugal,Uzbekistan,12,0.09375
+Portugal,Venezuela,8,0.0625
+Portugal,Wales,7,0.0546875
+Qatar,Republic of Ireland,12,0.09375
+Qatar,Saudi Arabia,0,0.0
+Qatar,Scotland,0,0.0
+Qatar,Senegal,10,0.078125
+Qatar,Serbia,0,0.0
+Qatar,Slovakia,0,0.0
+Qatar,Slovenia,16,0.125
+Qatar,South Africa,14,0.109375
+Qatar,Spain,12,0.09375
+Qatar,Sweden,0,0.0
+Qatar,Switzerland,14,0.109375
+Qatar,Tunisia,0,0.0
+Qatar,Türkiye,13,0.1015625
+Qatar,USA,7,0.0546875
+Qatar,Ukraine,12,0.09375
+Qatar,Uruguay,9,0.0703125
+Qatar,Uzbekistan,0,0.0
+Qatar,Venezuela,0,0.0
+Qatar,Wales,13,0.1015625
+Republic of Ireland,Saudi Arabia,0,0.0
+Republic of Ireland,Scotland,4,0.03125
+Republic of Ireland,Senegal,10,0.078125
+Republic of Ireland,Serbia,2,0.015625
+Republic of Ireland,Slovakia,7,0.0546875
+Republic of Ireland,Slovenia,0,0.0
+Republic of Ireland,South Africa,0,0.0
+Republic of Ireland,Spain,7,0.0546875
+Republic of Ireland,Sweden,4,0.03125
+Republic of Ireland,Switzerland,8,0.0625
+Republic of Ireland,Tunisia,11,0.0859375
+Republic of Ireland,Türkiye,3,0.0234375
+Republic of Ireland,USA,14,0.109375
+Republic of Ireland,Ukraine,3,0.0234375
+Republic of Ireland,Uruguay,12,0.09375
+Republic of Ireland,Uzbekistan,12,0.09375
+Republic of Ireland,Venezuela,7,0.0546875
+Republic of Ireland,Wales,4,0.03125
+Saudi Arabia,Scotland,4,0.03125
+Saudi Arabia,Senegal,14,0.109375
+Saudi Arabia,Serbia,6,0.046875
+Saudi Arabia,Slovakia,12,0.09375
+Saudi Arabia,Slovenia,0,0.0
+Saudi Arabia,South Africa,0,0.0
+Saudi Arabia,Spain,6,0.046875
+Saudi Arabia,Sweden,3,0.0234375
+Saudi Arabia,Switzerland,6,0.046875
+Saudi Arabia,Tunisia,13,0.1015625
+Saudi Arabia,Türkiye,16,0.125
+Saudi Arabia,USA,6,0.046875
+Saudi Arabia,Ukraine,13,0.1015625
+Saudi Arabia,Uruguay,8,0.0625
+Saudi Arabia,Uzbekistan,0,0.0
+Saudi Arabia,Venezuela,6,0.046875
+Saudi Arabia,Wales,12,0.09375
+Scotland,Senegal,11,0.0859375
+Scotland,Serbia,0,0.0
+Scotland,Slovakia,0,0.0
+Scotland,Slovenia,2,0.015625
+Scotland,South Africa,14,0.109375
+Scotland,Spain,6,0.046875
+Scotland,Sweden,0,0.0
+Scotland,Switzerland,10,0.078125
+Scotland,Tunisia,0,0.0
+Scotland,Türkiye,7,0.0546875
+Scotland,USA,4,0.03125
+Scotland,Ukraine,9,0.0703125
+Scotland,Uruguay,14,0.109375
+Scotland,Uzbekistan,0,0.0
+Scotland,Venezuela,0,0.0
+Scotland,Wales,3,0.0234375
+Senegal,Serbia,16,0.125
+Senegal,Slovakia,16,0.125
+Senegal,Slovenia,15,0.1171875
+Senegal,South Africa,0,0.0
+Senegal,Spain,8,0.0625
+Senegal,Sweden,13,0.1015625
+Senegal,Switzerland,0,0.0
+Senegal,Tunisia,0,0.0
+Senegal,Türkiye,0,0.0
+Senegal,USA,3,0.0234375
+Senegal,Ukraine,0,0.0
+Senegal,Uruguay,0,0.0
+Senegal,Uzbekistan,10,0.078125
+Senegal,Venezuela,4,0.03125
+Senegal,Wales,0,0.0
+Serbia,Slovakia,0,0.0
+Serbia,Slovenia,4,0.03125
+Serbia,South Africa,10,0.078125
+Serbia,Spain,5,0.0390625
+Serbia,Sweden,0,0.0
+Serbia,Switzerland,2,0.015625
+Serbia,Tunisia,0,0.0
+Serbia,Türkiye,5,0.0390625
+Serbia,USA,12,0.09375
+Serbia,Ukraine,2,0.015625
+Serbia,Uruguay,13,0.1015625
+Serbia,Uzbekistan,0,0.0
+Serbia,Venezuela,0,0.0
+Serbia,Wales,7,0.0546875
+Slovakia,Slovenia,4,0.03125
+Slovakia,South Africa,12,0.09375
+Slovakia,Spain,3,0.0234375
+Slovakia,Sweden,0,0.0
+Slovakia,Switzerland,8,0.0625
+Slovakia,Tunisia,0,0.0
+Slovakia,Türkiye,4,0.03125
+Slovakia,USA,9,0.0703125
+Slovakia,Ukraine,4,0.03125
+Slovakia,Uruguay,10,0.078125
+Slovakia,Uzbekistan,0,0.0
+Slovakia,Venezuela,0,0.0
+Slovakia,Wales,10,0.078125
+Slovenia,South Africa,0,0.0
+Slovenia,Spain,3,0.0234375
+Slovenia,Sweden,4,0.03125
+Slovenia,Switzerland,6,0.046875
+Slovenia,Tunisia,8,0.0625
+Slovenia,Türkiye,6,0.046875
+Slovenia,USA,10,0.078125
+Slovenia,Ukraine,4,0.03125
+Slovenia,Uruguay,6,0.046875
+Slovenia,Uzbekistan,10,0.078125
+Slovenia,Venezuela,9,0.0703125
+Slovenia,Wales,7,0.0546875
+South Africa,Spain,10,0.078125
+South Africa,Sweden,12,0.09375
+South Africa,Switzerland,10,0.078125
+South Africa,Tunisia,0,0.0
+South Africa,Türkiye,7,0.0546875
+South Africa,USA,8,0.0625
+South Africa,Ukraine,6,0.046875
+South Africa,Uruguay,11,0.0859375
+South Africa,Uzbekistan,12,0.09375
+South Africa,Venezuela,9,0.0703125
+South Africa,Wales,4,0.03125
+Spain,Sweden,5,0.0390625
+Spain,Switzerland,3,0.0234375
+Spain,Tunisia,5,0.0390625
+Spain,Türkiye,6,0.046875
+Spain,USA,0,0.0
+Spain,Ukraine,10,0.078125
+Spain,Uruguay,12,0.09375
+Spain,Uzbekistan,10,0.078125
+Spain,Venezuela,6,0.046875
+Spain,Wales,3,0.0234375
+Sweden,Switzerland,2,0.015625
+Sweden,Tunisia,0,0.0
+Sweden,Türkiye,5,0.0390625
+Sweden,USA,7,0.0546875
+Sweden,Ukraine,4,0.03125
+Sweden,Uruguay,14,0.109375
+Sweden,Uzbekistan,0,0.0
+Sweden,Venezuela,0,0.0
+Sweden,Wales,5,0.0390625
+Switzerland,Tunisia,14,0.109375
+Switzerland,Türkiye,0,0.0
+Switzerland,USA,18,0.140625
+Switzerland,Ukraine,0,0.0
+Switzerland,Uruguay,0,0.0
+Switzerland,Uzbekistan,12,0.09375
+Switzerland,Venezuela,13,0.1015625
+Switzerland,Wales,0,0.0
+Tunisia,Türkiye,11,0.0859375
+Tunisia,USA,8,0.0625
+Tunisia,Ukraine,10,0.078125
+Tunisia,Uruguay,4,0.03125
+Tunisia,Uzbekistan,0,0.0
+Tunisia,Venezuela,0,0.0
+Tunisia,Wales,6,0.046875
+Türkiye,USA,8,0.0625
+Türkiye,Ukraine,0,0.0
+Türkiye,Uruguay,0,0.0
+Türkiye,Uzbekistan,11,0.0859375
+Türkiye,Venezuela,10,0.078125
+Türkiye,Wales,0,0.0
+USA,Ukraine,7,0.0546875
+USA,Uruguay,9,0.0703125
+USA,Uzbekistan,9,0.0703125
+USA,Venezuela,11,0.0859375
+USA,Wales,8,0.0625
+Ukraine,Uruguay,0,0.0
+Ukraine,Uzbekistan,8,0.0625
+Ukraine,Venezuela,8,0.0625
+Ukraine,Wales,0,0.0
+Uruguay,Uzbekistan,16,0.125
+Uruguay,Venezuela,0,0.0
+Uruguay,Wales,0,0.0
+Uzbekistan,Venezuela,0,0.0
+Uzbekistan,Wales,8,0.0625
+Venezuela,Wales,13,0.1015625

@@ -1,0 +1,65 @@
+team_id,team_name,fifa_code,confederation,host,group_2026,draw_pot_2026,draw_entry_2026,elo_rating_2026-06-10,elo_rank_2026-06-10,fifa_rank_2026-06-11,fifa_points_2026-06-11,participant_origin,official_eliminated_list_status,official_eliminated_list_note,source_eliminated_url,source_elo_url,candidate_order_by_elo,selection_rank_within_confed,scenario_64,fifa_rank_2025-11-19
+spain,Spain,ESP,UEFA,False,H,1.0,Spain,2157,1,2,1874.71,world_cup_2026_original,,,,,,,confederation_proportional,1
+argentina,Argentina,ARG,CONMEBOL,False,J,1.0,Argentina,2115,2,1,1877.27,world_cup_2026_original,,,,,,,confederation_proportional,2
+france,France,FRA,UEFA,False,I,1.0,France,2063,3,3,1870.7,world_cup_2026_original,,,,,,,confederation_proportional,3
+england,England,ENG,UEFA,False,L,1.0,England,2024,4,4,1828.02,world_cup_2026_original,,,,,,,confederation_proportional,4
+brazil,Brazil,BRA,CONMEBOL,False,C,1.0,Brazil,1991,5,6,1765.86,world_cup_2026_original,,,,,,,confederation_proportional,5
+portugal,Portugal,POR,UEFA,False,K,1.0,Portugal,1989,6,5,1767.85,world_cup_2026_original,,,,,,,confederation_proportional,6
+netherlands,Netherlands,NED,UEFA,False,F,1.0,Netherlands,1948,8,8,1753.57,world_cup_2026_original,,,,,,,confederation_proportional,7
+belgium,Belgium,BEL,UEFA,False,G,1.0,Belgium,1894,15,9,1742.24,world_cup_2026_original,,,,,,,confederation_proportional,8
+germany,Germany,GER,UEFA,False,E,1.0,Germany,1932,10,10,1735.77,world_cup_2026_original,,,,,,,confederation_proportional,9
+croatia,Croatia,CRO,UEFA,False,L,2.0,Croatia,1912,12,11,1714.87,world_cup_2026_original,,,,,,,confederation_proportional,10
+morocco,Morocco,MAR,CAF,False,C,2.0,Morocco,1827,24,7,1755.1,world_cup_2026_original,,,,,,,confederation_proportional,11
+italy,Italy,ITA,UEFA,False,,,,1869,19,12,,additional_64,OK_SECTION_LIST,,https://www.fifa.com/es/tournaments/mens/worldcup/canadamexicousa2026/articles/las-selecciones-eliminadas-rumbo-al-mundial-2026,https://www.international-football.net/elo-ratings-table?year=2026&month=06&day=10&confed=&prev-year=&prev-month=08&prev-day=31,2.0,1.0,confederation_proportional,12
+colombia,Colombia,COL,CONMEBOL,False,K,2.0,Colombia,1982,7,13,1698.35,world_cup_2026_original,,,,,,,confederation_proportional,13
+usa,USA,USA,CONCACAF,True,D,1.0,USA,1726,39,17,1671.23,world_cup_2026_original,,,,,,,confederation_proportional,14
+mexico,Mexico,MEX,CONCACAF,True,A,1.0,Mexico,1875,18,14,1687.48,world_cup_2026_original,,,,,,,confederation_proportional,15
+uruguay,Uruguay,URU,CONMEBOL,False,H,2.0,Uruguay,1892,16,16,1673.07,world_cup_2026_original,,,,,,,confederation_proportional,16
+switzerland,Switzerland,SUI,UEFA,False,B,2.0,Switzerland,1891,17,19,1650.06,world_cup_2026_original,,,,,,,confederation_proportional,17
+japan,Japan,JPN,AFC,False,F,2.0,Japan,1906,14,18,1661.58,world_cup_2026_original,,,,,,,confederation_proportional,18
+senegal,Senegal,SEN,CAF,False,I,2.0,Senegal,1860,21,15,1684.07,world_cup_2026_original,,,,,,,confederation_proportional,19
+iran,IR Iran,IRN,AFC,False,G,2.0,IR Iran,1772,29,20,1619.58,world_cup_2026_original,,,,,,,confederation_proportional,20
+denmark,Denmark,DEN,UEFA,False,,,,1869,19,21,,additional_64,OK_SECTION_LIST,,https://www.fifa.com/es/tournaments/mens/worldcup/canadamexicousa2026/articles/las-selecciones-eliminadas-rumbo-al-mundial-2026,https://www.international-football.net/elo-ratings-table?year=2026&month=06&day=10&confed=&prev-year=&prev-month=08&prev-day=31,1.0,2.0,confederation_proportional,21
+korea_republic,Korea Republic,KOR,AFC,False,A,2.0,Korea Republic,1758,33,25,1591.63,world_cup_2026_original,,,,,,,confederation_proportional,22
+ecuador,Ecuador,ECU,CONMEBOL,False,E,2.0,Ecuador,1938,9,23,1598.52,world_cup_2026_original,,,,,,,confederation_proportional,23
+austria,Austria,AUT,UEFA,False,J,2.0,Austria,1830,23,24,1597.4,world_cup_2026_original,,,,,,,confederation_proportional,24
+turkiye,Türkiye,TUR,UEFA,False,D,4.0,UEFA Play-Off C,1911,13,22,1605.73,world_cup_2026_original,,,,,,,confederation_proportional,25
+australia,Australia,AUS,AFC,False,D,2.0,Australia,1777,28,27,1579.34,world_cup_2026_original,,,,,,,confederation_proportional,26
+canada,Canada,CAN,CONCACAF,True,B,1.0,Canada,1788,25,30,1559.48,world_cup_2026_original,,,,,,,confederation_proportional,27
+ukraine,Ukraine,UKR,UEFA,False,,,,1780,27,32,,additional_64,OK_SECTION_LIST,,https://www.fifa.com/es/tournaments/mens/worldcup/canadamexicousa2026/articles/las-selecciones-eliminadas-rumbo-al-mundial-2026,https://www.international-football.net/elo-ratings-table?year=2026&month=06&day=10&confed=&prev-year=&prev-month=08&prev-day=31,3.0,3.0,confederation_proportional,28
+norway,Norway,NOR,UEFA,False,I,3.0,Norway,1914,11,31,1557.44,world_cup_2026_original,,,,,,,confederation_proportional,29
+panama,Panama,PAN,CONCACAF,False,L,3.0,Panama,1730,38,34,1539.16,world_cup_2026_original,,,,,,,confederation_proportional,30
+egypt,Egypt,EGY,CAF,False,G,3.0,Egypt,1696,48,29,1562.37,world_cup_2026_original,,,,,,,confederation_proportional,34
+algeria,Algeria,ALG,CAF,False,J,3.0,Algeria,1772,29,28,1571.03,world_cup_2026_original,,,,,,,confederation_proportional,35
+scotland,Scotland,SCO,UEFA,False,C,3.0,Scotland,1782,26,42,1503.34,world_cup_2026_original,,,,,,,confederation_proportional,36
+serbia,Serbia,SRB,UEFA,False,,,,1734,36,43,,additional_64,OK_SECTION_LIST,,https://www.fifa.com/es/tournaments/mens/worldcup/canadamexicousa2026/articles/las-selecciones-eliminadas-rumbo-al-mundial-2026,https://www.international-football.net/elo-ratings-table?year=2026&month=06&day=10&confed=&prev-year=&prev-month=08&prev-day=31,6.0,5.0,confederation_proportional,37
+nigeria,Nigeria,NGA,CAF,False,,,,1767,32,26,,additional_64,OK_SECTION_LIST,,https://www.fifa.com/es/tournaments/mens/worldcup/canadamexicousa2026/articles/las-selecciones-eliminadas-rumbo-al-mundial-2026,https://www.international-football.net/elo-ratings-table?year=2026&month=06&day=10&confed=&prev-year=&prev-month=08&prev-day=31,4.0,1.0,confederation_proportional,38
+paraguay,Paraguay,PAR,CONMEBOL,False,D,3.0,Paraguay,1834,22,41,1505.35,world_cup_2026_original,,,,,,,confederation_proportional,39
+tunisia,Tunisia,TUN,CAF,False,F,3.0,Tunisia,1628,58,45,1476.41,world_cup_2026_original,,,,,,,confederation_proportional,40
+cote_divoire,Côte d'Ivoire,CIV,CAF,False,E,3.0,Côte d'Ivoire,1695,49,33,1540.87,world_cup_2026_original,,,,,,,confederation_proportional,42
+sweden,Sweden,SWE,UEFA,False,F,4.0,UEFA Play-Off B,1712,43,38,1509.79,world_cup_2026_original,,,,,,,confederation_proportional,43
+czechia,Czechia,CZE,UEFA,False,A,4.0,UEFA Play-Off D,1740,35,40,1505.74,world_cup_2026_original,,,,,,,confederation_proportional,44
+greece,Greece,GRE,UEFA,False,,,,1744,34,48,,additional_64,OK_SECTION_LIST,,https://www.fifa.com/es/tournaments/mens/worldcup/canadamexicousa2026/articles/las-selecciones-eliminadas-rumbo-al-mundial-2026,https://www.international-football.net/elo-ratings-table?year=2026&month=06&day=10&confed=&prev-year=&prev-month=08&prev-day=31,5.0,4.0,confederation_proportional,46
+venezuela,Venezuela,VEN,CONMEBOL,False,,,,1733,37,49,,additional_64,OK_SECTION_LIST,,https://www.fifa.com/es/tournaments/mens/worldcup/canadamexicousa2026/articles/las-selecciones-eliminadas-rumbo-al-mundial-2026,https://www.international-football.net/elo-ratings-table?year=2026&month=06&day=10&confed=&prev-year=&prev-month=08&prev-day=31,7.0,1.0,confederation_proportional,48
+costa_rica,Costa Rica,CRC,CONCACAF,False,,,,1608,62,53,,additional_64,OK_SECTION_LIST,,https://www.fifa.com/es/tournaments/mens/worldcup/canadamexicousa2026/articles/las-selecciones-eliminadas-rumbo-al-mundial-2026,https://www.international-football.net/elo-ratings-table?year=2026&month=06&day=10&confed=&prev-year=&prev-month=08&prev-day=31,23.0,1.0,confederation_proportional,49
+uzbekistan,Uzbekistan,UZB,AFC,False,K,3.0,Uzbekistan,1714,41,50,1458.73,world_cup_2026_original,,,,,,,confederation_proportional,50
+qatar,Qatar,QAT,AFC,False,B,3.0,Qatar,1421,96,56,1450.31,world_cup_2026_original,,,,,,,confederation_proportional,51
+chile,Chile,CHI,CONMEBOL,False,,,,1717,40,51,,additional_64,OK_SECTION_LIST,,https://www.fifa.com/es/tournaments/mens/worldcup/canadamexicousa2026/articles/las-selecciones-eliminadas-rumbo-al-mundial-2026,https://www.international-football.net/elo-ratings-table?year=2026&month=06&day=10&confed=&prev-year=&prev-month=08&prev-day=31,8.0,2.0,confederation_proportional,53
+mali,Mali,MLI,CAF,False,,,,1588,67,55,,additional_64,OK_SECTION_LIST,,https://www.fifa.com/es/tournaments/mens/worldcup/canadamexicousa2026/articles/las-selecciones-eliminadas-rumbo-al-mundial-2026,https://www.international-football.net/elo-ratings-table?year=2026&month=06&day=10&confed=&prev-year=&prev-month=08&prev-day=31,26.0,3.0,confederation_proportional,54
+congo_dr,Congo DR,COD,CAF,False,K,4.0,FIFA Play-Off 1,1652,55,46,1474.43,world_cup_2026_original,,,,,,,confederation_proportional,56
+cameroon,Cameroon,CMR,CAF,False,,,,1614,61,44,,additional_64,OK_SECTION_LIST,,https://www.fifa.com/es/tournaments/mens/worldcup/canadamexicousa2026/articles/las-selecciones-eliminadas-rumbo-al-mundial-2026,https://www.international-football.net/elo-ratings-table?year=2026&month=06&day=10&confed=&prev-year=&prev-month=08&prev-day=31,22.0,2.0,confederation_proportional,57
+iraq,Iraq,IRQ,AFC,False,I,4.0,FIFA Play-Off 2,1607,63,57,1446.28,world_cup_2026_original,,,,,,,confederation_proportional,58
+saudi_arabia,Saudi Arabia,KSA,AFC,False,H,3.0,Saudi Arabia,1576,69,61,1423.88,world_cup_2026_original,,,,,,,confederation_proportional,60
+south_africa,South Africa,RSA,CAF,False,A,3.0,South Africa,1517,80,60,1428.38,world_cup_2026_original,,,,,,,confederation_proportional,61
+honduras,Honduras,HON,CONCACAF,False,,,,1570,70,65,,additional_64,OK_SECTION_LIST,,https://www.fifa.com/es/tournaments/mens/worldcup/canadamexicousa2026/articles/las-selecciones-eliminadas-rumbo-al-mundial-2026,https://www.international-football.net/elo-ratings-table?year=2026&month=06&day=10&confed=&prev-year=&prev-month=08&prev-day=31,27.0,2.0,confederation_proportional,64
+jordan,Jordan,JOR,AFC,False,J,4.0,Jordan,1680,52,63,1387.74,world_cup_2026_original,,,,,,,confederation_proportional,66
+united_arab_emirates,United Arab Emirates,UAE,AFC,False,,,,1540,75,68,,additional_64,OK_SECTION_LIST,,https://www.fifa.com/es/tournaments/mens/worldcup/canadamexicousa2026/articles/las-selecciones-eliminadas-rumbo-al-mundial-2026,https://www.international-football.net/elo-ratings-table?year=2026&month=06&day=10&confed=&prev-year=&prev-month=08&prev-day=31,30.0,1.0,confederation_proportional,67
+cabo_verde,Cabo Verde,CPV,CAF,False,H,4.0,Cabo Verde,1578,68,67,1371.11,world_cup_2026_original,,,,,,,confederation_proportional,68
+bosnia_and_herzegovina,Bosnia and Herzegovina,BIH,UEFA,False,B,4.0,UEFA Play-Off A,1595,65,64,1387.22,world_cup_2026_original,,,,,,,confederation_proportional,71
+ghana,Ghana,GHA,CAF,False,L,4.0,Ghana,1510,81,73,1346.88,world_cup_2026_original,,,,,,,confederation_proportional,72
+oman,Oman,OMA,AFC,False,,,,1480,83,79,,additional_64,OK_SECTION_LIST,,https://www.fifa.com/es/tournaments/mens/worldcup/canadamexicousa2026/articles/las-selecciones-eliminadas-rumbo-al-mundial-2026,https://www.international-football.net/elo-ratings-table?year=2026&month=06&day=10&confed=&prev-year=&prev-month=08&prev-day=31,36.0,2.0,confederation_proportional,79
+kosovo,Kosovo,KOS,UEFA,False,,,,1714,41,78,,additional_64,OK_SECTION_LIST,,https://www.fifa.com/es/tournaments/mens/worldcup/canadamexicousa2026/articles/las-selecciones-eliminadas-rumbo-al-mundial-2026,https://www.international-football.net/elo-ratings-table?year=2026&month=06&day=10&confed=&prev-year=&prev-month=08&prev-day=31,9.0,6.0,confederation_proportional,80
+curacao,Curaçao,CUW,CONCACAF,False,E,4.0,Curaçao,1434,91,82,1294.77,world_cup_2026_original,,,,,,,confederation_proportional,82
+haiti,Haiti,HAI,CONCACAF,False,C,4.0,Haiti,1548,73,83,1293.1,world_cup_2026_original,,,,,,,confederation_proportional,84
+new_zealand,New Zealand,NZL,OFC,False,G,4.0,New Zealand,1562,72,85,1275.58,world_cup_2026_original,,,,,,,confederation_proportional,86
+syria,Syria,SYR,AFC,False,,,,1479,84,84,,additional_64,OK_SECTION_LIST,,https://www.fifa.com/es/tournaments/mens/worldcup/canadamexicousa2026/articles/las-selecciones-eliminadas-rumbo-al-mundial-2026,https://www.international-football.net/elo-ratings-table?year=2026&month=06&day=10&confed=&prev-year=&prev-month=08&prev-day=31,37.0,3.0,confederation_proportional,87

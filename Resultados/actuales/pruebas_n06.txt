@@ -1,0 +1,7 @@
+Validación local de la actualización N06
+python -m scripts.audit_n06 --solo-elo: 900 sorteos, 79.200 enfrentamientos; errores <1e-12; integridad de entradas verificada.
+python -m scripts.execute_notebooks --one notebooks/06_paridad_competitiva.ipynb --in-process: ejecución completa sin errores.
+python -m pytest -q tests/test_auditoria_n06.py tests/test_actualizacion_n06.py tests/test_modelo_y_motor.py: 25 passed in 27.80s.
+12/12 controles retrospectivos de precisión cumplidos.
+Fragmentos LaTeX: compilación de control pdflatex correcta (3 páginas); referencias y bibliografía se resuelven en el proyecto completo.
+Nuevos torneos: 0. Nuevos sorteos: 0. Resultados N04/N05: sin modificaciones.

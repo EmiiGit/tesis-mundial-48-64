@@ -1,0 +1,39 @@
+\section{Paridad competitiva de los enfrentamientos}
+\label{sec:res-paridad}
+
+\begin{table}[htbp]
+\centering\small
+\caption{Paridad de la fase de grupos con Elo efectivos. En ambas métricas, valores menores indican mayor equilibrio. Promedios de 300 sorteos por escenario.}
+\label{tab:n06-paridad}
+\begin{tabular}{lcc}
+\toprule
+Escenario & CB1A efectivo & Brecha Elo efectiva media \\
+\midrule
+48-redraw & 0,5178 & 231,08 \\
+64-confederaciones & 0,5230 & 231,04 \\
+64-Elo & 0,4760 & 204,95 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+64-Elo produce enfrentamientos más equilibrados que 48-redraw según ambas medidas. CB1A disminuye en $0{,}04183$ unidades (IC95\%: $[-0{,}04334;\,-0{,}04031]$) y la brecha efectiva media se reduce en $26{,}13$ puntos Elo (IC95\% de la diferencia: $[-26{,}70;\,-25{,}56]$).
+
+En 64-confederaciones, CB1A aumenta en $0{,}00519$ unidades (IC95\%: $[0{,}00369;\,0{,}00669]$), lo que indica un pequeño empeoramiento según ese índice. La brecha efectiva media, en cambio, es prácticamente igual a la de 48-redraw: la diferencia es de $-0{,}05$ puntos Elo, con IC95\% $[-0{,}60;\,0{,}51]$. Este intervalo no permite distinguir la diferencia de cero; tampoco demuestra equivalencia.
+
+Las dos métricas principales incorporan la misma ventaja de anfitrión. Sus conclusiones pueden diferir porque CB1A transforma cada brecha de manera no lineal y acotada: distribuciones distintas pueden tener brechas promedio similares y diferente CB1A. Como diagnóstico complementario, la diferencia de CB1A efectivo entre 64-confederaciones y 48-redraw se descompone en $0{,}003884$ del índice calculado con Elo base y $0{,}001304$ del ajuste de anfitriones. Por tanto, no se explica solamente por la localía. La brecha base se conserva como información secundaria, sin reemplazar la medida efectiva de la tabla.
+
+Los IC95\% utilizan el sorteo como unidad estadística: t de Student para las medias y Welch para las diferencias. Las doce comprobaciones finales de precisión de N06 cumplen las referencias retrospectivas de $\pm0{,}002$ unidades CB1A y $\pm1$ punto Elo.
+
+\subsection{Composición de los equipos incorporados}
+
+Las dieciséis selecciones adicionales de 64-confederaciones tienen un rating Elo original medio de 1675,38 puntos, frente a 1736,00 en 64-Elo. En este último escenario sus fortalezas son también más similares entre sí. La composición de participantes ayuda a interpretar la paridad, aunque la distribución en los grupos también importa.
+
+La Figura~\ref{fig:n06-tramos} presenta las brechas de Elo efectivo en los 79.200 enfrentamientos de los 900 sorteos. Los partidos con menos de 200 puntos de diferencia representan el 45,7\% en 48-redraw, el 45,8\% en 64-confederaciones y el 53,5\% en 64-Elo. Las brechas de 400 puntos o más corresponden al 14,9\%, 13,6\% y 10,0\%, respectivamente. Así, 64-Elo combina una mayor proporción de encuentros próximos en Elo efectivo con una menor proporción de brechas amplias. 64-confederaciones presenta una distribución distinta de 48-redraw, aunque sus brechas medias son muy similares.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=.94\linewidth,height=.33\textheight,keepaspectratio]{Distribución de diferencias absolutas de Elo.png}
+    \caption{Distribución de las brechas absolutas de Elo efectivo en tres intervalos: 0--199, 200--399 y 400 puntos o más. Cada columna suma el 100\% de los enfrentamientos del escenario: 21.600 en 48-redraw y 28.800 en cada escenario de 64. Se aplica la ventaja de anfitrión del modelo cuando corresponde. Fuente: elaboración propia a partir de N06.}
+    \label{fig:n06-tramos}
+\end{figure}
+

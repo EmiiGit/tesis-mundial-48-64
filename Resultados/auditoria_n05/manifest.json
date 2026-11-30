@@ -1,0 +1,34 @@
+{
+  "entradas_sha256": {
+    "Resultados/actuales/corridas_n04.csv.gz": "d3ab3c3a704fb2af3e8eac70ffd9643548602b7e0f93d168584c50182c4bbfac",
+    "Resultados/actuales/corridas_n05.csv.gz": "300e81ce78d8ea7229ea097b754081189cc4aa8385f572c6d109d87508d5f730"
+  },
+  "robustez64": {
+    "historias_WDL": 81,
+    "partidos_por_historia": 2,
+    "resultados_propios": 3,
+    "candidatos_necesarios": 0,
+    "alcance": "top 2, grupos de cuatro, puntos 3/1/0, robustez estricta por WDL; cualquier desempate que respete puntos"
+  },
+  "dependencia": {
+    "torneos_reproducidos": 12,
+    "equipos": 576,
+    "detectados": 282,
+    "con_testigo": 274,
+    "sin_testigo_no_demuestra_falso_positivo": true,
+    "seleccion": "primeros 3 sorteos, replicas 1/15/30/60; diagnostica, no aleatoria",
+    "goles_grilla": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      12,
+      30,
+      100
+    ]
+  },
+  "nuevos_torneos": 0
+}

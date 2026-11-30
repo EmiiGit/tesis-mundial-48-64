@@ -1,0 +1,49 @@
+grupo,equipo,estado_anterior,estado,posicion_en_juego
+A,Mexico,clasificado,clasificado,False
+A,South Africa,competitivo,competitivo,True
+A,Korea Republic,competitivo,competitivo,True
+A,Czechia,competitivo,competitivo,True
+B,Canada,competitivo,competitivo,True
+B,Bosnia and Herzegovina,competitivo,competitivo,True
+B,Qatar,competitivo,competitivo,True
+B,Switzerland,competitivo,competitivo,True
+C,Brazil,competitivo,competitivo,True
+C,Morocco,competitivo,competitivo,True
+C,Haiti,competitivo,eliminado,False
+C,Scotland,competitivo,competitivo,True
+D,USA,clasificado,clasificado,False
+D,Paraguay,competitivo,competitivo,True
+D,Australia,competitivo,competitivo,True
+D,Türkiye,competitivo,eliminado,False
+E,Germany,clasificado,clasificado,False
+E,Curaçao,competitivo,competitivo,True
+E,Côte d'Ivoire,competitivo,competitivo,True
+E,Ecuador,competitivo,competitivo,True
+F,Netherlands,competitivo,competitivo,True
+F,Japan,competitivo,competitivo,True
+F,Sweden,competitivo,competitivo,True
+F,Tunisia,competitivo,eliminado,False
+G,Belgium,competitivo,competitivo,True
+G,Egypt,clasificado,clasificado,True
+G,IR Iran,competitivo,competitivo,True
+G,New Zealand,competitivo,competitivo,True
+H,Spain,competitivo,competitivo,True
+H,Cabo Verde,competitivo,competitivo,True
+H,Saudi Arabia,competitivo,competitivo,True
+H,Uruguay,competitivo,competitivo,True
+I,France,clasificado,clasificado,True
+I,Senegal,competitivo,competitivo,True
+I,Iraq,competitivo,competitivo,True
+I,Norway,clasificado,clasificado,True
+J,Argentina,clasificado,clasificado,False
+J,Algeria,competitivo,competitivo,True
+J,Austria,competitivo,competitivo,True
+J,Jordan,competitivo,eliminado,False
+K,Portugal,clasificado,clasificado,True
+K,Congo DR,competitivo,competitivo,True
+K,Uzbekistan,competitivo,competitivo,True
+K,Colombia,clasificado,clasificado,True
+L,England,clasificado,clasificado,True
+L,Croatia,competitivo,competitivo,True
+L,Ghana,clasificado,clasificado,True
+L,Panama,competitivo,eliminado,False

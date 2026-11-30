@@ -1,0 +1,40 @@
+metadata:
+  source_document: Draw Procedures for the FIFA World Cup 2026
+  source_url: https://digitalhub.fifa.com/m/2d1a1ac7bab78995/original/Draw-Procedures-for-the-FIFA-World-Cup-2026.pdf
+  access_date: '2026-08-31'
+structure:
+  groups: 12
+  teams_per_group: 4
+  pots: 4
+  entries_per_pot: 12
+  draw_order:
+  - 1
+  - 2
+  - 3
+  - 4
+pot_allocation:
+  hosts_in_pot_1:
+  - Canada
+  - Mexico
+  - USA
+  other_qualified_teams_basis: FIFA/Coca-Cola Men's World Ranking issued 2025-11-19
+  uefa_playoff_placeholders_in_pot_4: 4
+  fifa_playoff_placeholders_in_pot_4: 2
+confederation_constraints:
+  non_uefa_max_per_group: 1
+  uefa_min_per_group: 1
+  uefa_max_per_group: 2
+  note: For FIFA Play-Off placeholders, confederation constraints apply to every possible team in the pathway.
+host_positions:
+  Mexico: A1
+  Canada: B1
+  USA: D1
+pot_1_pathway_balance:
+  applies_to_top_4_fifa_ranked_teams: true
+  rank_1_and_rank_2_opposite_pathways: true
+  rank_3_and_rank_4_opposite_pathways: true
+  purpose: competitive balance into the knockout bracket
+group_position_pattern: Stored separately in patron_posiciones_bombos_sorteo_2026.csv
+notes_for_64_team_counterfactual:
+- These are rules for the real 48-team draw, not official rules for a 64-team World Cup.
+- Any adaptation to 4 pots of 16 and 16 groups is a methodological decision for the thesis.

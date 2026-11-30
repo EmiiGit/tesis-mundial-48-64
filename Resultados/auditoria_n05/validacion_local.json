@@ -1,0 +1,12 @@
+{
+  "pruebas": 37,
+  "resultado": "37 passed in 92.05s",
+  "notebooks": [
+    "N04",
+    "N05"
+  ],
+  "metodo": "IPython en procesos separados; Jupyter local bloqueado por sockets del entorno",
+  "nuevos_torneos": 0,
+  "verificacion_canonica": "56000 semillas unicas y seis controles N04 aprobados",
+  "cambios_metricas": false
+}
